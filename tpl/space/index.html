@@ -65,6 +65,7 @@ const camera=new THREE.PerspectiveCamera(45,W/H,0.1,2000);
 const composer=new EffectComposer(renderer);
 composer.addPass(new RenderPass(scene,camera));
 const bloom=new UnrealBloomPass(new THREE.Vector2(W/2,H/2),0.5,0.4,0.97);composer.addPass(bloom);
+bloom.enabled=false; // NO GLOW (Mikkel 10 Dec 2026): bloom made labels and objects look blurry. Do not turn it back on.
 composer.addPass(new OutputPass());
 
 // seeded rng

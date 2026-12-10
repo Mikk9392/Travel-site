@@ -53,6 +53,7 @@ const pmrem=new THREE.PMREMGenerator(renderer);scene.environment=pmrem.fromScene
 const camera=new THREE.PerspectiveCamera(45,W/H,0.1,500);
 const composer=new EffectComposer(renderer);composer.addPass(new RenderPass(scene,camera));
 const bloom=new UnrealBloomPass(new THREE.Vector2(W/2,H/2),0.5,0.4,0.9);composer.addPass(bloom);composer.addPass(new OutputPass());
+bloom.enabled=false; // NO GLOW (Mikkel 10 Dec 2026): bloom made labels and objects look blurry. Do not turn it back on.
 let seed=11;const rnd=()=>{seed=(seed*16807)%2147483647;return (seed-1)/2147483646};
 const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));const seg=(t,a,b)=>cl((t-a)/(b-a));
 const eo=x=>1-Math.pow(1-x,3),ei=x=>x*x*x,eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
