@@ -2,7 +2,7 @@ import subprocess,time
 from playwright.sync_api import sync_playwright
 srv=subprocess.Popen(['python3','-m','http.server','8766'],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL);time.sleep(1)
 OV="""
-['cap','src','cta','handle','grain','n0','c0','c1','u0','stat'].forEach(i=>{const e=document.getElementById(i);if(e)e.style.visibility='hidden'});
+['cap','src','cta','handle','grain','n0','u0','stat','isl','menu','tip'].forEach(i=>{const e=document.getElementById(i);if(e)e.style.visibility='hidden'});
 const d=document.createElement('div');d.className='cap';d.style.cssText='left:0;width:1080px;top:400px;text-align:center;font-size:150px;line-height:1.05;transform:none';
 d.innerHTML='<div style="font-size:100px;white-space:nowrap">TURN YOUR HUM</div><div style="margin-top:10px;font-size:112px;white-space:nowrap">INTO A</div><span class="k" style="font-size:140px;white-space:nowrap">FULL SONG?</span>';
 document.getElementById('ui').appendChild(d);

@@ -114,3 +114,38 @@ function heart(parent,o){const c=card(parent,o);const S=o.size||170,cx=(o.w||640
     const pop=t>tap?1+.12*Math.sin(cl((t-tap)/.35)*Math.PI)*Math.exp(-(t-tap)*2):1;e.style.transform=`scale(${pop})`;cur.set(cx+S*.2,cy+S*.25,t>tap-.08&&t<tap+.12?1:0,cl(1-seg(t,1.0,1.3)))}}}
 window.AM={spring,sp,C,card,cursor,toggle,hold,magnet,pill,skeleton,progress,menu,search,tilt,heart};
 })();
+
+// ===== Apple motion system (Mikkel's spec, 17 Dec 2026) =====
+(function(){
+const MS={spring:{stiffness:260,damping:28,mass:1},
+  easing:{standard:[0.22,1,0.36,1],cinematic:[0.65,0,0.35,1],reveal:[0.16,1,0.3,1]},
+  duration:{microInteraction:.18,buttonPress:.25,shapeMorph:.45,textReveal:.65,sceneTransition:1.2,cinematicReveal:1.8},
+  button:{initialScale:.96,activeScale:.94,finalScale:1,cornerRadius:999},
+  glass:{opacity:.12,backgroundBlur:28,saturation:1.6,borderOpacity:.28,highlightOpacity:.35},
+  typography:{letterSpacing:-.045,lineHeight:1.05,revealOffset:24,staggerDelay:.06},
+  depth:{foregroundMovement:1,middleGroundMovement:.55,backgroundMovement:.2}};
+// physical spring (stiffness/damping/mass) step response 0->1, closed form
+function springP(t,s=MS.spring){if(t<=0)return 0;const w0=Math.sqrt(s.stiffness/s.mass),z=s.damping/(2*Math.sqrt(s.stiffness*s.mass));
+  if(z<1){const wd=w0*Math.sqrt(1-z*z);return 1-Math.exp(-z*w0*t)*(Math.cos(wd*t)+z*w0/wd*Math.sin(wd*t))}
+  return 1-Math.exp(-w0*t)*(1+w0*t)}
+// cubic-bezier easing (CSS semantics)
+function bez(p){const [x1,y1,x2,y2]=p;const cx=3*x1,bx=3*(x2-x1)-cx,ax=1-cx-bx,cy=3*y1,by=3*(y2-y1)-cy,ay=1-cy-by;
+  const X=u=>((ax*u+bx)*u+cx)*u,Y=u=>((ay*u+by)*u+cy)*u,dX=u=>(3*ax*u+2*bx)*u+cx;
+  return x=>{if(x<=0)return 0;if(x>=1)return 1;let u=x;for(let i=0;i<8;i++){const e=X(u)-x;const d=dX(u);if(Math.abs(e)<1e-6||Math.abs(d)<1e-6)break;u-=e/d}return Y(u)}}
+const E={standard:bez(MS.easing.standard),cinematic:bez(MS.easing.cinematic),reveal:bez(MS.easing.reveal)};
+// button press: 0.96 -> active 0.94 (microInteraction) -> spring back to 1
+function press(t,t0){const b=MS.button;if(t<t0-.08)return 1;if(t<t0)return 1-(1-b.initialScale)*((t-(t0-.08))/.08);
+  if(t<t0+MS.duration.microInteraction)return b.initialScale+(b.activeScale-b.initialScale)*E.standard((t-t0)/MS.duration.microInteraction);
+  return b.activeScale+(b.finalScale-b.activeScale)*springP(t-t0-MS.duration.microInteraction)}
+// animated checkmark path (stroke draw)
+function checkSVG(size=40,col='#34c759'){return `<svg class="ck" width="${size}" height="${size}" viewBox="0 0 40 40"><circle cx="20" cy="20" r="18" fill="${col}"/><path d="M12 20.5l5.5 5.5L28.5 14" fill="none" stroke="#fff" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="30" stroke-dashoffset="30"/></svg>`}
+function checkAt(root,t,t0){const s=root.querySelector('.ck');if(!s)return;const k=springP(t-t0);s.style.transform=`scale(${.4+.6*k})`;s.querySelector('path').setAttribute('stroke-dashoffset',30*(1-E.reveal(Math.min(1,Math.max(0,(t-t0-.08)/.35)))))}
+// monochrome SF-style icons
+const IC={mic:'<path d="M20 6a5 5 0 0 1 5 5v8a5 5 0 0 1-10 0v-8a5 5 0 0 1 5-5zM11 19a9 9 0 0 0 18 0M20 28v6"/>',
+ wave:'<path d="M6 20h2M11 14v12M16 9v22M21 13v14M26 16v8M31 11v18M35 19v2"/>',
+ swap:'<path d="M8 14h22l-5-5M32 26H10l5 5"/>',tag:'<path d="M7 7h12l14 14-12 12L7 19zM13 13h.01"/>',
+ shield:'<path d="M20 5l12 5v9c0 8-5 13-12 16-7-3-12-8-12-16v-9z"/>',heart:'<path d="M20 32C9 25 5 19 5 13a7 7 0 0 1 15-3 7 7 0 0 1 15 3c0 6-4 12-15 19z"/>',
+ more:'<path d="M11 20h.01M20 20h.01M29 20h.01"/>',sparkle:'<path d="M20 6l3 9 9 3-9 3-3 9-3-9-9-3 9-3z"/>'};
+function icon(n,size=40,col='#1d1d1f',sw=3.2){return `<svg width="${size}" height="${size}" viewBox="0 0 40 40" fill="none" stroke="${col}" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round">${IC[n]}</svg>`}
+Object.assign(window.AM,{MS,springP,bez,E,press,checkSVG,checkAt,icon});
+})();

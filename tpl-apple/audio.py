@@ -117,6 +117,14 @@ add(sfx,S(2354),19.8,.35); add(sfx,S(2356),21.0,.35)
 for i,tc in enumerate([22.5,22.68,22.86]): add(sfx,chime(880*2**(i*4/12),1.0),tc,.3); add(sfx,S(2356),tc,.3)
 add(sfx,S(2356),23.45,.45); add(sfx,S(1489,.8),24.6,.45)
 
+
+# Apple motion system: presses, toggles, morphs, checkmarks
+for tp in [0.3,9.6,18.12,24.1]: add(sfx,click(),tp,.35); add(sfx,tick(3200,.03),tp+.02,.25)
+for tp in [12.95,21.45]: add(sfx,click(),tp,.3); add(sfx,chime(1318.5,.5),tp+.1,.12)
+for tp in [4.6,5.0,6.3,7.15,8.32,9.35,10.7,11.84,12.6,13.7,14.2,15.12,16.75,17.95,18.25,18.95,19.25,19.7,20.95]: add(sfx,tick(2600,.03),tp,.18,pan=-.2)
+for tp in [10.85,13.85,19.1]: add(sfx,chime(1568,.8),tp,.2); add(sfx,chime(2093,.6),tp+.08,.14)
+for i in range(10): add(sfx,tick(1500+i*120,.02),7.3+i*.095,.15,pan=.3)
+add(sfx,S(1489,.9),2.3,.35)
 mix=mus*0.55+sfx*0.8
 mix=np.tanh(mix*1.1); mix/=np.max(np.abs(mix))/0.89
 mix[-1300:]*=np.linspace(1,0,1300)[:,None]
