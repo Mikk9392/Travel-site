@@ -160,3 +160,26 @@ export async function buildSet(scene,renderer){
   S.lamp=await load('desk_lamp_arm_01',[-.75,.76,-2.7],.6,1);
   return S;
 }
+
+// ---------- reusable kit for new stories (added 18 Dec 2026) ----------
+// Laptop (MacBook-like, aluminium, live screen canvas). Returns {group, screenTex, lid}. Size in metres (14").
+export function makeLaptop(THREE_, {color=0xc9c8c6,open=1.92}={}){const T=THREE;const g=new T.Group();
+  const alu=new T.MeshStandardMaterial({color,metalness:.85,roughness:.34});
+  const base=new T.Mesh(new RoundedBoxGeometry(.312,.0145,.221,6,.006),alu);base.position.y=.00725;g.add(base);
+  const well=new T.Mesh(new T.BoxGeometry(.28,.001,.112),new T.MeshStandardMaterial({color:0x2a2a2c,roughness:.7}));well.position.set(0,.0146,-.035);g.add(well);
+  const keyM=new T.MeshStandardMaterial({color:0x151516,roughness:.55});const kg=new RoundedBoxGeometry(.0155,.0018,.0155,2,.002);
+  const kim=new T.InstancedMesh(kg,keyM,78);let n=0;const M=new T.Matrix4();for(let r=0;r<6;r++)for(let c=0;c<13;c++){M.makeTranslation(-.122+c*.0203,.0157,-.083+r*.0193);kim.setMatrixAt(n++,M)}g.add(kim);
+  const pad=new T.Mesh(new RoundedBoxGeometry(.13,.0006,.082,3,.004),new T.MeshStandardMaterial({color,metalness:.6,roughness:.25}));pad.position.set(0,.0147,.058);g.add(pad);
+  const lid=new T.Group();lid.position.set(0,.0145,-.1095);g.add(lid);
+  const back=new T.Mesh(new RoundedBoxGeometry(.312,.21,.006,6,.006),alu);back.position.set(0,.105,-.003);lid.add(back);
+  const bez=new T.Mesh(new RoundedBoxGeometry(.306,.204,.001,6,.006),new T.MeshStandardMaterial({color:0x0b0b0c,roughness:.3}));bez.position.set(0,.105,.0005);lid.add(bez);
+  const screenTex=canvasTex(1600,1000,()=>{});
+  const scr=new T.Mesh(new T.PlaneGeometry(.296,.185),new T.MeshPhysicalMaterial({map:screenTex,emissive:0xffffff,emissiveMap:screenTex,emissiveIntensity:.5,roughness:.12,clearcoat:.35,clearcoatRoughness:.1}));scr.position.set(0,.108,.0012);lid.add(scr);
+  lid.rotation.x=-(open-Math.PI/2);shadowAll(g);return {group:g,screenTex,lid}}
+// Phone builder (same look as the Lyria phone) for extra phones in a story
+export function makePhone(){const T=THREE;const phone=new T.Group();const ti=new T.MeshStandardMaterial({color:0xcfccc6,metalness:.95,roughness:.28});
+  phone.add(new T.Mesh(new RoundedBoxGeometry(.0716,.1546,.0078,8,.009),ti));const screenTex=canvasTex(720,1560,()=>{});
+  const scr=new T.Mesh(new T.PlaneGeometry(.0688,.1518),new T.MeshPhysicalMaterial({map:screenTex,emissive:0xffffff,emissiveMap:screenTex,emissiveIntensity:.38,roughness:.12,clearcoat:.35,clearcoatRoughness:.12}));scr.position.z=.0041;phone.add(scr);
+  const bump=new T.Mesh(new RoundedBoxGeometry(.028,.028,.003,4,.006),ti);bump.position.set(-.018,.055,-.0052);phone.add(bump);shadowAll(phone);return {group:phone,screenTex}}
+// Load any Poly Haven CC0 model that you downloaded into assets/<id>/<id>.gltf
+export async function loadPH(id,pos,rotY=0,scale=1){const g=(await new GLTFLoader().loadAsync(`assets/${id}/${id}.gltf`)).scene;g.position.set(...pos);g.rotation.y=rotY;g.scale.setScalar(scale);shadowAll(g);return g}

@@ -29,4 +29,4 @@ window.renderAt=function(t){
 };
 const gr=document.getElementById('grain').getContext('2d');const gid=gr.createImageData(540,960);
 function grain(t){let s2=Math.floor(t*30*7919)%2147483647+1;const d=gid.data;for(let i=0;i<d.length;i+=4){s2=(s2*16807)%2147483647;const v=(s2&255);d[i]=d[i+1]=d[i+2]=v;d[i+3]=255}gr.putImageData(gid,0,0)}
-window.ready=true;
+window.__scene=scene;window.__S=S;window.__kit=await import('./scene.js');window.ready=true;
