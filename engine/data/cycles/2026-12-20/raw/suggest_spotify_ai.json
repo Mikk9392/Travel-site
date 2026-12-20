@@ -1,0 +1,20 @@
+{
+ "source": "youtube_autocomplete",
+ "seed": "spotify ai",
+ "fetched_at": "2026-12-20T07:39:53+00:00",
+ "reliability": "medium (shows queries people type; no volume numbers)",
+ "suggestions": {
+  "spotify ai": [
+   "spotify ai dj",
+   "spotify ai",
+   "spotify ai music",
+   "spotify ai artists",
+   "spotify ai playlist",
+   "spotify ai remix",
+   "spotify ai dj voice",
+   "spotify ai persona",
+   "spotify ai songs",
+   "spotify ai slop"
+  ]
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "source": "youtube_autocomplete",
+ "seed": "ai video",
+ "fetched_at": "2026-12-20T07:39:54+00:00",
+ "reliability": "medium (shows queries people type; no volume numbers)",
+ "suggestions": {
+  "ai video": [
+   "ai video",
+   "ai video generator",
+   "ai video story",
+   "ai videos be like",
+   "ai video editing",
+   "ai videos for kids",
+   "ai videos that look real",
+   "ai video games",
+   "ai video fruit",
+   "ai video editor"
+  ]
+ }
+}

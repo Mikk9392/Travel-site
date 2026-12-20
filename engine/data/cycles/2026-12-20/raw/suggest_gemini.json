@@ -1,0 +1,20 @@
+{
+ "source": "youtube_autocomplete",
+ "seed": "gemini",
+ "fetched_at": "2026-12-20T07:39:52+00:00",
+ "reliability": "medium (shows queries people type; no volume numbers)",
+ "suggestions": {
+  "gemini": [
+   "geminitay",
+   "gemini",
+   "gemini tarot",
+   "gemini home entertainment",
+   "gemini tarot today",
+   "geminitwo",
+   "gemini season",
+   "gemini agent",
+   "gemini man",
+   "geminitay final life"
+  ]
+ }
+}

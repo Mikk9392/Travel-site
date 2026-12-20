@@ -1,0 +1,58 @@
+{
+ "source": "google_trends_rss",
+ "geo": "US",
+ "fetched_at": "2026-12-20T07:39:54+00:00",
+ "reliability": "high for relative daily interest; general audience, not niche",
+ "items": [
+  {
+   "query": "jake gyllenhaal",
+   "traffic": "200+",
+   "date": "Sat, 19 Dec 2026 23:10:00 -0800"
+  },
+  {
+   "query": "elsa pataky",
+   "traffic": "200+",
+   "date": "Sat, 19 Dec 2026 23:10:00 -0800"
+  },
+  {
+   "query": "ms marvel",
+   "traffic": "100+",
+   "date": "Sat, 19 Dec 2026 23:10:00 -0800"
+  },
+  {
+   "query": "kit connor",
+   "traffic": "100+",
+   "date": "Sat, 19 Dec 2026 23:10:00 -0800"
+  },
+  {
+   "query": "protect college sports act",
+   "traffic": "5000+",
+   "date": "Sat, 19 Dec 2026 23:00:00 -0800"
+  },
+  {
+   "query": "49ers playoff picture bears loss",
+   "traffic": "200+",
+   "date": "Sat, 19 Dec 2026 23:00:00 -0800"
+  },
+  {
+   "query": "insurance",
+   "traffic": "2000+",
+   "date": "Sat, 19 Dec 2026 23:00:00 -0800"
+  },
+  {
+   "query": "dane cook",
+   "traffic": "200+",
+   "date": "Sat, 19 Dec 2026 22:50:00 -0800"
+  },
+  {
+   "query": "lluvia",
+   "traffic": "200+",
+   "date": "Sat, 19 Dec 2026 22:50:00 -0800"
+  },
+  {
+   "query": "jlo",
+   "traffic": "100+",
+   "date": "Sat, 19 Dec 2026 22:50:00 -0800"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "niche": "AI news that changes something 18-23 year olds use (apps, study, jobs, money, creators, gaming, rules)",
+ "weights": {"audienceDemand": 0.20, "contentGap": 0.20, "trendMomentum": 0.15, "retentionPotential": 0.15,
+             "commentPotential": 0.10, "sharePotential": 0.10, "visualPotential": 0.05, "timingAdvantage": 0.05},
+ "weight_bounds": {"min": 0.03, "max": 0.35},
+ "learning": {"min_videos": 10, "learning_rate": 0.25, "max_relative_change_per_update": 0.20, "outcome_metric": "log_views_24h_vs_channel_median", "notes": "Only update after min_videos with real metrics; shrink toward current weights; never fit on one video."},
+ "portfolio": {"validated": 0.70, "emerging": 0.20, "experimental": 0.10},
+ "cycle": {"discover_min": 50, "deep_research": 20, "rank": 10, "concepts": 3, "recency_windows_days": [1, 7, 30, 90]},
+ "thresholds": {"min_confidence_to_produce": 55, "min_score_to_produce": 55, "max_saturation_risk": 70},
+ "sources": {
+  "youtube_search": {"access": "shell: python3 collect.py yt", "reliability": "high", "note": "public view counts + age -> views/day; no likes/comments in search results"},
+  "youtube_autocomplete": {"access": "shell: python3 collect.py suggest --expand", "reliability": "medium", "note": "what people type; no volumes"},
+  "google_trends_rss": {"access": "shell: python3 collect.py trends", "reliability": "high for daily spikes, general audience only"},
+  "news_web": {"access": "WebSearch / WebFetch", "reliability": "varies per outlet; claims need 2+ independent sources"},
+  "reddit": {"access": "UNAVAILABLE (blocked for WebFetch) - use WebSearch snippets of threads only", "reliability": "low-medium"},
+  "tiktok_instagram_search": {"access": "UNAVAILABLE without vidIQ credits (instagram_tiktok_outlier_search = 5 credits)", "reliability": "-"},
+  "google_trends_explore": {"access": "UNAVAILABLE (no API); daily RSS only", "reliability": "-"},
+  "own_analytics": {"access": "vidIQ instagram_my_post_analytics / video_stats (5 credits per call) or numbers Mikkel pastes", "reliability": "high"}
+ },
+ "vidiq_credit_budget_per_month": {"instagram_my_post_analytics": 30, "video_stats": 0, "outliers_or_ig_tiktok_search": 40, "keep_free": 80}
+}

@@ -1,0 +1,20 @@
+{
+ "source": "youtube_autocomplete",
+ "seed": "claude ai",
+ "fetched_at": "2026-12-20T07:39:52+00:00",
+ "reliability": "medium (shows queries people type; no volume numbers)",
+ "suggestions": {
+  "claude ai": [
+   "claude ai",
+   "claude ai roblox",
+   "claude ai agent",
+   "claude ai tutorial",
+   "claude ai for beginners",
+   "claude ai free unlimited",
+   "claude ai agent tutorial",
+   "claude ai commercial",
+   "claude ai roblox studio",
+   "claude ai vs chatgpt"
+  ]
+ }
+}

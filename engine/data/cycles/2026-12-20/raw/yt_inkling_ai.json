@@ -1,0 +1,209 @@
+{
+ "source": "youtube_search",
+ "query": "inkling ai",
+ "url": "https://www.youtube.com/results?search_query=inkling%20ai",
+ "fetched_at": "2026-12-20T07:41:21+00:00",
+ "reliability": "high (platform data, public counts)",
+ "results": [
+  {
+   "title": "Can Inkling 2 Mini Take the Local AI Crown from Qwen 3.8?",
+   "channel": "Gary Explains",
+   "views": 26098,
+   "published": "3w ago",
+   "age_days": 21,
+   "length": "4:18",
+   "id": "XWZOOP5r1u4",
+   "views_per_day": 1243
+  },
+  {
+   "title": "Inkling model explained..",
+   "channel": "Caleb Writes Code",
+   "views": 28796,
+   "published": "5mo ago",
+   "age_days": 152.0,
+   "length": "8:01",
+   "id": "zmfofxWG_3I",
+   "views_per_day": 189
+  },
+  {
+   "title": "Inkling Interaction | Thinking Machines",
+   "channel": "Thinking Machines Lab",
+   "views": 8348,
+   "published": "2d ago",
+   "age_days": 2,
+   "length": "1:47",
+   "id": "fB_W1gU6L-4",
+   "views_per_day": 4174
+  },
+  {
+   "title": "New Model: Inkling by Thinking Machine on Hugging Face",
+   "channel": "Hugging Face",
+   "views": 9466,
+   "published": "Streamed 5mo ago",
+   "age_days": 152.0,
+   "length": "36:00",
+   "id": "EOK_haQSMIA",
+   "views_per_day": 62
+  },
+  {
+   "title": "Inkling First Look & Test \u2013 Thinking Machines 1T Parameter Open Model!",
+   "channel": "Bijan Bowen",
+   "views": 32150,
+   "published": "5mo ago",
+   "age_days": 152.0,
+   "length": "30:48",
+   "id": "ZJQ4mopAenk",
+   "views_per_day": 212
+  },
+  {
+   "title": "This $12 billion startup finally shipped something...",
+   "channel": "Fireship",
+   "views": 911519,
+   "published": "4mo ago",
+   "age_days": 121.6,
+   "length": "5:19",
+   "id": "M51asSwRLxA",
+   "views_per_day": 7496
+  },
+  {
+   "title": "Inkling 2 Mini: 5.4B Active Vision AI Beats Qwen 3.8 Locally on Your Laptop!",
+   "channel": "Ray Codes",
+   "views": 6145,
+   "published": "3w ago",
+   "age_days": 21,
+   "length": "10:43",
+   "id": "IW4a2lPjNak",
+   "views_per_day": 293
+  },
+  {
+   "title": "Inkling AI Model Explained in 2 Minutes",
+   "channel": "Stephen W. Thomas | AI, Agents & Azure Integration",
+   "views": 1086,
+   "published": "4mo ago",
+   "age_days": 121.6,
+   "length": "1:54",
+   "id": "Mtlih1unwuY",
+   "views_per_day": 9
+  },
+  {
+   "title": "Inkling 2 Mini Is INSANE! NEW 26B Local AI Model BEATS Qwen 3.8 27B! (Fully Tested)",
+   "channel": "WorldofAI",
+   "views": 111590,
+   "published": "4w ago",
+   "age_days": 28,
+   "length": "21:11",
+   "id": "cUuVObUqbn0",
+   "views_per_day": 3985
+  },
+  {
+   "title": "Inkling 2 Mini Is INSANE \u2013 Is THIS the BEST Local AI Model?",
+   "channel": "Bijan Bowen",
+   "views": 188316,
+   "published": "4w ago",
+   "age_days": 28,
+   "length": "38:25",
+   "id": "OdMpNiByntM",
+   "views_per_day": 6726
+  },
+  {
+   "title": "How to Access Thinking Machines AI Inkling Interaction Model",
+   "channel": "Reality PC",
+   "views": 52,
+   "published": "1d ago",
+   "age_days": 1,
+   "length": "9:17",
+   "id": "WDHFZsxf3OM",
+   "views_per_day": 52
+  },
+  {
+   "title": "Inkling: This Open-Weight Model Wants To Be Fine Tuned",
+   "channel": "Better Stack",
+   "views": 12226,
+   "published": "4mo ago",
+   "age_days": 121.6,
+   "length": "6:41",
+   "id": "YAcIUCjsRnU",
+   "views_per_day": 101
+  },
+  {
+   "title": "Why Mira Murati\u2019s AI Startup Is Changing How You Use AI Models",
+   "channel": "BetterWay",
+   "views": 6861,
+   "published": "4mo ago",
+   "age_days": 121.6,
+   "length": "8:35",
+   "id": "mdXWKbbPlGY",
+   "views_per_day": 56
+  },
+  {
+   "title": "Anyone Can Run Local AI. Here's How to Actually Train One.",
+   "channel": "Bart Explains Local AI and Bart Slodyczka",
+   "views": 63233,
+   "published": "6d ago",
+   "age_days": 6,
+   "length": "23:44",
+   "id": "lSitAYbkvHk",
+   "views_per_day": 10539
+  },
+  {
+   "title": "Inkling: NEW 1T Parameter Open-Source Model!",
+   "channel": "Julian Goldie SEO",
+   "views": 1748,
+   "published": "5mo ago",
+   "age_days": 152.0,
+   "length": "9:26",
+   "id": "BYcKQ3t4hLo",
+   "views_per_day": 12
+  },
+  {
+   "title": "Inkling 2 Small COMPLETE Test \u2013 A Small Frontier Model?",
+   "channel": "Bijan Bowen",
+   "views": 52144,
+   "published": "3w ago",
+   "age_days": 21,
+   "length": "28:05",
+   "id": "xvlGKR2uoV0",
+   "views_per_day": 2483
+  },
+  {
+   "title": "Inkling 2 Mini vs Qwen 3.8 Flash Next: Blind Test",
+   "channel": "Otis's AI Lab",
+   "views": 25104,
+   "published": "3w ago",
+   "age_days": 21,
+   "length": "32:05",
+   "id": "u-VvvCmyr-E",
+   "views_per_day": 1195
+  },
+  {
+   "title": "Inkling 2 Mini vs Qwen 3.8: We Built a Test to Settle It",
+   "channel": "The Dark Factory",
+   "views": 27951,
+   "published": "3w ago",
+   "age_days": 21,
+   "length": "15:19",
+   "id": "cAZnPv8UgjY",
+   "views_per_day": 1331
+  },
+  {
+   "title": "Inkling AI is actually insane #ai #future",
+   "channel": null,
+   "views": null,
+   "published": null,
+   "age_days": null,
+   "length": "short",
+   "id": "MoyknzDkTXQ",
+   "views_per_day": null
+  },
+  {
+   "title": "Why Everyone's Running Inkling 2 Mini",
+   "channel": null,
+   "views": null,
+   "published": null,
+   "age_days": null,
+   "length": "short",
+   "id": "0CK1mvZ_u0g",
+   "views_per_day": null
+  }
+ ]
+}

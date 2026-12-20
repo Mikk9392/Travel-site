@@ -1,0 +1,20 @@
+{
+ "source": "youtube_autocomplete",
+ "seed": "ai music",
+ "fetched_at": "2026-12-20T07:39:53+00:00",
+ "reliability": "medium (shows queries people type; no volume numbers)",
+ "suggestions": {
+  "ai music": [
+   "ai music",
+   "ai music video",
+   "ai music cover",
+   "ai music playlist",
+   "ai music is cooked",
+   "ai music video generator",
+   "ai music generator",
+   "ai music artist",
+   "ai music viking",
+   "ai music production"
+  ]
+ }
+}

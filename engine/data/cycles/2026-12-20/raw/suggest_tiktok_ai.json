@@ -1,0 +1,20 @@
+{
+ "source": "youtube_autocomplete",
+ "seed": "tiktok ai",
+ "fetched_at": "2026-12-20T07:39:53+00:00",
+ "reliability": "medium (shows queries people type; no volume numbers)",
+ "suggestions": {
+  "tiktok ai": [
+   "tiktok ai stories",
+   "tiktok ai",
+   "tiktok ai cast",
+   "tiktok ai videos",
+   "tiktok ai song",
+   "tiktok ai drama",
+   "tiktok ai ads",
+   "tiktok ai series",
+   "tiktok ai voice",
+   "tiktok ai glasses"
+  ]
+ }
+}

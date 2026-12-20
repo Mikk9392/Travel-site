@@ -1,0 +1,20 @@
+{
+ "source": "youtube_autocomplete",
+ "seed": "meta ai",
+ "fetched_at": "2026-12-20T07:39:53+00:00",
+ "reliability": "medium (shows queries people type; no volume numbers)",
+ "suggestions": {
+  "meta ai": [
+   "meta ai glasses",
+   "meta ai",
+   "meta ai glasses gen 2",
+   "meta ai ad",
+   "meta ai display glasses",
+   "meta ai glasses review",
+   "meta ai glasses gen 3",
+   "meta ai app",
+   "meta ai video generator",
+   "meta ai video"
+  ]
+ }
+}
