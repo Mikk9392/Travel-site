@@ -1,5 +1,197 @@
 [
  {
+  "topic": "Homework AI and lower test scores: the UCSF study (and why it is not proof)",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "stable/evergreen; study published 15-18 Dec",
+  "scores": {
+   "audienceDemand": 70,
+   "contentGap": 88,
+   "trendMomentum": 55,
+   "retentionPotential": 72,
+   "commentPotential": 80,
+   "sharePotential": 70,
+   "visualPotential": 65,
+   "timingAdvantage": 60
+  },
+  "score_reasons": "Demand: \"does AI make you dumber\" videos median 167k, brain-rot video 1.37M; students use AI daily. Gap: the study itself has 2 videos in 14 days with max 13 views. Momentum: covered by PsyPost, Futurism, Digital Trends 15-19 Dec. Retention: shocking number + fine print twist. Comments: \"do you use AI for homework?\". Share: send to study group. Visual: study desk, laptop, notebook. Timing: 3-6 days old. Slot 2 refresh 21 Dec: added PNAS randomized trial (answers vs hints) as the practical twist, 2 sources.",
+  "sources": [
+   {
+    "url": "https://www.psypost.org/teens-using-homework-ai-trail-peers-by-nearly-9-cognitive-points-and-two-specific-thinking-skills-stand-out-researchers-find/",
+    "outlet": "PsyPost",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 6,
+    "note": ""
+   },
+   {
+    "url": "https://futurism.com/artificial-intelligence/teens-educational-chatbots-performance",
+    "outlet": "Futurism",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 3,
+    "note": ""
+   },
+   {
+    "url": "https://www.digitaltrends.com/computing/educational-ai-chatbots-for-learning-were-supposed-to-make-teens-smarter-turns-out-its-the-opposite",
+    "outlet": "Digital Trends",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 2,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=ai+homework+chatbot+study+test+scores",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "2 videos <14d, max 13 views"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=does+ai+make+you+dumber",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "median 167k, 1 video <14d (133k)"
+   },
+   {
+    "url": "https://knowledge.wharton.upenn.edu/article/without-guardrails-generative-ai-can-harm-education",
+    "outlet": "Knowledge at Wharton",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 300,
+    "note": "PNAS RCT ~1,000 Turkish HS math students: GPT Base +48% practice, -17% exam; GPT Tutor (hints) +127% practice, no exam drop"
+   },
+   {
+    "url": "https://kqed.org/mindshift/64575/kids-who-use-chatgpt-as-a-study-assistant-do-worse-on-tests",
+    "outlet": "KQED MindShift",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 300,
+    "note": "same RCT numbers confirmed"
+   }
+  ],
+  "risks": {
+   "saturation": 15,
+   "declining_interest": 30,
+   "factual_uncertainty": 25,
+   "production_complexity": 30,
+   "asset_availability": 15,
+   "copyright": 5,
+   "misleading": 55,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "\"Teens using homework AI scored 9 points lower\"",
+   "watch": "is AI making me worse? what is the catch?",
+   "comment": "confession: do you use it?",
+   "save": "how to use AI without losing the skill",
+   "share": "send to classmates"
+  },
+  "visual_concept": "Notebook and laptop on the study desk; a stack of index cards shrinks; a small glass card shows 100 vs 109; magnifier reveals \"only 40 teens\".",
+  "publishing_window": "Next 3-5 days",
+  "production_complexity": "low",
+  "facts_verified_2plus": true,
+  "used_before": false,
+  "content_gap": "Nobody explains the study and its limits for students",
+  "unmet_demand_evidence": "Evergreen \"AI makes you dumber\" demand",
+  "competitor_performance": "Topic videos 133k-1.37M but none about this study",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 71.9,
+  "confidence": 100,
+  "max_risk": 55,
+  "eligible": true,
+  "rank": 1
+ },
+ {
+  "topic": "Instagram hides unlabeled realistic AI posts from recommendations (+ \"Captured with a camera\" label)",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "policy rolling out since 2 Dec (19 days old)",
+  "scores": {
+   "audienceDemand": 74,
+   "contentGap": 80,
+   "trendMomentum": 40,
+   "retentionPotential": 76,
+   "commentPotential": 78,
+   "sharePotential": 72,
+   "visualPotential": 88,
+   "timingAdvantage": 40
+  },
+  "score_reasons": "Demand: label how-tos 19k-261k views; \"instagram ai content label\", \"instagram ai banning\" typed. Gap: \"instagram ai label\" has 6 videos <14d, top is an unrelated course (114k). Momentum fading: 19 days since TechCrunch. Visual strong. Timing: late.",
+  "sources": [
+   {
+    "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+    "outlet": "TechCrunch",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 19,
+    "note": ""
+   },
+   {
+    "url": "https://thenextweb.com/news/instagram-ai-label-realistic-images-recommendations",
+    "outlet": "The Next Web",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 19,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=instagram+ai+label",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "6 <14d; evergreen how-to 261k (2y)"
+   },
+   {
+    "url": "suggestqueries.google.com (ds=yt) seed=instagram ai",
+    "outlet": "YouTube autocomplete",
+    "type": "youtube_autocomplete",
+    "reliability": "medium",
+    "age_days": 0,
+    "note": "\"instagram ai content label\", \"instagram ai banning\""
+   }
+  ],
+  "risks": {
+   "saturation": 20,
+   "declining_interest": 50,
+   "factual_uncertainty": 20,
+   "production_complexity": 40,
+   "asset_availability": 20,
+   "copyright": 10,
+   "misleading": 15,
+   "short_lifespan": 50,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "\"Your post can lose reach without you knowing\"",
+   "watch": "what counts as realistic?",
+   "comment": "should AI be labeled?",
+   "save": "rules checklist",
+   "share": "send to creator friends"
+  },
+  "visual_concept": "Real camera vs AI print, label stamp, a feed that skips a post.",
+  "publishing_window": "Closing",
+  "production_complexity": "medium",
+  "facts_verified_2plus": true,
+  "used_before": false,
+  "content_gap": "What counts as realistic + camera label",
+  "unmet_demand_evidence": "evergreen label how-to searches",
+  "competitor_performance": "see 2026-12-20 cycle",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 69.6,
+  "confidence": 82,
+  "max_risk": 50,
+  "eligible": true,
+  "rank": 2
+ },
+ {
   "topic": "Meta Muse \"Interests\": what you tell Muse can shape your Instagram + Facebook ads (on by default for new users)",
   "audience": "18-23",
   "bucket": "validated",
@@ -87,7 +279,7 @@
   "publishing_window": "Next 1-3 days (rollout week)",
   "production_complexity": "medium",
   "facts_verified_2plus": true,
-  "used_before": false,
+  "used_before": true,
   "content_gap": "No video explains the Interests connector: what is shared, who has it on by default, the ad start date, and how to turn it off",
   "unmet_demand_evidence": "Huge Muse interest + \"opt out\"/\"privacy\"/\"turn off\" searches and a 275k \"turn Muse off\" video",
   "competitor_performance": "Muse general: 1.07M (6d), 452k (2w), 32k (2d). Muse privacy: 275k (5d). Interests-specific: none found.",
@@ -96,183 +288,7 @@
   "opportunity": 78.8,
   "confidence": 100,
   "max_risk": 40,
-  "eligible": true,
-  "rank": 1
- },
- {
-  "topic": "Homework AI and lower test scores: the UCSF study (and why it is not proof)",
-  "audience": "18-23",
-  "bucket": "validated",
-  "trend_direction": "stable/evergreen; study published 15-18 Dec",
-  "scores": {
-   "audienceDemand": 70,
-   "contentGap": 88,
-   "trendMomentum": 55,
-   "retentionPotential": 72,
-   "commentPotential": 80,
-   "sharePotential": 70,
-   "visualPotential": 65,
-   "timingAdvantage": 60
-  },
-  "score_reasons": "Demand: \"does AI make you dumber\" videos median 167k, brain-rot video 1.37M; students use AI daily. Gap: the study itself has 2 videos in 14 days with max 13 views. Momentum: covered by PsyPost, Futurism, Digital Trends 15-19 Dec. Retention: shocking number + fine print twist. Comments: \"do you use AI for homework?\". Share: send to study group. Visual: study desk, laptop, notebook. Timing: 3-6 days old.",
-  "sources": [
-   {
-    "url": "https://www.psypost.org/teens-using-homework-ai-trail-peers-by-nearly-9-cognitive-points-and-two-specific-thinking-skills-stand-out-researchers-find/",
-    "outlet": "PsyPost",
-    "type": "news",
-    "reliability": "medium",
-    "age_days": 6,
-    "note": ""
-   },
-   {
-    "url": "https://futurism.com/artificial-intelligence/teens-educational-chatbots-performance",
-    "outlet": "Futurism",
-    "type": "news",
-    "reliability": "medium",
-    "age_days": 3,
-    "note": ""
-   },
-   {
-    "url": "https://www.digitaltrends.com/computing/educational-ai-chatbots-for-learning-were-supposed-to-make-teens-smarter-turns-out-its-the-opposite",
-    "outlet": "Digital Trends",
-    "type": "news",
-    "reliability": "high",
-    "age_days": 2,
-    "note": ""
-   },
-   {
-    "url": "https://www.youtube.com/results?search_query=ai+homework+chatbot+study+test+scores",
-    "outlet": "YouTube search",
-    "type": "youtube_search",
-    "reliability": "high",
-    "age_days": 0,
-    "note": "2 videos <14d, max 13 views"
-   },
-   {
-    "url": "https://www.youtube.com/results?search_query=does+ai+make+you+dumber",
-    "outlet": "YouTube search",
-    "type": "youtube_search",
-    "reliability": "high",
-    "age_days": 0,
-    "note": "median 167k, 1 video <14d (133k)"
-   }
-  ],
-  "risks": {
-   "saturation": 15,
-   "declining_interest": 30,
-   "factual_uncertainty": 25,
-   "production_complexity": 30,
-   "asset_availability": 15,
-   "copyright": 5,
-   "misleading": 55,
-   "short_lifespan": 40,
-   "celebrity_dependence": 0
-  },
-  "psychology": {
-   "stop": "\"Teens using homework AI scored 9 points lower\"",
-   "watch": "is AI making me worse? what is the catch?",
-   "comment": "confession: do you use it?",
-   "save": "how to use AI without losing the skill",
-   "share": "send to classmates"
-  },
-  "visual_concept": "Notebook and laptop on the study desk; a stack of index cards shrinks; a small glass card shows 100 vs 109; magnifier reveals \"only 40 teens\".",
-  "publishing_window": "Next 3-5 days",
-  "production_complexity": "low",
-  "facts_verified_2plus": true,
-  "used_before": false,
-  "content_gap": "Nobody explains the study and its limits for students",
-  "unmet_demand_evidence": "Evergreen \"AI makes you dumber\" demand",
-  "competitor_performance": "Topic videos 133k-1.37M but none about this study",
-  "status": "scored",
-  "missing": [],
-  "opportunity": 71.9,
-  "confidence": 100,
-  "max_risk": 55,
-  "eligible": true,
-  "rank": 2
- },
- {
-  "topic": "Instagram hides unlabeled realistic AI posts from recommendations (+ \"Captured with a camera\" label)",
-  "audience": "18-23",
-  "bucket": "validated",
-  "trend_direction": "policy rolling out since 2 Dec (19 days old)",
-  "scores": {
-   "audienceDemand": 74,
-   "contentGap": 80,
-   "trendMomentum": 40,
-   "retentionPotential": 76,
-   "commentPotential": 78,
-   "sharePotential": 72,
-   "visualPotential": 88,
-   "timingAdvantage": 40
-  },
-  "score_reasons": "Demand: label how-tos 19k-261k views; \"instagram ai content label\", \"instagram ai banning\" typed. Gap: \"instagram ai label\" has 6 videos <14d, top is an unrelated course (114k). Momentum fading: 19 days since TechCrunch. Visual strong. Timing: late.",
-  "sources": [
-   {
-    "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-    "outlet": "TechCrunch",
-    "type": "news",
-    "reliability": "high",
-    "age_days": 19,
-    "note": ""
-   },
-   {
-    "url": "https://thenextweb.com/news/instagram-ai-label-realistic-images-recommendations",
-    "outlet": "The Next Web",
-    "type": "news",
-    "reliability": "high",
-    "age_days": 19,
-    "note": ""
-   },
-   {
-    "url": "https://www.youtube.com/results?search_query=instagram+ai+label",
-    "outlet": "YouTube search",
-    "type": "youtube_search",
-    "reliability": "high",
-    "age_days": 0,
-    "note": "6 <14d; evergreen how-to 261k (2y)"
-   },
-   {
-    "url": "suggestqueries.google.com (ds=yt) seed=instagram ai",
-    "outlet": "YouTube autocomplete",
-    "type": "youtube_autocomplete",
-    "reliability": "medium",
-    "age_days": 0,
-    "note": "\"instagram ai content label\", \"instagram ai banning\""
-   }
-  ],
-  "risks": {
-   "saturation": 20,
-   "declining_interest": 50,
-   "factual_uncertainty": 20,
-   "production_complexity": 40,
-   "asset_availability": 20,
-   "copyright": 10,
-   "misleading": 15,
-   "short_lifespan": 50,
-   "celebrity_dependence": 0
-  },
-  "psychology": {
-   "stop": "\"Your post can lose reach without you knowing\"",
-   "watch": "what counts as realistic?",
-   "comment": "should AI be labeled?",
-   "save": "rules checklist",
-   "share": "send to creator friends"
-  },
-  "visual_concept": "Real camera vs AI print, label stamp, a feed that skips a post.",
-  "publishing_window": "Closing",
-  "production_complexity": "medium",
-  "facts_verified_2plus": true,
-  "used_before": false,
-  "content_gap": "What counts as realistic + camera label",
-  "unmet_demand_evidence": "evergreen label how-to searches",
-  "competitor_performance": "see 2026-12-20 cycle",
-  "status": "scored",
-  "missing": [],
-  "opportunity": 69.6,
-  "confidence": 82,
-  "max_risk": 50,
-  "eligible": true,
+  "eligible": false,
   "rank": 3
  },
  {
