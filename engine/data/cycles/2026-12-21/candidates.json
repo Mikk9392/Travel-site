@@ -1,0 +1,1617 @@
+[
+ {
+  "topic": "Meta Muse \"Interests\": what you tell Muse can shape your Instagram + Facebook ads (on by default for new users)",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "rising (announced 19-20 Dec, rolling out over the coming days)",
+  "scores": {
+   "audienceDemand": 82,
+   "contentGap": 80,
+   "trendMomentum": 80,
+   "retentionPotential": 74,
+   "commentPotential": 76,
+   "sharePotential": 74,
+   "visualPotential": 80,
+   "timingAdvantage": 85
+  },
+  "score_reasons": "Demand: Muse videos get 450k-1.07M views in the last 2 weeks (Unbox Therapy 1.07M/6d, Noah Samsen 452k), BBC \"privacy nightmare\" 568k, \"turn Muse off\" WhatsApp video 275k/5d; autocomplete has \"meta ai opt out\", \"meta ai privacy\", \"instagram ai ads\". Gap: no YouTube video in 14 days explains the Interests connector – top results are general Muse videos. Momentum: announced 19-20 Dec, rollout \"over the coming days\". Retention: 3 clear facts + twist (off does not delete). Comments: \"would you turn it off?\". Share: everyone on IG. Visual: chat → paper note → ad on the phone. Timing: 1-2 days old, before most users see the toggle. Risk note: privacy angle is close to 18 Dec (ChatGPT memory/ads) and 20 Dec (Character.AI) videos, so the video must be the practical how-to (what is shared / who gets it on / how to turn it off), not \"your chats are sold\".",
+  "sources": [
+   {
+    "url": "https://thenextweb.com/news/meta-muse-interests-facebook-instagram-ads",
+    "outlet": "The Next Web",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 1,
+    "note": ""
+   },
+   {
+    "url": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/",
+    "outlet": "The Decoder",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 1,
+    "note": ""
+   },
+   {
+    "url": "https://www.digitaltrends.com/computing/metas-muse-will-soon-share-what-it-knows-about-you-with-facebook-and-instagram/",
+    "outlet": "Digital Trends",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 2,
+    "note": "quotes Meta exec Vishal Shah via Axios: off stops new sharing, old data may be kept"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=meta+muse+interests",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "7 videos <14d, none about Interests; general Muse 1.07M/452k"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=muse+ai+privacy",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "\"turn Muse off\" 275k in 5 days; BBC privacy 568k"
+   },
+   {
+    "url": "suggestqueries.google.com (ds=yt) seed=meta ai",
+    "outlet": "YouTube autocomplete",
+    "type": "youtube_autocomplete",
+    "reliability": "medium",
+    "age_days": 0,
+    "note": "\"meta ai opt out\", \"meta ai privacy\", \"meta ai ad\", \"meta ai on instagram\" typed"
+   }
+  ],
+  "risks": {
+   "saturation": 30,
+   "declining_interest": 25,
+   "factual_uncertainty": 20,
+   "production_complexity": 40,
+   "asset_availability": 20,
+   "copyright": 10,
+   "misleading": 25,
+   "short_lifespan": 35,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "\"What you tell Meta's AI can now pick your Instagram ads\"",
+   "watch": "curiosity: what exactly is shared, and is mine on?",
+   "comment": "opinion: turn it off or keep it?",
+   "save": "how-to: where the switch is",
+   "share": "send to friends who use Muse/Instagram"
+  },
+  "visual_concept": "A handwritten note card (\"what you told Muse\") slides out of the phone chat, folds into a small summary tag, travels to a second phone showing an Instagram-style feed and becomes a \"Sponsored\" post; a physical toggle on the desk flips OFF; the old tag stays in a walnut tray (twist).",
+  "publishing_window": "Next 1-3 days (rollout week)",
+  "production_complexity": "medium",
+  "facts_verified_2plus": true,
+  "used_before": false,
+  "content_gap": "No video explains the Interests connector: what is shared, who has it on by default, the ad start date, and how to turn it off",
+  "unmet_demand_evidence": "Huge Muse interest + \"opt out\"/\"privacy\"/\"turn off\" searches and a 275k \"turn Muse off\" video",
+  "competitor_performance": "Muse general: 1.07M (6d), 452k (2w), 32k (2d). Muse privacy: 275k (5d). Interests-specific: none found."
+ },
+ {
+  "topic": "Homework AI and lower test scores: the UCSF study (and why it is not proof)",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "stable/evergreen; study published 15-18 Dec",
+  "scores": {
+   "audienceDemand": 70,
+   "contentGap": 88,
+   "trendMomentum": 55,
+   "retentionPotential": 72,
+   "commentPotential": 80,
+   "sharePotential": 70,
+   "visualPotential": 65,
+   "timingAdvantage": 60
+  },
+  "score_reasons": "Demand: \"does AI make you dumber\" videos median 167k, brain-rot video 1.37M; students use AI daily. Gap: the study itself has 2 videos in 14 days with max 13 views. Momentum: covered by PsyPost, Futurism, Digital Trends 15-19 Dec. Retention: shocking number + fine print twist. Comments: \"do you use AI for homework?\". Share: send to study group. Visual: study desk, laptop, notebook. Timing: 3-6 days old.",
+  "sources": [
+   {
+    "url": "https://www.psypost.org/teens-using-homework-ai-trail-peers-by-nearly-9-cognitive-points-and-two-specific-thinking-skills-stand-out-researchers-find/",
+    "outlet": "PsyPost",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 6,
+    "note": ""
+   },
+   {
+    "url": "https://futurism.com/artificial-intelligence/teens-educational-chatbots-performance",
+    "outlet": "Futurism",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 3,
+    "note": ""
+   },
+   {
+    "url": "https://www.digitaltrends.com/computing/educational-ai-chatbots-for-learning-were-supposed-to-make-teens-smarter-turns-out-its-the-opposite",
+    "outlet": "Digital Trends",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 2,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=ai+homework+chatbot+study+test+scores",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "2 videos <14d, max 13 views"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=does+ai+make+you+dumber",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "median 167k, 1 video <14d (133k)"
+   }
+  ],
+  "risks": {
+   "saturation": 15,
+   "declining_interest": 30,
+   "factual_uncertainty": 25,
+   "production_complexity": 30,
+   "asset_availability": 15,
+   "copyright": 5,
+   "misleading": 55,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "\"Teens using homework AI scored 9 points lower\"",
+   "watch": "is AI making me worse? what is the catch?",
+   "comment": "confession: do you use it?",
+   "save": "how to use AI without losing the skill",
+   "share": "send to classmates"
+  },
+  "visual_concept": "Notebook and laptop on the study desk; a stack of index cards shrinks; a small glass card shows 100 vs 109; magnifier reveals \"only 40 teens\".",
+  "publishing_window": "Next 3-5 days",
+  "production_complexity": "low",
+  "facts_verified_2plus": true,
+  "used_before": false,
+  "content_gap": "Nobody explains the study and its limits for students",
+  "unmet_demand_evidence": "Evergreen \"AI makes you dumber\" demand",
+  "competitor_performance": "Topic videos 133k-1.37M but none about this study"
+ },
+ {
+  "topic": "Instagram hides unlabeled realistic AI posts from recommendations (+ \"Captured with a camera\" label)",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "policy rolling out since 2 Dec (19 days old)",
+  "scores": {
+   "audienceDemand": 74,
+   "contentGap": 80,
+   "trendMomentum": 40,
+   "retentionPotential": 76,
+   "commentPotential": 78,
+   "sharePotential": 72,
+   "visualPotential": 88,
+   "timingAdvantage": 40
+  },
+  "score_reasons": "Demand: label how-tos 19k-261k views; \"instagram ai content label\", \"instagram ai banning\" typed. Gap: \"instagram ai label\" has 6 videos <14d, top is an unrelated course (114k). Momentum fading: 19 days since TechCrunch. Visual strong. Timing: late.",
+  "sources": [
+   {
+    "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+    "outlet": "TechCrunch",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 19,
+    "note": ""
+   },
+   {
+    "url": "https://thenextweb.com/news/instagram-ai-label-realistic-images-recommendations",
+    "outlet": "The Next Web",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 19,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=instagram+ai+label",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "6 <14d; evergreen how-to 261k (2y)"
+   },
+   {
+    "url": "suggestqueries.google.com (ds=yt) seed=instagram ai",
+    "outlet": "YouTube autocomplete",
+    "type": "youtube_autocomplete",
+    "reliability": "medium",
+    "age_days": 0,
+    "note": "\"instagram ai content label\", \"instagram ai banning\""
+   }
+  ],
+  "risks": {
+   "saturation": 20,
+   "declining_interest": 50,
+   "factual_uncertainty": 20,
+   "production_complexity": 40,
+   "asset_availability": 20,
+   "copyright": 10,
+   "misleading": 15,
+   "short_lifespan": 50,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "\"Your post can lose reach without you knowing\"",
+   "watch": "what counts as realistic?",
+   "comment": "should AI be labeled?",
+   "save": "rules checklist",
+   "share": "send to creator friends"
+  },
+  "visual_concept": "Real camera vs AI print, label stamp, a feed that skips a post.",
+  "publishing_window": "Closing",
+  "production_complexity": "medium",
+  "facts_verified_2plus": true,
+  "used_before": false,
+  "content_gap": "What counts as realistic + camera label",
+  "unmet_demand_evidence": "evergreen label how-to searches",
+  "competitor_performance": "see 2026-12-20 cycle"
+ },
+ {
+  "topic": "Fortnite AI skins backlash: Epic CEO says \"all in on AI\"",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "rising (since 5-8 Dec)",
+  "scores": {
+   "audienceDemand": 88,
+   "contentGap": 35,
+   "trendMomentum": 70,
+   "retentionPotential": 70,
+   "commentPotential": 85,
+   "sharePotential": 72,
+   "visualPotential": 70,
+   "timingAdvantage": 55
+  },
+  "score_reasons": "Demand: \"fortnite ai\" 14 videos <14d, 8 over 100k (2.3M, 1.44M, 374k). Gap: saturated. Facts: Sweeney quote confirmed, but Epic has NOT confirmed AI was used on the disputed skins.",
+  "sources": [
+   {
+    "url": "https://www.vdoesports.gg/news/fortnite-skins-sweeney-says-epic-all-generative-art-claims/",
+    "outlet": "Voodoo Esports",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 13,
+    "note": ""
+   },
+   {
+    "url": "https://esports.gg/news/fortnite/fortnite-infinite-ai-skins-backlash/",
+    "outlet": "esports.gg",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 13,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=fortnite+ai",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "8 videos >100k in 14 days"
+   }
+  ],
+  "risks": {
+   "saturation": 80,
+   "declining_interest": 40,
+   "factual_uncertainty": 65,
+   "production_complexity": 45,
+   "asset_availability": 40,
+   "copyright": 40,
+   "misleading": 45,
+   "short_lifespan": 45,
+   "celebrity_dependence": 30
+  },
+  "psychology": {
+   "stop": "\"Is Fortnite AI now?\"",
+   "watch": "evidence",
+   "comment": "yes/no debate",
+   "save": "-",
+   "share": "gamer friends"
+  },
+  "visual_concept": "Controller + skin figure",
+  "publishing_window": "Late",
+  "production_complexity": "medium",
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "Saturated",
+  "unmet_demand_evidence": "huge",
+  "competitor_performance": "2.3M/1.44M/374k"
+ },
+ {
+  "topic": "Roblox Build: make a game by typing a prompt",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "rising (US rollout since 8 Dec)",
+  "scores": {
+   "audienceDemand": 90,
+   "contentGap": 30,
+   "trendMomentum": 70,
+   "retentionPotential": 70,
+   "commentPotential": 75,
+   "sharePotential": 70,
+   "visualPotential": 75,
+   "timingAdvantage": 50
+  },
+  "score_reasons": "Demand huge (\"roblox ai build\" 16 videos <14d, 6 >100k, 1.2M). Gap closed: big gaming creators covered it. Audience skews younger than 18-23.",
+  "sources": [
+   {
+    "url": "https://www.newsbreak.com/news/5058186137671-roblox-faces-backlash-over-ai-tool-that-lets-players-create-games-with-text-prompts",
+    "outlet": "NewsBreak",
+    "type": "news",
+    "reliability": "low",
+    "age_days": 10,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=roblox+ai+build",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "16 <14d, 6 >100k"
+   }
+  ],
+  "risks": {
+   "saturation": 85,
+   "declining_interest": 35,
+   "factual_uncertainty": 40,
+   "production_complexity": 50,
+   "asset_availability": 40,
+   "copyright": 30,
+   "misleading": 50,
+   "short_lifespan": 45,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "\"Make a Roblox game by typing\"",
+   "watch": "how",
+   "comment": "would you?",
+   "save": "-",
+   "share": "friends"
+  },
+  "visual_concept": "Phone with blocky game building itself",
+  "publishing_window": "Closing",
+  "production_complexity": "high",
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "Saturated",
+  "unmet_demand_evidence": "huge",
+  "competitor_performance": "1.2M/450k/233k"
+ },
+ {
+  "topic": "AI chatbot toys pulled from Amazon, Walmart, eBay after PIRG tests",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "rising (19-20 Dec, Christmas)",
+  "scores": {
+   "audienceDemand": 62,
+   "contentGap": 45,
+   "trendMomentum": 70,
+   "retentionPotential": 60,
+   "commentPotential": 62,
+   "sharePotential": 72,
+   "visualPotential": 70,
+   "timingAdvantage": 75
+  },
+  "score_reasons": "NBC tests 1.14M/712k (3w); 11 videos <14d. Audience: gift for younger siblings, not for 18-23 themselves.",
+  "sources": [
+   {
+    "url": "https://aiweekly.co/alerts/amazon-walmart-ebay-pull-ai-chatbot-toys-after-pirg-report",
+    "outlet": "AI Weekly (CBS News)",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 2,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=ai+toys+pulled",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "11 <14d, 7NEWS 51k/1d"
+   }
+  ],
+  "risks": {
+   "saturation": 55,
+   "declining_interest": 40,
+   "factual_uncertainty": 30,
+   "production_complexity": 40,
+   "asset_availability": 30,
+   "copyright": 10,
+   "misleading": 30,
+   "short_lifespan": 60,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "\"Don't gift this AI toy\"",
+   "watch": "which toys",
+   "comment": "would you buy?",
+   "save": "gift checklist",
+   "share": "parents/siblings"
+  },
+  "visual_concept": "Plush toy with glowing speaker",
+  "publishing_window": "Before 25 Dec",
+  "production_complexity": "medium",
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "Covered by big news",
+  "unmet_demand_evidence": "gift season",
+  "competitor_performance": "NBC 1.14M"
+ },
+ {
+  "topic": "X hides post view counts from the feed",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "new (15 Dec)",
+  "scores": {
+   "audienceDemand": 45,
+   "contentGap": 70,
+   "trendMomentum": 40,
+   "retentionPotential": 50,
+   "commentPotential": 55,
+   "sharePotential": 40,
+   "visualPotential": 45,
+   "timingAdvantage": 40
+  },
+  "score_reasons": "Small demand (\"x view count grok\": 2 <14d, max 122). Not really an AI story; Grok-button claim not confirmed by GadgetBond.",
+  "sources": [
+   {
+    "url": "https://gadgetbond.com/x-removes-view-counts/",
+    "outlet": "GadgetBond",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 6,
+    "note": ""
+   },
+   {
+    "url": "https://www.socialmediatoday.com/news/x-removes-post-view-counts-in-the-main-feed/886128/",
+    "outlet": "Social Media Today",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 6,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=x+view+count+grok",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "max 122"
+   }
+  ],
+  "risks": {
+   "saturation": 15,
+   "declining_interest": 45,
+   "factual_uncertainty": 40,
+   "production_complexity": 30,
+   "asset_availability": 20,
+   "copyright": 10,
+   "misleading": 40,
+   "short_lifespan": 50,
+   "celebrity_dependence": 10
+  },
+  "psychology": {
+   "stop": "\"X hid your views\"",
+   "watch": "where to see them",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "Phone feed",
+  "publishing_window": "Now",
+  "production_complexity": "low",
+  "facts_verified_2plus": true,
+  "used_before": false,
+  "content_gap": "-",
+  "unmet_demand_evidence": "low",
+  "competitor_performance": "122 max"
+ },
+ {
+  "topic": "YouTube Music will label AI-generated songs",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "new (mid-Dec)",
+  "scores": {
+   "audienceDemand": 62,
+   "contentGap": 55,
+   "trendMomentum": 55,
+   "retentionPotential": 58,
+   "commentPotential": 65,
+   "sharePotential": 55,
+   "visualPotential": 60,
+   "timingAdvantage": 55
+  },
+  "score_reasons": "\"youtube music ai label\": 12 <14d, max 31k. Overlaps 8 Dec AI-music rules video. Single source.",
+  "sources": [
+   {
+    "url": "https://shareabletldr.substack.com/p/december-17-the-latest-social-media",
+    "outlet": "Shareable TLDR",
+    "type": "newsletter",
+    "reliability": "low",
+    "age_days": 4,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=youtube+music+ai+label",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "12 <14d, max 31k"
+   }
+  ],
+  "risks": {
+   "saturation": 45,
+   "declining_interest": 35,
+   "factual_uncertainty": 55,
+   "production_complexity": 40,
+   "asset_availability": 25,
+   "copyright": 20,
+   "misleading": 30,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "\"YouTube now tags AI songs\"",
+   "watch": "how",
+   "comment": "fair?",
+   "save": "-",
+   "share": "music friends"
+  },
+  "visual_concept": "Speaker + label",
+  "publishing_window": "Now",
+  "production_complexity": "medium",
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "Partly covered",
+  "unmet_demand_evidence": "medium",
+  "competitor_performance": "31k max"
+ },
+ {
+  "topic": "Snapchat My AI now makes quizzes and flashcards",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "new (16 Dec)",
+  "scores": {
+   "audienceDemand": 58,
+   "contentGap": 85,
+   "trendMomentum": 45,
+   "retentionPotential": 62,
+   "commentPotential": 55,
+   "sharePotential": 60,
+   "visualPotential": 70,
+   "timingAdvantage": 55
+  },
+  "score_reasons": "Gap total (\"snapchat my ai quiz\" 1 <14d, 4 views) but demand for the feature is unproven; only newsletter sources found today.",
+  "sources": [
+   {
+    "url": "https://shareabletldr.substack.com/p/december-17-the-latest-social-media",
+    "outlet": "Shareable TLDR",
+    "type": "newsletter",
+    "reliability": "low",
+    "age_days": 4,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=snapchat+my+ai+quiz",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "1 <14d, 4 views"
+   }
+  ],
+  "risks": {
+   "saturation": 10,
+   "declining_interest": 40,
+   "factual_uncertainty": 45,
+   "production_complexity": 35,
+   "asset_availability": 25,
+   "copyright": 10,
+   "misleading": 20,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "\"Snapchat can quiz you now\"",
+   "watch": "how",
+   "comment": "would you study on Snap?",
+   "save": "study tip",
+   "share": "classmates"
+  },
+  "visual_concept": "Phone with flashcards",
+  "publishing_window": "Now",
+  "production_complexity": "medium",
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "No explainer",
+  "unmet_demand_evidence": "unproven",
+  "competitor_performance": "-"
+ },
+ {
+  "topic": "AI detectors falsely flag students (finals season)",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "evergreen",
+  "scores": {
+   "audienceDemand": 72,
+   "contentGap": 70,
+   "trendMomentum": 35,
+   "retentionPotential": 68,
+   "commentPotential": 75,
+   "sharePotential": 70,
+   "visualPotential": 60,
+   "timingAdvantage": 50
+  },
+  "score_reasons": "Evergreen demand (\"ai detector false positive\" median 16k, 214k); 1 video <14d. No fresh news hook today.",
+  "sources": [
+   {
+    "url": "https://www.youtube.com/results?search_query=ai+detector+false+positive",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "1 <14d; median 16k"
+   },
+   {
+    "url": "suggestqueries.google.com (ds=yt) seed=ai detector",
+    "outlet": "YouTube autocomplete",
+    "type": "youtube_autocomplete",
+    "reliability": "medium",
+    "age_days": 0,
+    "note": "\"ai detector false positive\", \"for turnitin\""
+   }
+  ],
+  "risks": {
+   "saturation": 25,
+   "declining_interest": 30,
+   "factual_uncertainty": 40,
+   "production_complexity": 30,
+   "asset_availability": 20,
+   "copyright": 10,
+   "misleading": 35,
+   "short_lifespan": 20,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "\"Flagged for AI you didn't use?\"",
+   "watch": "what to do",
+   "comment": "has it happened?",
+   "save": "steps",
+   "share": "classmates"
+  },
+  "visual_concept": "Essay with red stamp",
+  "publishing_window": "Any",
+  "production_complexity": "low",
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "Steps if flagged",
+  "unmet_demand_evidence": "evergreen",
+  "competitor_performance": "214k old"
+ },
+ {
+  "topic": "Grok Build makes iPhone apps without a Mac",
+  "audience": "18-23",
+  "bucket": "experimental",
+  "trend_direction": "new (20 Dec)",
+  "scores": {
+   "audienceDemand": 55,
+   "contentGap": 60,
+   "trendMomentum": 60,
+   "retentionPotential": 55,
+   "commentPotential": 50,
+   "sharePotential": 50,
+   "visualPotential": 60,
+   "timingAdvantage": 60
+  },
+  "score_reasons": "Developer-leaning; 3 videos <14d (max 108k). One source.",
+  "sources": [
+   {
+    "url": "https://aienews.org/digest/2026-12-20/",
+    "outlet": "AI eNews digest",
+    "type": "aggregator",
+    "reliability": "low",
+    "age_days": 1,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=grok+build+iphone+app",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "3 <14d"
+   }
+  ],
+  "risks": {
+   "saturation": 35,
+   "declining_interest": 40,
+   "factual_uncertainty": 50,
+   "production_complexity": 45,
+   "asset_availability": 30,
+   "copyright": 10,
+   "misleading": 35,
+   "short_lifespan": 45,
+   "celebrity_dependence": 10
+  },
+  "psychology": {
+   "stop": "\"Build an iPhone app with no Mac\"",
+   "watch": "how",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "Phone app assembling",
+  "publishing_window": "Now",
+  "production_complexity": "medium",
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "-",
+  "unmet_demand_evidence": "-",
+  "competitor_performance": "108k"
+ },
+ {
+  "topic": "Gemini Helium: Google's new model in the Gemini app",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "rising (19 Dec)",
+  "scores": {
+   "audienceDemand": 80,
+   "contentGap": 25,
+   "trendMomentum": 80,
+   "retentionPotential": 55,
+   "commentPotential": 50,
+   "sharePotential": 45,
+   "visualPotential": 50,
+   "timingAdvantage": 60
+  },
+  "score_reasons": "Saturated: 20 videos <14d, 5 >100k (947k). Mostly benchmark/developer framing.",
+  "sources": [
+   {
+    "url": "https://aiweekly.co/alerts/google-ships-gemini-helium-at-150m-tokens-cuts-output-40",
+    "outlet": "AI Weekly",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 2,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=gemini+helium",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "20 <14d, 5 >100k"
+   }
+  ],
+  "risks": {
+   "saturation": 85,
+   "declining_interest": 30,
+   "factual_uncertainty": 30,
+   "production_complexity": 40,
+   "asset_availability": 20,
+   "copyright": 10,
+   "misleading": 30,
+   "short_lifespan": 50,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "\"Google's newest AI\"",
+   "watch": "vs ChatGPT",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "Laptop",
+  "publishing_window": "Now",
+  "production_complexity": "medium",
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "Saturated",
+  "unmet_demand_evidence": "high",
+  "competitor_performance": "947k"
+ },
+ {
+  "topic": "Meta Muse Glimmer 1.5: free AI you can run on your own PC",
+  "audience": "18-23",
+  "bucket": "experimental",
+  "trend_direction": "rising (18-19 Dec)",
+  "scores": {
+   "audienceDemand": 60,
+   "contentGap": 40,
+   "trendMomentum": 70,
+   "retentionPotential": 50,
+   "commentPotential": 45,
+   "sharePotential": 45,
+   "visualPotential": 45,
+   "timingAdvantage": 55
+  },
+  "score_reasons": "19 videos <14d, mostly developer channels (111k); needs a strong PC, little relevance for most 18-23.",
+  "sources": [
+   {
+    "url": "https://aiweekly.co/alerts/meta-opens-30b-muse-glimmer-15-under-apache-20-tops-open-weights-intelligence",
+    "outlet": "AI Weekly",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 2,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=muse+glimmer",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "19 <14d"
+   }
+  ],
+  "risks": {
+   "saturation": 60,
+   "declining_interest": 35,
+   "factual_uncertainty": 30,
+   "production_complexity": 45,
+   "asset_availability": 30,
+   "copyright": 10,
+   "misleading": 40,
+   "short_lifespan": 50,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "\"Free AI on your PC\"",
+   "watch": "how",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "Laptop",
+  "publishing_window": "Now",
+  "production_complexity": "medium",
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "-",
+  "unmet_demand_evidence": "dev",
+  "competitor_performance": "111k"
+ },
+ {
+  "topic": "ByteDance lets creators rent celebrity likenesses by the second (Seedance 2.6)",
+  "audience": "18-23",
+  "bucket": "experimental",
+  "trend_direction": "new (20 Dec)",
+  "scores": {
+   "audienceDemand": 55,
+   "contentGap": 60,
+   "trendMomentum": 60,
+   "retentionPotential": 62,
+   "commentPotential": 70,
+   "sharePotential": 60,
+   "visualPotential": 55,
+   "timingAdvantage": 55
+  },
+  "score_reasons": "4 videos <14d (max 42k). Celebrity dependence and partner backlash; single aggregator source for the rental detail.",
+  "sources": [
+   {
+    "url": "https://aienews.org/digest/2026-12-20/",
+    "outlet": "AI eNews digest",
+    "type": "aggregator",
+    "reliability": "low",
+    "age_days": 1,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=bytedance+celebrity+likeness+ai",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "4 <14d"
+   }
+  ],
+  "risks": {
+   "saturation": 30,
+   "declining_interest": 40,
+   "factual_uncertainty": 60,
+   "production_complexity": 50,
+   "asset_availability": 50,
+   "copyright": 50,
+   "misleading": 45,
+   "short_lifespan": 45,
+   "celebrity_dependence": 70
+  },
+  "psychology": {
+   "stop": "\"Rent a movie star for AI\"",
+   "watch": "how much",
+   "comment": "creepy?",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "Now",
+  "production_complexity": "high",
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "-",
+  "unmet_demand_evidence": "-",
+  "competitor_performance": "42k"
+ },
+ {
+  "topic": "California AI companion rules from 1 Jan (age checks + break reminders)",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "rising toward 1 Jan",
+  "scores": {
+   "audienceDemand": 60,
+   "contentGap": 55,
+   "trendMomentum": 60,
+   "retentionPotential": 60,
+   "commentPotential": 65,
+   "sharePotential": 55,
+   "visualPotential": 50,
+   "timingAdvantage": 70
+  },
+  "score_reasons": "9 videos <14d (NBC Bay Area 95k). US-state only; covered 20 Dec cycle at 63.9.",
+  "sources": [
+   {
+    "url": "https://www.youtube.com/results?search_query=california+ai+chatbot+law",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "9 <14d, 95k"
+   },
+   {
+    "url": "https://text.npr.org/nx-s1-6081325",
+    "outlet": "NPR",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 2,
+    "note": "related: states suing AI companies"
+   }
+  ],
+  "risks": {
+   "saturation": 45,
+   "declining_interest": 35,
+   "factual_uncertainty": 45,
+   "production_complexity": 45,
+   "asset_availability": 30,
+   "copyright": 10,
+   "misleading": 35,
+   "short_lifespan": 50,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "\"New AI chatbot rules 1 Jan\"",
+   "watch": "what changes",
+   "comment": "fair?",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "Before 1 Jan",
+  "production_complexity": "medium",
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "-",
+  "unmet_demand_evidence": "-",
+  "competitor_performance": "95k"
+ },
+ {
+  "topic": "AI bots now make phone calls for people (2.6M calls since July, Pindrop)",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "rising",
+  "scores": {
+   "audienceDemand": 65,
+   "contentGap": 55,
+   "trendMomentum": 55,
+   "retentionPotential": 62,
+   "commentPotential": 62,
+   "sharePotential": 60,
+   "visualPotential": 60,
+   "timingAdvantage": 50
+  },
+  "score_reasons": "\"ai calls for you bot\": 0 videos <14d; old viral videos 2.9-14M. One source (BBC via AI Weekly).",
+  "sources": [
+   {
+    "url": "https://aiweekly.co/alerts/pindrop-26m-ai-bot-calls-hit-us-call-centres-since-july",
+    "outlet": "AI Weekly (BBC)",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 1,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=ai+calls+for+you+bot",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "0 <14d; old 2.9M-14M"
+   }
+  ],
+  "risks": {
+   "saturation": 20,
+   "declining_interest": 35,
+   "factual_uncertainty": 45,
+   "production_complexity": 40,
+   "asset_availability": 25,
+   "copyright": 10,
+   "misleading": 35,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "\"That call might be AI\"",
+   "watch": "how many",
+   "comment": "have you?",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "Phone ringing",
+  "publishing_window": "Now",
+  "production_complexity": "medium",
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "-",
+  "unmet_demand_evidence": "old viral",
+  "competitor_performance": "-"
+ },
+ {
+  "topic": "PixVerse V7 makes 60-second AI videos from one prompt",
+  "audience": "18-23",
+  "bucket": "experimental",
+  "trend_direction": "new (16 Dec)",
+  "scores": {
+   "audienceDemand": 55,
+   "contentGap": 40,
+   "trendMomentum": 60,
+   "retentionPotential": 55,
+   "commentPotential": 40,
+   "sharePotential": 50,
+   "visualPotential": 60,
+   "timingAdvantage": 50
+  },
+  "score_reasons": "18 tutorials <14d (105k). Overlaps 18 Dec Muse Video 2 video.",
+  "sources": [
+   {
+    "url": "https://aienews.org/digest/2026-12-20/",
+    "outlet": "AI eNews digest",
+    "type": "aggregator",
+    "reliability": "low",
+    "age_days": 1,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=pixverse+60+second",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "18 <14d"
+   }
+  ],
+  "risks": {
+   "saturation": 70,
+   "declining_interest": 40,
+   "factual_uncertainty": 50,
+   "production_complexity": 45,
+   "asset_availability": 40,
+   "copyright": 30,
+   "misleading": 40,
+   "short_lifespan": 45,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "\"60-second AI video\"",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "Now",
+  "production_complexity": "medium",
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "-",
+  "unmet_demand_evidence": "-",
+  "competitor_performance": "105k"
+ },
+ {
+  "topic": "AI and disappearing entry-level jobs for Gen Z",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "stable-high",
+  "scores": {
+   "audienceDemand": 80,
+   "contentGap": 40,
+   "trendMomentum": 50,
+   "retentionPotential": 62,
+   "commentPotential": 72,
+   "sharePotential": 62,
+   "visualPotential": 45,
+   "timingAdvantage": 40
+  },
+  "score_reasons": "Big demand (Breaking Points 442k/6d) but no single new fact today; many big channels.",
+  "sources": [
+   {
+    "url": "https://www.youtube.com/results?search_query=ai+entry+level+jobs+gen+z",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "4 <14d, 442k"
+   },
+   {
+    "url": "https://www.ft.com/content/c8957bce-8be5-4fad-8567-1c4384f098da",
+    "outlet": "Financial Times",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 2,
+    "note": ""
+   }
+  ],
+  "risks": {
+   "saturation": 65,
+   "declining_interest": 30,
+   "factual_uncertainty": 50,
+   "production_complexity": 40,
+   "asset_availability": 20,
+   "copyright": 10,
+   "misleading": 45,
+   "short_lifespan": 20,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "\"First jobs are vanishing\"",
+   "watch": "why",
+   "comment": "your field?",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "Any",
+  "production_complexity": "medium",
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "-",
+  "unmet_demand_evidence": "high",
+  "competitor_performance": "442k"
+ },
+ {
+  "topic": "Suno Visuals turns AI songs into music videos",
+  "audience": "18-23",
+  "bucket": "experimental",
+  "trend_direction": "old (launched 17 Nov)",
+  "scores": {
+   "audienceDemand": 55,
+   "contentGap": 55,
+   "trendMomentum": 25,
+   "retentionPotential": 55,
+   "commentPotential": 45,
+   "sharePotential": 50,
+   "visualPotential": 65,
+   "timingAdvantage": 20
+  },
+  "score_reasons": "Launched 17 Nov (34 days old); 1 video <14d.",
+  "sources": [
+   {
+    "url": "https://letsdatascience.com/news/suno-launches-visuals-to-build-music-videos-from-15-second-c-c99d3efd",
+    "outlet": "Let's Data Science",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 34,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=suno+visuals",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "1 <14d; Suno tutorial 90k"
+   }
+  ],
+  "risks": {
+   "saturation": 30,
+   "declining_interest": 60,
+   "factual_uncertainty": 25,
+   "production_complexity": 45,
+   "asset_availability": 30,
+   "copyright": 30,
+   "misleading": 30,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "Late",
+  "production_complexity": "medium",
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "-",
+  "unmet_demand_evidence": "-",
+  "competitor_performance": "90k"
+ },
+ {
+  "topic": "HSBC blocks customers from linking AI tools to their bank accounts",
+  "audience": "18-23",
+  "bucket": "experimental",
+  "trend_direction": "new (19 Dec)",
+  "scores": {
+   "audienceDemand": 40,
+   "contentGap": 70,
+   "trendMomentum": 50,
+   "retentionPotential": 50,
+   "commentPotential": 50,
+   "sharePotential": 45,
+   "visualPotential": 40,
+   "timingAdvantage": 50
+  },
+  "score_reasons": "UK bank only; one source (The Times, paywalled).",
+  "sources": [
+   {
+    "url": "https://www.thetimes.com/business/technology/article/hsbc-blocks-customers-from-linking-ai-tools-to-accounts-shvp989cf",
+    "outlet": "The Times",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 2,
+    "note": ""
+   }
+  ],
+  "risks": {
+   "saturation": 10,
+   "declining_interest": 40,
+   "factual_uncertainty": 50,
+   "production_complexity": 40,
+   "asset_availability": 30,
+   "copyright": 10,
+   "misleading": 30,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "Now",
+  "production_complexity": "medium",
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "-",
+  "unmet_demand_evidence": "-",
+  "competitor_performance": "-"
+ },
+ {
+  "topic": "Anthropic blocks next Opus from pretraining research",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: not for this audience (research policy)",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "OpenAI BSD/Millennium proof claims",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: science, no change for 18-23",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "OpenAI Codex research-decisions study",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: developer/research",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Nvidia neocloud vetting rules",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: industry",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "FAA SMART AI whistleblower",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: not their apps",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Neel Nanda leaves DeepMind",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: industry people story",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Microsoft post-quantum deadline",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: enterprise",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Newsweek copyright class action vs OpenAI",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: legal, no user change yet",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Mistral 5 Flash/Nano",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: developer-only",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Inworld STT-1.5",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: developer-only",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Google SpannerCG",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: developer-only",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Gemini Decision 2",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: developer-only",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Physical Intelligence $1.5B raise",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: funding",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Anthropic $2T valuation / Nasdaq 100",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: stocks",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Senate AI chip export bills",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: policy, no user change",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "GPT-6.3 Astra shredded-paper/PIN viral clips",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: unverified viral claims",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Perplexity agent $105M on Slack",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: enterprise",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Meta Muse default assistant on Android",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: minor",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Instagram standalone DMs app (EEA/India)",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: not AI",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "TikTok Promi sales agent",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: advertisers",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "TikTok ad-free EU subscription",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: not AI",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "YouTube Shorts teleprompter",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: not AI news",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Instagram Edits AI fonts/restyle",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: Edits covered 11 Dec",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "ChatGPT GPT-Live-1.2",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: covered 20 Dec slot 2",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Character.AI sale",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: covered 20 Dec slot 1",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Claude Quick Write",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: covered 19 Dec",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "EFF Just the Links",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: covered 19 Dec",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "ChatGPT Skydive reviews/security",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: covered 16 Dec",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Gemini Agent",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: covered 15 Dec",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Meta AI device review (India)",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: low relevance",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "AI fashion models disclosure",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: low relevance",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Chalamet SNL AI guardrails speech",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: celebrity, no user change",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "English schools AI policy",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: UK schools, under-18",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Most Americans fear AI crisis poll",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: no actionable change",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Seedance 2.6 partner backlash",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: merged into ByteDance likeness candidate",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ }
+]

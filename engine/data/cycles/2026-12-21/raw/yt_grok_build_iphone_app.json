@@ -1,0 +1,209 @@
+{
+ "source": "youtube_search",
+ "query": "grok build iphone app",
+ "url": "https://www.youtube.com/results?search_query=grok%20build%20iphone%20app",
+ "fetched_at": "2026-12-21T01:25:02+00:00",
+ "reliability": "high (platform data, public counts)",
+ "results": [
+  {
+   "title": "Build and Deploy an app with Grok 3 (in under 3 minutes)",
+   "channel": "Matt Palmer",
+   "views": 31494,
+   "published": "1y ago",
+   "age_days": 365,
+   "length": "2:50",
+   "id": "pvOsDB3xUWg",
+   "views_per_day": 86
+  },
+  {
+   "title": "How to Create a Mobile App With Grok AI (Full Guide 2026)",
+   "channel": "AI Mastery",
+   "views": 6798,
+   "published": "11mo ago",
+   "age_days": 334.4,
+   "length": "2:50",
+   "id": "n92-zMC5cKE",
+   "views_per_day": 20
+  },
+  {
+   "title": "How to Build a Mobile App with Grok AI for Android & iOS Step by Step 2026",
+   "channel": "AiGuidePath",
+   "views": 2478,
+   "published": "3mo ago",
+   "age_days": 91.2,
+   "length": "9:50",
+   "id": "tUZTD1QDoxc",
+   "views_per_day": 27
+  },
+  {
+   "title": "How to Create a Mobile App With Grok AI Easily 2026",
+   "channel": "PMN Online",
+   "views": 2445,
+   "published": "3mo ago",
+   "age_days": 91.2,
+   "length": "3:55",
+   "id": "apZ72fJxfdk",
+   "views_per_day": 27
+  },
+  {
+   "title": "How I Use Grok Bot on My iPhone to Run My Life",
+   "channel": "Tech with Jerad (How I Use This)",
+   "views": 7630,
+   "published": "1mo ago",
+   "age_days": 30.4,
+   "length": "7:19",
+   "id": "V-5MHw0nOr4",
+   "views_per_day": 251
+  },
+  {
+   "title": "Don't Launch Your Grok Build App Until You Watch This",
+   "channel": "AI Biceps",
+   "views": 1416,
+   "published": "6mo ago",
+   "age_days": 182.4,
+   "length": "7:04",
+   "id": "sSzkH8_xUNY",
+   "views_per_day": 8
+  },
+  {
+   "title": "What's new in Grok Bot - Dec 7, 2026",
+   "channel": "Matt Palmer",
+   "views": 108024,
+   "published": "12d ago",
+   "age_days": 12,
+   "length": "6:15",
+   "id": "ANgAdOO_Vj4",
+   "views_per_day": 9002
+  },
+  {
+   "title": "Grok Bot Can Now Control Apps on Your Phone!",
+   "channel": "Julian Goldie SEO",
+   "views": 44583,
+   "published": "1mo ago",
+   "age_days": 30.4,
+   "length": "8:00",
+   "id": "dw7RY-GTR8c",
+   "views_per_day": 1467
+  },
+  {
+   "title": "GrokBot Is Just Showing Off at This Point (4 New Upgrades)",
+   "channel": "Kacper Rutkiewicz | AI Made Simple",
+   "views": 38030,
+   "published": "4d ago",
+   "age_days": 4,
+   "length": "17:11",
+   "id": "tN99z9pubeI",
+   "views_per_day": 9508
+  },
+  {
+   "title": "How To Create A Mobile App With Grok AI [2026 Guide]",
+   "channel": "Brian's Solutions",
+   "views": 2699,
+   "published": "8mo ago",
+   "age_days": 243.2,
+   "length": "2:43",
+   "id": "trKfbw5g8gM",
+   "views_per_day": 11
+  },
+  {
+   "title": "Grok Bot Can Now Use Your iPhone Apps (Full Setup + Live Test)",
+   "channel": "Marlon Roldan ",
+   "views": 29199,
+   "published": "1mo ago",
+   "age_days": 30.4,
+   "length": "7:54",
+   "id": "uZMtQa2sM-E",
+   "views_per_day": 960
+  },
+  {
+   "title": "Deploy Grok Build AI App LIVE on the Internet (FREE Step-by-Step)",
+   "channel": "AI Biceps",
+   "views": 899,
+   "published": "5mo ago",
+   "age_days": 152.0,
+   "length": "11:41",
+   "id": "i_I8NFaoGL0",
+   "views_per_day": 6
+  },
+  {
+   "title": "Grok Build Mode Made 3 Apps On Its Own. One Small Change Broke It",
+   "channel": "M Two M",
+   "views": 2002,
+   "published": "4mo ago",
+   "age_days": 121.6,
+   "length": "11:33",
+   "id": "eB35BNVriZk",
+   "views_per_day": 16
+  },
+  {
+   "title": "Vibe Coding with Grok Build is Blowing My Mind",
+   "channel": "Vibe Code Guild",
+   "views": 8272,
+   "published": "5mo ago",
+   "age_days": 152.0,
+   "length": "13:52",
+   "id": "tjMJTbHXL6g",
+   "views_per_day": 54
+  },
+  {
+   "title": "How To Use Grok Build [Easy Guide]",
+   "channel": "Micheal Teaches - AI & Web Hosting",
+   "views": 1276,
+   "published": "1mo ago",
+   "age_days": 30.4,
+   "length": "2:54",
+   "id": "pFJL6sEhY1w",
+   "views_per_day": 42
+  },
+  {
+   "title": "Grok Build Fundamentals: Build a Real App in less than 10 Minutes.",
+   "channel": "Joe DeRomanis",
+   "views": 172,
+   "published": "11d ago",
+   "age_days": 11,
+   "length": "9:46",
+   "id": "xqtP9bdkQkQ",
+   "views_per_day": 16
+  },
+  {
+   "title": "Build iPhone Apps Without Owning a Mac? (Grok Build Cloud Macs)",
+   "channel": null,
+   "views": 807,
+   "published": null,
+   "age_days": null,
+   "length": "short",
+   "id": "dC6XRTg5rdg",
+   "views_per_day": null
+  },
+  {
+   "title": "Grok App Builder: Create & Launch Apps Instantly #grok",
+   "channel": null,
+   "views": null,
+   "published": null,
+   "age_days": null,
+   "length": "short",
+   "id": "qginQwvhuwo",
+   "views_per_day": null
+  },
+  {
+   "title": "Grok Build on Mac: AI builds your iPhone app",
+   "channel": null,
+   "views": 176,
+   "published": null,
+   "age_days": null,
+   "length": "short",
+   "id": "YaU1x2Afx1g",
+   "views_per_day": null
+  },
+  {
+   "title": "Grok Can Build an App and Put It Online",
+   "channel": null,
+   "views": null,
+   "published": null,
+   "age_days": null,
+   "length": "short",
+   "id": "GLNnZFv2efM",
+   "views_per_day": null
+  }
+ ]
+}
