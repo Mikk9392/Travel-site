@@ -1,0 +1,199 @@
+{
+ "source": "youtube_search",
+ "query": "claude opus 5.6",
+ "url": "https://www.youtube.com/results?search_query=claude%20opus%205.6",
+ "fetched_at": "2026-12-22T01:25:38+00:00",
+ "reliability": "high (platform data, public counts)",
+ "results": [
+  {
+   "title": "Anthropic Just Dropped Claude Opus 5.6 (Full Breakdown)",
+   "channel": "Brock Mesarich | AI for Non Techies",
+   "views": 163138,
+   "published": "4h ago",
+   "age_days": 0.17,
+   "length": "6:19",
+   "id": "0RiE31ixq7A",
+   "views_per_day": 326276
+  },
+  {
+   "title": "Claude Opus 5.6 Is the Most Confusing AI I\u2019ve Ever Used",
+   "channel": "Matthew Berman",
+   "views": 168813,
+   "published": "5h ago",
+   "age_days": 0.21,
+   "length": "18:39",
+   "id": "8uLH3ik23T0",
+   "views_per_day": 337626
+  },
+  {
+   "title": "Claude Opus 5.6 in 7 Minutes",
+   "channel": "Developers Digest",
+   "views": 3313,
+   "published": "2h ago",
+   "age_days": 0.08,
+   "length": "6:47",
+   "id": "uvhlH0SY9K0",
+   "views_per_day": 6626
+  },
+  {
+   "title": "I Tested Opus 5.6 (Full Breakdown vs Astra-6.3 & Gemini 4 Neon)",
+   "channel": "Peter Yang",
+   "views": 97664,
+   "published": "5h ago",
+   "age_days": 0.21,
+   "length": "24:07",
+   "id": "OMM7JFrMXQM",
+   "views_per_day": 195328
+  },
+  {
+   "title": "So I've Had Claude Opus 5.6 for a While Now...",
+   "channel": "Matt Shumer",
+   "views": 44523,
+   "published": "5h ago",
+   "age_days": 0.21,
+   "length": "5:10",
+   "id": "5vi4xNwRLQo",
+   "views_per_day": 89046
+  },
+  {
+   "title": "Claude 5.6 Is Finally Here - Everything You Need to Know",
+   "channel": "Duncan Rogoff | Learn Claude Code",
+   "views": 7743,
+   "published": "3h ago",
+   "age_days": 0.12,
+   "length": "9:32",
+   "id": "GSMXF1i7tus",
+   "views_per_day": 15486
+  },
+  {
+   "title": "Claude Opus 5.6 & Sonnet 5.6 are INSANE! Anthropic Just Took the #1 Spot! (Fully Tested)",
+   "channel": "WorldofAI",
+   "views": 49697,
+   "published": "4h ago",
+   "age_days": 0.17,
+   "length": "16:56",
+   "id": "87XY6g1I0is",
+   "views_per_day": 99394
+  },
+  {
+   "title": "Claude Opus & Sonnet 5.6 LIVE Testing",
+   "channel": "Bijan Bowen",
+   "views": 82920,
+   "published": "Streamed 4h ago",
+   "age_days": 0.17,
+   "length": "1:33:38",
+   "id": "9rlQVp_NToM",
+   "views_per_day": 165840
+  },
+  {
+   "title": "\ud83d\udd34 Live - Claude Opus 5.6 Is Here, Testing It in 3D & Games",
+   "channel": "Stefan 3D AI",
+   "views": 77599,
+   "published": "Streamed 1h ago",
+   "age_days": 0.04,
+   "length": "3:44:21",
+   "id": "8m2xg4GdbSQ",
+   "views_per_day": 155198
+  },
+  {
+   "title": "New Opus 5.6 vs Astra 6.3 Tested \u2014 Claude Code Is SO Back",
+   "channel": "Rob Shocks - Switch Dimension",
+   "views": 5610,
+   "published": "2h ago",
+   "age_days": 0.08,
+   "length": "9:23",
+   "id": "kvgxO-RFg7M",
+   "views_per_day": 11220
+  },
+  {
+   "title": "\ud83d\udd34 Claude Opus 5.6 is the scariest model ever",
+   "channel": "Alex Finn",
+   "views": 9384,
+   "published": "Streamed 23\u00a0min ago",
+   "age_days": 0.02,
+   "length": "2:17:58",
+   "id": "VXsC700A3RM",
+   "views_per_day": 18768
+  },
+  {
+   "title": "Claude Opus 5.6 Just KILLED AI Slop Forever (Blind Test)",
+   "channel": "Income stream surfers",
+   "views": 230,
+   "published": "1h ago",
+   "age_days": 0.04,
+   "length": "6:52",
+   "id": "gQpZytAIVIw",
+   "views_per_day": 460
+  },
+  {
+   "title": "Claude Opus 5.6 is wild...people are going CRAZY on X",
+   "channel": "Code Bear",
+   "views": 2656,
+   "published": "2h ago",
+   "age_days": 0.08,
+   "length": "8:01",
+   "id": "ydnPDk3_svQ",
+   "views_per_day": 5312
+  },
+  {
+   "title": "Opus 5.6 vs GPT-6.3 Astra: Who wins ?",
+   "channel": "Devanshu Goyal",
+   "views": 26733,
+   "published": "5h ago",
+   "age_days": 0.21,
+   "length": "18:42",
+   "id": "vZw3C1OoQpk",
+   "views_per_day": 53466
+  },
+  {
+   "title": "Claude Opus 5.6 and Sonnet 5.6 is Here...they are better than expected",
+   "channel": "Code Bear",
+   "views": 32403,
+   "published": "5h ago",
+   "age_days": 0.21,
+   "length": "8:01",
+   "id": "1xAn2N198j8",
+   "views_per_day": 64806
+  },
+  {
+   "title": "Anthropic Just Dropped Claude Opus 5.6 (HUGE UPDATE)",
+   "channel": "Taha El Harti | Making AI Useful",
+   "views": 4198,
+   "published": "4h ago",
+   "age_days": 0.17,
+   "length": "5:38",
+   "id": "HQcEu9P7_nM",
+   "views_per_day": 8396
+  },
+  {
+   "title": "Claude Opus 5.6 at Minimum Already Surpasses 5.5 at Maximum",
+   "channel": "ViktorKav",
+   "views": 4773,
+   "published": "2h ago",
+   "age_days": 0.08,
+   "length": "16:35",
+   "id": "pa5dGCZrlMU",
+   "views_per_day": 9546
+  },
+  {
+   "title": "Claude Opus 5.6 is here! ChatGPT can't keep up anymore!",
+   "channel": "ZELDOgiq",
+   "views": 9230,
+   "published": "3h ago",
+   "age_days": 0.12,
+   "length": "8:08",
+   "id": "aQ1ujAs4X3s",
+   "views_per_day": 18460
+  },
+  {
+   "title": "Opus 5.6 Built This Bridge. Switch From GPT-6.3 Astra?",
+   "channel": "Beau Johnson",
+   "views": 479,
+   "published": "2h ago",
+   "age_days": 0.08,
+   "length": "11:55",
+   "id": "DPUdPytCzzo",
+   "views_per_day": 958
+  }
+ ]
+}

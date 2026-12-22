@@ -1,0 +1,58 @@
+{
+ "source": "google_trends_rss",
+ "geo": "US",
+ "fetched_at": "2026-12-22T01:23:36+00:00",
+ "reliability": "high for relative daily interest; general audience, not niche",
+ "items": [
+  {
+   "query": "drake maye",
+   "traffic": "2000+",
+   "date": "Mon, 21 Dec 2026 17:10:00 -0800"
+  },
+  {
+   "query": "tommy devito agent",
+   "traffic": "1000+",
+   "date": "Mon, 21 Dec 2026 17:10:00 -0800"
+  },
+  {
+   "query": "new mexico vs oregon state",
+   "traffic": "500+",
+   "date": "Mon, 21 Dec 2026 17:10:00 -0800"
+  },
+  {
+   "query": "prairie view vs texas",
+   "traffic": "200+",
+   "date": "Mon, 21 Dec 2026 17:10:00 -0800"
+  },
+  {
+   "query": "kuwait",
+   "traffic": "200+",
+   "date": "Mon, 21 Dec 2026 17:10:00 -0800"
+  },
+  {
+   "query": "eli manning",
+   "traffic": "200+",
+   "date": "Mon, 21 Dec 2026 17:10:00 -0800"
+  },
+  {
+   "query": "patriots schedule",
+   "traffic": "5000+",
+   "date": "Mon, 21 Dec 2026 17:00:00 -0800"
+  },
+  {
+   "query": "laura rutledge",
+   "traffic": "1000+",
+   "date": "Mon, 21 Dec 2026 17:00:00 -0800"
+  },
+  {
+   "query": "joe buck and troy aikman",
+   "traffic": "2000+",
+   "date": "Mon, 21 Dec 2026 17:00:00 -0800"
+  },
+  {
+   "query": "top 5 news",
+   "traffic": "500+",
+   "date": "Mon, 21 Dec 2026 17:00:00 -0800"
+  }
+ ]
+}
