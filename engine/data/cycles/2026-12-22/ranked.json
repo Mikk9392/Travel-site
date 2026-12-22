@@ -1,5 +1,517 @@
 [
  {
+  "topic": "Robinhood now lets ChatGPT, Muse and Grok Bot place trades (Grok can skip approval)",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "new (17 Dec)",
+  "scores": {
+   "audienceDemand": 60,
+   "contentGap": 72,
+   "trendMomentum": 60,
+   "retentionPotential": 70,
+   "commentPotential": 75,
+   "sharePotential": 60,
+   "visualPotential": 70,
+   "timingAdvantage": 60
+  },
+  "score_reasons": "Gap: only 1 video in 14 d. Demand: 'I gave ChatGPT control of my stock trades' 104k/4d. Facts on Robinhood newsroom + letsdatascience + fourweekmba. Money/trading = advice risk for 18-23 audience; Mikkel's rule says skip stocks unless it changes an app they use (Robinhood is used by young adults).",
+  "sources": [
+   {
+    "url": "https://robinhood.com/newsroom/robinhood-muse-chatgpt-grokbot/",
+    "outlet": "Robinhood newsroom",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 5,
+    "note": ""
+   },
+   {
+    "url": "https://letsdatascience.com/news/robinhood-launches-agentic-trading-in-muse-chatgpt-and-grok-3223c3b3",
+    "outlet": "LetsDataScience",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 5,
+    "note": ""
+   },
+   {
+    "url": "https://fourweekmba.com/ai-robinhood-lets-grok-skip-trade-approval-250k-agent-accounts/",
+    "outlet": "FourWeekMBA",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 4,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=robinhood+ai+trading+chatgpt",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "1 <14d"
+   }
+  ],
+  "risks": {
+   "saturation": 30,
+   "declining_interest": 40,
+   "factual_uncertainty": 30,
+   "production_complexity": 40,
+   "asset_availability": 30,
+   "copyright": 5,
+   "misleading": 55,
+   "short_lifespan": 50,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "\"Your AI can now buy stocks for you\"",
+   "watch": "how approvals work",
+   "comment": "would you let it?",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "phone with trade approval",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": true,
+  "used_before": false,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": "",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 65.9,
+  "confidence": 94,
+  "max_risk": 55,
+  "eligible": true,
+  "rank": 1
+ },
+ {
+  "topic": "Claude Sonnet 5.6 becomes the free default + 2x holiday limits until 3 Jan (Opus 5.6 launch)",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "new (21 Dec)",
+  "scores": {
+   "audienceDemand": 72,
+   "contentGap": 35,
+   "trendMomentum": 90,
+   "retentionPotential": 58,
+   "commentPotential": 55,
+   "sharePotential": 55,
+   "visualPotential": 55,
+   "timingAdvantage": 85
+  },
+  "score_reasons": "Demand high (Opus 5.6 videos 168k/5h) but gap small: 19 videos in 14 d, all about the launch. Same launch as #1 with weaker visual/story; better used as one line inside the 3D Builds video.",
+  "sources": [
+   {
+    "url": "https://www.macrumors.com/2026/12/21/anthropic-claude-opus-5-6/",
+    "outlet": "MacRumors",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 1,
+    "note": ""
+   },
+   {
+    "url": "https://www.xda-developers.com/anthropic-releases-claude-opus-56-and-sonnet-56-with-big-enhancements-to-simulations/",
+    "outlet": "XDA",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 1,
+    "note": ""
+   },
+   {
+    "url": "https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/",
+    "outlet": "SiliconANGLE",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 1,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=claude+opus+5.6",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "19 videos <14d, 2 >100k"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=claude+sonnet+5.6+free",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "11 <14d, median 157"
+   }
+  ],
+  "risks": {
+   "saturation": 70,
+   "declining_interest": 30,
+   "factual_uncertainty": 20,
+   "production_complexity": 30,
+   "asset_availability": 20,
+   "copyright": 5,
+   "misleading": 20,
+   "short_lifespan": 55,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "new free model",
+   "watch": "is it better?",
+   "comment": "which AI do you use?",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "phone with model picker",
+  "publishing_window": "today-3 days",
+  "production_complexity": 30,
+  "facts_verified_2plus": true,
+  "used_before": false,
+  "content_gap": "small",
+  "unmet_demand_evidence": "launch videos 100k+",
+  "competitor_performance": "saturated launch coverage",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 61.6,
+  "confidence": 100,
+  "max_risk": 70,
+  "eligible": true,
+  "rank": 2
+ },
+ {
+  "topic": "Instagram hides unlabeled realistic AI posts from recommendations (+ 'Captured with a camera')",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "rolling out since 2 Dec",
+  "scores": {
+   "audienceDemand": 60,
+   "contentGap": 65,
+   "trendMomentum": 45,
+   "retentionPotential": 65,
+   "commentPotential": 65,
+   "sharePotential": 60,
+   "visualPotential": 70,
+   "timingAdvantage": 45
+  },
+  "score_reasons": "Still a gap (9 recent videos, mostly AI-OFM how-tos, median 1.3k) but now 20 days old; was #2 eligible yesterday. Slot-2 refresh 22 Dec: comp.py 'instagram ai label' -> only 3 videos in 14 d, best 222 views, while label how-tos pull 262k and 107.8k/3w = demand without fresh explainer. No new 24h story found that beats it.",
+  "sources": [
+   {
+    "url": "https://stackinfluence.com/blog/december-2026-social-media-news-and-updates-for-creators",
+    "outlet": "Stack Influence",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 12,
+    "note": ""
+   },
+   {
+    "url": "https://www.prdaily.com/social-media-updates-and-new-features-to-know-this-week-20/",
+    "outlet": "PR Daily",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 12,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=instagram+ai+label+recommendations",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "9 <14d, median 1,345"
+   },
+   {
+    "url": "suggestqueries.google.com (ds=yt) seed=instagram ai",
+    "outlet": "YouTube autocomplete",
+    "type": "youtube_autocomplete",
+    "reliability": "medium",
+    "age_days": 0,
+    "note": "'instagram ai content label', 'instagram ai banning' typed"
+   },
+   {
+    "url": "https://interestingengineering.com/ai-robotics/instagram-restricts-unlabeled-generated-content",
+    "outlet": "Interesting Engineering",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 20,
+    "note": "realistic = could be mistaken for real; cartoons/stylized/minor edits exempt; non-followers recs; repeat -> profile; pre-post notice; review"
+   },
+   {
+    "url": "https://www.vp-land.com/stories/instagram-drops-unlabeled-realistic-ai-photos-video-and-audio-from-recommendations",
+    "outlet": "VP Land",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 19,
+    "note": "label informational, doesn't hurt reach; C2PA/IPTC pre-post notice in Instagram+Edits; 'Captured with a camera' only Instagram camera for now"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=instagram+ai+label",
+    "outlet": "YouTube search (comp.py 22 Dec slot 2)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "3 <14d, recent max 222 views; 'How to remove AI info label' 262k, 'Is Lightroom labelling YOUR photos as AI?' 107.8k/3w"
+   }
+  ],
+  "risks": {
+   "saturation": 40,
+   "declining_interest": 45,
+   "factual_uncertainty": 25,
+   "production_complexity": 40,
+   "asset_availability": 25,
+   "copyright": 10,
+   "misleading": 30,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "\"Your AI post just got hidden\"",
+   "watch": "what counts",
+   "comment": "fair or not?",
+   "save": "label rules",
+   "share": "creators"
+  },
+  "visual_concept": "two phones, feed",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": true,
+  "used_before": false,
+  "content_gap": "No recent short explains what counts, the profile-wide penalty and the camera badge; recent max 222 views.",
+  "unmet_demand_evidence": "'remove AI info label' 262k; Lightroom AI-label video 107.8k in 3 weeks; autocomplete 'instagram ai content label'.",
+  "competitor_performance": "3 videos <14d, max 222, median 561 (15 results).",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 59.8,
+  "confidence": 85,
+  "max_risk": 45,
+  "eligible": true,
+  "rank": 3
+ },
+ {
+  "topic": "Grok Build: build iPhone apps without owning a Mac (cloud virtual Macs)",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "new (18 Dec)",
+  "scores": {
+   "audienceDemand": 45,
+   "contentGap": 80,
+   "trendMomentum": 55,
+   "retentionPotential": 60,
+   "commentPotential": 55,
+   "sharePotential": 45,
+   "visualPotential": 60,
+   "timingAdvantage": 60
+  },
+  "score_reasons": "Side-hustle angle; only 1 recent Grok Bot video; facts in iClarified, iPhone in Canada, TeslaNorth. Developer-heavy for 18-23.",
+  "sources": [
+   {
+    "url": "https://www.iphoneincanada.ca/2026/12/18/grok-build-virtual-mac-ios-apps/",
+    "outlet": "iPhone in Canada",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 4,
+    "note": ""
+   },
+   {
+    "url": "https://www.iclarified.com/104622/grok-build-adds-virtual-macs-to-build-and-test-iphone-apps",
+    "outlet": "iClarified",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 4,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=grok+build+iphone+app",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "1 <14d"
+   }
+  ],
+  "risks": {
+   "saturation": 25,
+   "declining_interest": 40,
+   "factual_uncertainty": 30,
+   "production_complexity": 50,
+   "asset_availability": 30,
+   "copyright": 5,
+   "misleading": 30,
+   "short_lifespan": 45,
+   "celebrity_dependence": 10
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 50,
+  "facts_verified_2plus": true,
+  "used_before": false,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": "",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 58.2,
+  "confidence": 80,
+  "max_risk": 50,
+  "eligible": true,
+  "rank": 4
+ },
+ {
+  "topic": "Gemini Notebook / NotebookLM Immersive Audio Overviews (1-10 AI hosts, music, accents) for studying",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "new (16 Dec)",
+  "scores": {
+   "audienceDemand": 40,
+   "contentGap": 85,
+   "trendMomentum": 50,
+   "retentionPotential": 60,
+   "commentPotential": 50,
+   "sharePotential": 55,
+   "visualPotential": 65,
+   "timingAdvantage": 55
+  },
+  "score_reasons": "Gap huge (top video 2.3k) but demand also low; study use is a good fit.",
+  "sources": [
+   {
+    "url": "https://9to5google.com/2026/12/16/gemini-notebook-immersive-audio-overviews/",
+    "outlet": "9to5Google",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 6,
+    "note": ""
+   },
+   {
+    "url": "https://thenextweb.com/news/google-gemini-notebook-immersive-audio-overviews-beta",
+    "outlet": "The Next Web",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 6,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=notebooklm+immersive+audio+overview",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "9 <14d, max 2.3k"
+   }
+  ],
+  "risks": {
+   "saturation": 20,
+   "declining_interest": 40,
+   "factual_uncertainty": 25,
+   "production_complexity": 40,
+   "asset_availability": 25,
+   "copyright": 10,
+   "misleading": 20,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "\"Your notes as a 10-person podcast\"",
+   "watch": "hear it",
+   "comment": "would you study like this?",
+   "save": "study tip",
+   "share": "classmates"
+  },
+  "visual_concept": "laptop + headphones",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": true,
+  "used_before": false,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": "",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 58.0,
+  "confidence": 80,
+  "max_risk": 40,
+  "eligible": true,
+  "rank": 5
+ },
+ {
+  "topic": "PixVerse V7: 60-second AI video from one prompt",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "new (~15 Dec)",
+  "scores": {
+   "audienceDemand": 55,
+   "contentGap": 45,
+   "trendMomentum": 60,
+   "retentionPotential": 60,
+   "commentPotential": 55,
+   "sharePotential": 50,
+   "visualPotential": 75,
+   "timingAdvantage": 55
+  },
+  "score_reasons": "19 videos in 14 d but median 895; tutorials dominate.",
+  "sources": [
+   {
+    "url": "https://agihunt.info/en/daily/2026-12-20",
+    "outlet": "AGI Hunt digest",
+    "type": "news",
+    "reliability": "low",
+    "age_days": 2,
+    "note": ""
+   },
+   {
+    "url": "https://aienews.org/digest/2026-12-20/",
+    "outlet": "aienews digest",
+    "type": "news",
+    "reliability": "low",
+    "age_days": 2,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=pixverse+v7",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "19 <14d, max 108k"
+   }
+  ],
+  "risks": {
+   "saturation": 55,
+   "declining_interest": 40,
+   "factual_uncertainty": 50,
+   "production_complexity": 45,
+   "asset_availability": 40,
+   "copyright": 20,
+   "misleading": 30,
+   "short_lifespan": 55,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 45,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": "",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 55.0,
+  "confidence": 58,
+  "max_risk": 55,
+  "eligible": true,
+  "rank": 6
+ },
+ {
   "topic": "Claude 3D Builds: describe an object, Claude designs a 3D model you can stress-test and export for 3D printing (Pro and up)",
   "audience": "18-23",
   "bucket": "emerging",
@@ -111,7 +623,7 @@
   "publishing_window": "today-3 days",
   "production_complexity": 45,
   "facts_verified_2plus": true,
-  "used_before": false,
+  "used_before": true,
   "content_gap": "feature-level explainer for non-developers missing",
   "unmet_demand_evidence": "3D/Claude modelling videos 100k-1M+, autocomplete for claude 3d/blender/roblox",
   "competitor_performance": "Opus 5.6 breakdowns 90-170k in hours (long-form dev audience)",
@@ -120,495 +632,7 @@
   "opportunity": 78.0,
   "confidence": 100,
   "max_risk": 45,
-  "eligible": true,
-  "rank": 1
- },
- {
-  "topic": "Robinhood now lets ChatGPT, Muse and Grok Bot place trades (Grok can skip approval)",
-  "audience": "18-23",
-  "bucket": "emerging",
-  "trend_direction": "new (17 Dec)",
-  "scores": {
-   "audienceDemand": 60,
-   "contentGap": 72,
-   "trendMomentum": 60,
-   "retentionPotential": 70,
-   "commentPotential": 75,
-   "sharePotential": 60,
-   "visualPotential": 70,
-   "timingAdvantage": 60
-  },
-  "score_reasons": "Gap: only 1 video in 14 d. Demand: 'I gave ChatGPT control of my stock trades' 104k/4d. Facts on Robinhood newsroom + letsdatascience + fourweekmba. Money/trading = advice risk for 18-23 audience; Mikkel's rule says skip stocks unless it changes an app they use (Robinhood is used by young adults).",
-  "sources": [
-   {
-    "url": "https://robinhood.com/newsroom/robinhood-muse-chatgpt-grokbot/",
-    "outlet": "Robinhood newsroom",
-    "type": "news",
-    "reliability": "high",
-    "age_days": 5,
-    "note": ""
-   },
-   {
-    "url": "https://letsdatascience.com/news/robinhood-launches-agentic-trading-in-muse-chatgpt-and-grok-3223c3b3",
-    "outlet": "LetsDataScience",
-    "type": "news",
-    "reliability": "medium",
-    "age_days": 5,
-    "note": ""
-   },
-   {
-    "url": "https://fourweekmba.com/ai-robinhood-lets-grok-skip-trade-approval-250k-agent-accounts/",
-    "outlet": "FourWeekMBA",
-    "type": "news",
-    "reliability": "medium",
-    "age_days": 4,
-    "note": ""
-   },
-   {
-    "url": "https://www.youtube.com/results?search_query=robinhood+ai+trading+chatgpt",
-    "outlet": "YouTube search",
-    "type": "youtube_search",
-    "reliability": "high",
-    "age_days": 0,
-    "note": "1 <14d"
-   }
-  ],
-  "risks": {
-   "saturation": 30,
-   "declining_interest": 40,
-   "factual_uncertainty": 30,
-   "production_complexity": 40,
-   "asset_availability": 30,
-   "copyright": 5,
-   "misleading": 55,
-   "short_lifespan": 50,
-   "celebrity_dependence": 0
-  },
-  "psychology": {
-   "stop": "\"Your AI can now buy stocks for you\"",
-   "watch": "how approvals work",
-   "comment": "would you let it?",
-   "save": "-",
-   "share": "-"
-  },
-  "visual_concept": "phone with trade approval",
-  "publishing_window": "today-3 days",
-  "production_complexity": 40,
-  "facts_verified_2plus": true,
-  "used_before": false,
-  "content_gap": "",
-  "unmet_demand_evidence": "",
-  "competitor_performance": "",
-  "status": "scored",
-  "missing": [],
-  "opportunity": 65.9,
-  "confidence": 94,
-  "max_risk": 55,
-  "eligible": true,
-  "rank": 2
- },
- {
-  "topic": "Claude Sonnet 5.6 becomes the free default + 2x holiday limits until 3 Jan (Opus 5.6 launch)",
-  "audience": "18-23",
-  "bucket": "emerging",
-  "trend_direction": "new (21 Dec)",
-  "scores": {
-   "audienceDemand": 72,
-   "contentGap": 35,
-   "trendMomentum": 90,
-   "retentionPotential": 58,
-   "commentPotential": 55,
-   "sharePotential": 55,
-   "visualPotential": 55,
-   "timingAdvantage": 85
-  },
-  "score_reasons": "Demand high (Opus 5.6 videos 168k/5h) but gap small: 19 videos in 14 d, all about the launch. Same launch as #1 with weaker visual/story; better used as one line inside the 3D Builds video.",
-  "sources": [
-   {
-    "url": "https://www.macrumors.com/2026/12/21/anthropic-claude-opus-5-6/",
-    "outlet": "MacRumors",
-    "type": "news",
-    "reliability": "high",
-    "age_days": 1,
-    "note": ""
-   },
-   {
-    "url": "https://www.xda-developers.com/anthropic-releases-claude-opus-56-and-sonnet-56-with-big-enhancements-to-simulations/",
-    "outlet": "XDA",
-    "type": "news",
-    "reliability": "high",
-    "age_days": 1,
-    "note": ""
-   },
-   {
-    "url": "https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/",
-    "outlet": "SiliconANGLE",
-    "type": "news",
-    "reliability": "high",
-    "age_days": 1,
-    "note": ""
-   },
-   {
-    "url": "https://www.youtube.com/results?search_query=claude+opus+5.6",
-    "outlet": "YouTube search",
-    "type": "youtube_search",
-    "reliability": "high",
-    "age_days": 0,
-    "note": "19 videos <14d, 2 >100k"
-   },
-   {
-    "url": "https://www.youtube.com/results?search_query=claude+sonnet+5.6+free",
-    "outlet": "YouTube search",
-    "type": "youtube_search",
-    "reliability": "high",
-    "age_days": 0,
-    "note": "11 <14d, median 157"
-   }
-  ],
-  "risks": {
-   "saturation": 70,
-   "declining_interest": 30,
-   "factual_uncertainty": 20,
-   "production_complexity": 30,
-   "asset_availability": 20,
-   "copyright": 5,
-   "misleading": 20,
-   "short_lifespan": 55,
-   "celebrity_dependence": 0
-  },
-  "psychology": {
-   "stop": "new free model",
-   "watch": "is it better?",
-   "comment": "which AI do you use?",
-   "save": "-",
-   "share": "-"
-  },
-  "visual_concept": "phone with model picker",
-  "publishing_window": "today-3 days",
-  "production_complexity": 30,
-  "facts_verified_2plus": true,
-  "used_before": false,
-  "content_gap": "small",
-  "unmet_demand_evidence": "launch videos 100k+",
-  "competitor_performance": "saturated launch coverage",
-  "status": "scored",
-  "missing": [],
-  "opportunity": 61.6,
-  "confidence": 100,
-  "max_risk": 70,
-  "eligible": true,
-  "rank": 3
- },
- {
-  "topic": "Instagram hides unlabeled realistic AI posts from recommendations (+ 'Captured with a camera')",
-  "audience": "18-23",
-  "bucket": "validated",
-  "trend_direction": "rolling out since 2 Dec",
-  "scores": {
-   "audienceDemand": 60,
-   "contentGap": 65,
-   "trendMomentum": 45,
-   "retentionPotential": 65,
-   "commentPotential": 65,
-   "sharePotential": 60,
-   "visualPotential": 70,
-   "timingAdvantage": 45
-  },
-  "score_reasons": "Still a gap (9 recent videos, mostly AI-OFM how-tos, median 1.3k) but now 20 days old; was #2 eligible yesterday.",
-  "sources": [
-   {
-    "url": "https://stackinfluence.com/blog/december-2026-social-media-news-and-updates-for-creators",
-    "outlet": "Stack Influence",
-    "type": "news",
-    "reliability": "medium",
-    "age_days": 12,
-    "note": ""
-   },
-   {
-    "url": "https://www.prdaily.com/social-media-updates-and-new-features-to-know-this-week-20/",
-    "outlet": "PR Daily",
-    "type": "news",
-    "reliability": "medium",
-    "age_days": 12,
-    "note": ""
-   },
-   {
-    "url": "https://www.youtube.com/results?search_query=instagram+ai+label+recommendations",
-    "outlet": "YouTube search",
-    "type": "youtube_search",
-    "reliability": "high",
-    "age_days": 0,
-    "note": "9 <14d, median 1,345"
-   },
-   {
-    "url": "suggestqueries.google.com (ds=yt) seed=instagram ai",
-    "outlet": "YouTube autocomplete",
-    "type": "youtube_autocomplete",
-    "reliability": "medium",
-    "age_days": 0,
-    "note": "'instagram ai content label', 'instagram ai banning' typed"
-   }
-  ],
-  "risks": {
-   "saturation": 40,
-   "declining_interest": 45,
-   "factual_uncertainty": 25,
-   "production_complexity": 40,
-   "asset_availability": 25,
-   "copyright": 10,
-   "misleading": 30,
-   "short_lifespan": 40,
-   "celebrity_dependence": 0
-  },
-  "psychology": {
-   "stop": "\"Your AI post just got hidden\"",
-   "watch": "what counts",
-   "comment": "fair or not?",
-   "save": "label rules",
-   "share": "creators"
-  },
-  "visual_concept": "two phones, feed",
-  "publishing_window": "today-3 days",
-  "production_complexity": 40,
-  "facts_verified_2plus": true,
-  "used_before": false,
-  "content_gap": "",
-  "unmet_demand_evidence": "",
-  "competitor_performance": "",
-  "status": "scored",
-  "missing": [],
-  "opportunity": 59.8,
-  "confidence": 76,
-  "max_risk": 45,
-  "eligible": true,
-  "rank": 4
- },
- {
-  "topic": "Grok Build: build iPhone apps without owning a Mac (cloud virtual Macs)",
-  "audience": "18-23",
-  "bucket": "emerging",
-  "trend_direction": "new (18 Dec)",
-  "scores": {
-   "audienceDemand": 45,
-   "contentGap": 80,
-   "trendMomentum": 55,
-   "retentionPotential": 60,
-   "commentPotential": 55,
-   "sharePotential": 45,
-   "visualPotential": 60,
-   "timingAdvantage": 60
-  },
-  "score_reasons": "Side-hustle angle; only 1 recent Grok Bot video; facts in iClarified, iPhone in Canada, TeslaNorth. Developer-heavy for 18-23.",
-  "sources": [
-   {
-    "url": "https://www.iphoneincanada.ca/2026/12/18/grok-build-virtual-mac-ios-apps/",
-    "outlet": "iPhone in Canada",
-    "type": "news",
-    "reliability": "high",
-    "age_days": 4,
-    "note": ""
-   },
-   {
-    "url": "https://www.iclarified.com/104622/grok-build-adds-virtual-macs-to-build-and-test-iphone-apps",
-    "outlet": "iClarified",
-    "type": "news",
-    "reliability": "high",
-    "age_days": 4,
-    "note": ""
-   },
-   {
-    "url": "https://www.youtube.com/results?search_query=grok+build+iphone+app",
-    "outlet": "YouTube search",
-    "type": "youtube_search",
-    "reliability": "high",
-    "age_days": 0,
-    "note": "1 <14d"
-   }
-  ],
-  "risks": {
-   "saturation": 25,
-   "declining_interest": 40,
-   "factual_uncertainty": 30,
-   "production_complexity": 50,
-   "asset_availability": 30,
-   "copyright": 5,
-   "misleading": 30,
-   "short_lifespan": 45,
-   "celebrity_dependence": 10
-  },
-  "psychology": {
-   "stop": "-",
-   "watch": "-",
-   "comment": "-",
-   "save": "-",
-   "share": "-"
-  },
-  "visual_concept": "-",
-  "publishing_window": "today-3 days",
-  "production_complexity": 50,
-  "facts_verified_2plus": true,
-  "used_before": false,
-  "content_gap": "",
-  "unmet_demand_evidence": "",
-  "competitor_performance": "",
-  "status": "scored",
-  "missing": [],
-  "opportunity": 58.2,
-  "confidence": 80,
-  "max_risk": 50,
-  "eligible": true,
-  "rank": 5
- },
- {
-  "topic": "Gemini Notebook / NotebookLM Immersive Audio Overviews (1-10 AI hosts, music, accents) for studying",
-  "audience": "18-23",
-  "bucket": "emerging",
-  "trend_direction": "new (16 Dec)",
-  "scores": {
-   "audienceDemand": 40,
-   "contentGap": 85,
-   "trendMomentum": 50,
-   "retentionPotential": 60,
-   "commentPotential": 50,
-   "sharePotential": 55,
-   "visualPotential": 65,
-   "timingAdvantage": 55
-  },
-  "score_reasons": "Gap huge (top video 2.3k) but demand also low; study use is a good fit.",
-  "sources": [
-   {
-    "url": "https://9to5google.com/2026/12/16/gemini-notebook-immersive-audio-overviews/",
-    "outlet": "9to5Google",
-    "type": "news",
-    "reliability": "high",
-    "age_days": 6,
-    "note": ""
-   },
-   {
-    "url": "https://thenextweb.com/news/google-gemini-notebook-immersive-audio-overviews-beta",
-    "outlet": "The Next Web",
-    "type": "news",
-    "reliability": "high",
-    "age_days": 6,
-    "note": ""
-   },
-   {
-    "url": "https://www.youtube.com/results?search_query=notebooklm+immersive+audio+overview",
-    "outlet": "YouTube search",
-    "type": "youtube_search",
-    "reliability": "high",
-    "age_days": 0,
-    "note": "9 <14d, max 2.3k"
-   }
-  ],
-  "risks": {
-   "saturation": 20,
-   "declining_interest": 40,
-   "factual_uncertainty": 25,
-   "production_complexity": 40,
-   "asset_availability": 25,
-   "copyright": 10,
-   "misleading": 20,
-   "short_lifespan": 40,
-   "celebrity_dependence": 0
-  },
-  "psychology": {
-   "stop": "\"Your notes as a 10-person podcast\"",
-   "watch": "hear it",
-   "comment": "would you study like this?",
-   "save": "study tip",
-   "share": "classmates"
-  },
-  "visual_concept": "laptop + headphones",
-  "publishing_window": "today-3 days",
-  "production_complexity": 40,
-  "facts_verified_2plus": true,
-  "used_before": false,
-  "content_gap": "",
-  "unmet_demand_evidence": "",
-  "competitor_performance": "",
-  "status": "scored",
-  "missing": [],
-  "opportunity": 58.0,
-  "confidence": 80,
-  "max_risk": 40,
-  "eligible": true,
-  "rank": 6
- },
- {
-  "topic": "PixVerse V7: 60-second AI video from one prompt",
-  "audience": "18-23",
-  "bucket": "emerging",
-  "trend_direction": "new (~15 Dec)",
-  "scores": {
-   "audienceDemand": 55,
-   "contentGap": 45,
-   "trendMomentum": 60,
-   "retentionPotential": 60,
-   "commentPotential": 55,
-   "sharePotential": 50,
-   "visualPotential": 75,
-   "timingAdvantage": 55
-  },
-  "score_reasons": "19 videos in 14 d but median 895; tutorials dominate.",
-  "sources": [
-   {
-    "url": "https://agihunt.info/en/daily/2026-12-20",
-    "outlet": "AGI Hunt digest",
-    "type": "news",
-    "reliability": "low",
-    "age_days": 2,
-    "note": ""
-   },
-   {
-    "url": "https://aienews.org/digest/2026-12-20/",
-    "outlet": "aienews digest",
-    "type": "news",
-    "reliability": "low",
-    "age_days": 2,
-    "note": ""
-   },
-   {
-    "url": "https://www.youtube.com/results?search_query=pixverse+v7",
-    "outlet": "YouTube search",
-    "type": "youtube_search",
-    "reliability": "high",
-    "age_days": 0,
-    "note": "19 <14d, max 108k"
-   }
-  ],
-  "risks": {
-   "saturation": 55,
-   "declining_interest": 40,
-   "factual_uncertainty": 50,
-   "production_complexity": 45,
-   "asset_availability": 40,
-   "copyright": 20,
-   "misleading": 30,
-   "short_lifespan": 55,
-   "celebrity_dependence": 0
-  },
-  "psychology": {
-   "stop": "-",
-   "watch": "-",
-   "comment": "-",
-   "save": "-",
-   "share": "-"
-  },
-  "visual_concept": "-",
-  "publishing_window": "today-3 days",
-  "production_complexity": 45,
-  "facts_verified_2plus": false,
-  "used_before": false,
-  "content_gap": "",
-  "unmet_demand_evidence": "",
-  "competitor_performance": "",
-  "status": "scored",
-  "missing": [],
-  "opportunity": 55.0,
-  "confidence": 58,
-  "max_risk": 55,
-  "eligible": true,
+  "eligible": false,
   "rank": 7
  },
  {

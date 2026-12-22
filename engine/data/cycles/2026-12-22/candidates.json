@@ -111,7 +111,7 @@
   "publishing_window": "today-3 days",
   "production_complexity": 45,
   "facts_verified_2plus": true,
-  "used_before": false,
+  "used_before": true,
   "content_gap": "feature-level explainer for non-developers missing",
   "unmet_demand_evidence": "3D/Claude modelling videos 100k-1M+, autocomplete for claude 3d/blender/roblox",
   "competitor_performance": "Opus 5.6 breakdowns 90-170k in hours (long-form dev audience)"
@@ -630,7 +630,7 @@
    "visualPotential": 70,
    "timingAdvantage": 45
   },
-  "score_reasons": "Still a gap (9 recent videos, mostly AI-OFM how-tos, median 1.3k) but now 20 days old; was #2 eligible yesterday.",
+  "score_reasons": "Still a gap (9 recent videos, mostly AI-OFM how-tos, median 1.3k) but now 20 days old; was #2 eligible yesterday. Slot-2 refresh 22 Dec: comp.py 'instagram ai label' -> only 3 videos in 14 d, best 222 views, while label how-tos pull 262k and 107.8k/3w = demand without fresh explainer. No new 24h story found that beats it.",
   "sources": [
    {
     "url": "https://stackinfluence.com/blog/december-2026-social-media-news-and-updates-for-creators",
@@ -663,6 +663,30 @@
     "reliability": "medium",
     "age_days": 0,
     "note": "'instagram ai content label', 'instagram ai banning' typed"
+   },
+   {
+    "url": "https://interestingengineering.com/ai-robotics/instagram-restricts-unlabeled-generated-content",
+    "outlet": "Interesting Engineering",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 20,
+    "note": "realistic = could be mistaken for real; cartoons/stylized/minor edits exempt; non-followers recs; repeat -> profile; pre-post notice; review"
+   },
+   {
+    "url": "https://www.vp-land.com/stories/instagram-drops-unlabeled-realistic-ai-photos-video-and-audio-from-recommendations",
+    "outlet": "VP Land",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 19,
+    "note": "label informational, doesn't hurt reach; C2PA/IPTC pre-post notice in Instagram+Edits; 'Captured with a camera' only Instagram camera for now"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=instagram+ai+label",
+    "outlet": "YouTube search (comp.py 22 Dec slot 2)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "3 <14d, recent max 222 views; 'How to remove AI info label' 262k, 'Is Lightroom labelling YOUR photos as AI?' 107.8k/3w"
    }
   ],
   "risks": {
@@ -688,9 +712,9 @@
   "production_complexity": 40,
   "facts_verified_2plus": true,
   "used_before": false,
-  "content_gap": "",
-  "unmet_demand_evidence": "",
-  "competitor_performance": ""
+  "content_gap": "No recent short explains what counts, the profile-wide penalty and the camera badge; recent max 222 views.",
+  "unmet_demand_evidence": "'remove AI info label' 262k; Lightroom AI-label video 107.8k in 3 weeks; autocomplete 'instagram ai content label'.",
+  "competitor_performance": "3 videos <14d, max 222, median 561 (15 results)."
  },
  {
   "topic": "AI and disappearing entry-level jobs for young people",
