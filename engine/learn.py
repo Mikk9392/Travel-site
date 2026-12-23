@@ -39,7 +39,7 @@ def snapshot():
   def hrs(a,b):return (datetime.datetime.fromisoformat(a)-datetime.datetime.fromisoformat(b)).total_seconds()/3600
   for r in rs:
     if r['platform']!='YOUTUBE' or r.get('post_id') not in V:continue
-    m=r.setdefault('metrics',{});m.setdefault('views_snapshots',[]).append({'at':snap['fetched_at'],'views':V[r['post_id']]})
+    m=r.get('metrics') or {};r['metrics']=m;m.setdefault('views_snapshots',[]).append({'at':snap['fetched_at'],'views':V[r['post_id']]})
     for key,target,tol in (('views_24h',24,8),('views_7d',168,24),('views_30d',720,72)):
       best=min(m['views_snapshots'],key=lambda x:abs(hrs(x['at'],r['published_at'])-target))
       if abs(hrs(best['at'],r['published_at'])-target)<=tol and best['views'] is not None:m[key]=best['views']
