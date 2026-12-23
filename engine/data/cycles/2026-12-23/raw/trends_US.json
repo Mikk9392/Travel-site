@@ -1,0 +1,58 @@
+{
+ "source": "google_trends_rss",
+ "geo": "US",
+ "fetched_at": "2026-12-23T01:24:40+00:00",
+ "reliability": "high for relative daily interest; general audience, not niche",
+ "items": [
+  {
+   "query": "jason polin",
+   "traffic": "1000+",
+   "date": "Tue, 22 Dec 2026 17:10:00 -0800"
+  },
+  {
+   "query": "high potential",
+   "traffic": "1000+",
+   "date": "Tue, 22 Dec 2026 17:10:00 -0800"
+  },
+  {
+   "query": "liga mx femenil",
+   "traffic": "2000+",
+   "date": "Tue, 22 Dec 2026 17:00:00 -0800"
+  },
+  {
+   "query": "cade cunningham",
+   "traffic": "500+",
+   "date": "Tue, 22 Dec 2026 17:00:00 -0800"
+  },
+  {
+   "query": "top 5 news",
+   "traffic": "500+",
+   "date": "Tue, 22 Dec 2026 17:00:00 -0800"
+  },
+  {
+   "query": "caleb williams excited bears signing",
+   "traffic": "500+",
+   "date": "Tue, 22 Dec 2026 17:00:00 -0800"
+  },
+  {
+   "query": "tim allen",
+   "traffic": "500+",
+   "date": "Tue, 22 Dec 2026 17:00:00 -0800"
+  },
+  {
+   "query": "deportación",
+   "traffic": "2000+",
+   "date": "Tue, 22 Dec 2026 16:50:00 -0800"
+  },
+  {
+   "query": "sheng thao",
+   "traffic": "500+",
+   "date": "Tue, 22 Dec 2026 16:50:00 -0800"
+  },
+  {
+   "query": "the night before",
+   "traffic": "500+",
+   "date": "Tue, 22 Dec 2026 16:50:00 -0800"
+  }
+ ]
+}

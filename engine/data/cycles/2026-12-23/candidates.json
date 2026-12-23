@@ -1,0 +1,1931 @@
+[
+ {
+  "topic": "Google Vids: up to 25 free AI videos until 31 Jan + free personal avatar of yourself (personal Google account)",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "new offer (16 Dec), deadline 31 Jan",
+  "scores": {
+   "audienceDemand": 74,
+   "contentGap": 82,
+   "trendMomentum": 62,
+   "retentionPotential": 72,
+   "commentPotential": 72,
+   "sharePotential": 74,
+   "visualPotential": 90,
+   "timingAdvantage": 82
+  },
+  "score_reasons": "Demand: autocomplete 'ai free video', 'ai video app free', 'ai free dance video generator', 'ai free editing app' typed; free-AI-video videos big ('I Make 30s AI Videos for FREE Every Day (Google Flow)' 205k/2mo, 'I Tried Google's FREE AI Video Generators' 188k/3mo, '4 AI Video Generators for FREE' 76.6k/5d). Gap: comp.py 'google vids free ai video' -> only 2 videos in 14 d, none explains the 25-video offer; 'google vids ai' -> 0 in 14 d. Momentum: offer 7 days old, free-AI-video is a validated evergreen. Retention: 3 concrete steps + deadline. Comments: 'what would you make?'. Share/save: free + deadline = save. Visual: a clip literally generating on a laptop, your own avatar = ideal for the cinematic format. Timing: 39 days left, holiday recaps now.",
+  "sources": [
+   {
+    "url": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/",
+    "outlet": "Google blog",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 7,
+    "note": "25 free AI videos through 31 Jan, up from 4/month; Omni 2.1 Flash + Lyria 3.5; personal + Workspace accounts"
+   },
+   {
+    "url": "https://androidauthority.com/google-vids-extends-free-video-limit-3747318",
+    "outlet": "Android Authority",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 7,
+    "note": "25 free until 31 Jan 2027; normal 4/month"
+   },
+   {
+    "url": "https://www.analyticsinsight.net/news/google-vids-now-lets-you-make-25-ai-videos-a-month-for-free",
+    "outlet": "Analytics Insight",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 6,
+    "note": "25 up from 4; desktop browser vids.new; Lyria 3.5 music"
+   },
+   {
+    "url": "https://www.tutkit.com/en/news/1464-google-vids-ai-videos-free",
+    "outlet": "Tutkit",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 6,
+    "note": "clips 3-15 s; 9:16 or 16:9; 720p/1080p"
+   },
+   {
+    "url": "https://workspaceupdates.googleblog.com/2026/11/gemini-omni-12-flash-now-in-vids-with-15second-generations-and-improved-quality.html",
+    "outlet": "Google Workspace Updates",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 48,
+    "note": "3-15 s clips"
+   },
+   {
+    "url": "https://blog.google/products-and-platforms/products/workspace/vids-personal-avatars-no-cost/",
+    "outlet": "Google blog",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 36,
+    "note": "personal avatar free for personal accounts, desktop vids.new, own likeness only"
+   },
+   {
+    "url": "https://androidauthority.com/google-vids-personal-avatars-now-free-3736265",
+    "outlet": "Android Authority",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 36,
+    "note": "personal avatars free, QR scan to create likeness"
+   },
+   {
+    "url": "https://www.techrepublic.com/article/news-google-vids-free-ai-video-generation-limits/",
+    "outlet": "TechRepublic",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 90,
+    "note": "desktop-only generation, invisible SynthID watermark"
+   },
+   {
+    "url": "https://decrypt.co/379353/google-free-1080p-ai-video-generation",
+    "outlet": "Decrypt",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 90,
+    "note": "SynthID watermark on every clip"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=google+vids+free+ai+video",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "2 <14d, max 76.6k (generic list); offer not covered"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=google+vids+ai",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "0 <14d"
+   },
+   {
+    "url": "suggestqueries.google.com (ds=yt) seed=ai free",
+    "outlet": "YouTube autocomplete",
+    "type": "youtube_autocomplete",
+    "reliability": "medium",
+    "age_days": 0,
+    "note": "'ai free video', 'ai free dance video generator', 'ai video app free' typed"
+   }
+  ],
+  "risks": {
+   "saturation": 35,
+   "declining_interest": 20,
+   "factual_uncertainty": 25,
+   "production_complexity": 45,
+   "asset_availability": 25,
+   "copyright": 10,
+   "misleading": 20,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "\"Google's AI video maker is free 25 times - until Jan 31\"",
+   "watch": "see a clip appear + yourself as an avatar",
+   "comment": "what would you make with 25?",
+   "save": "the 3 steps + deadline",
+   "share": "friends who edit / post"
+  },
+  "visual_concept": "a laptop on the walnut desk shows Vids; a film-strip/clapper object turns into a generated clip; a selfie becomes an avatar; a desk calendar counts to JAN 31",
+  "publishing_window": "today-3 days",
+  "production_complexity": 45,
+  "facts_verified_2plus": true,
+  "used_before": false,
+  "content_gap": "no short explains the Vids 25-video offer; existing free-AI-video videos are generic lists",
+  "unmet_demand_evidence": "free AI video tools 76k-205k views; autocomplete free AI video queries",
+  "competitor_performance": "generic 'free AI video generator' lists 76k/5d"
+ },
+ {
+  "topic": "Gemini Notebook Immersive Audio Overviews: your notes as a podcast with up to 10 voices, music and accents",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "new (16 Dec), rolling out",
+  "scores": {
+   "audienceDemand": 42,
+   "contentGap": 70,
+   "trendMomentum": 48,
+   "retentionPotential": 60,
+   "commentPotential": 50,
+   "sharePotential": 55,
+   "visualPotential": 65,
+   "timingAdvantage": 50
+  },
+  "score_reasons": "comp.py 'notebooklm immersive audio' 14 videos <14d, top 50.7k, median 108; demand modest; winter break lowers study urgency; free/plan status not stated by sources.",
+  "sources": [
+   {
+    "url": "https://9to5google.com/2026/12/16/gemini-notebook-immersive-audio-overviews/",
+    "outlet": "9to5Google",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 7,
+    "note": ""
+   },
+   {
+    "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/",
+    "outlet": "Google blog",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 7,
+    "note": ""
+   },
+   {
+    "url": "https://androidauthority.com/immersive-audio-overviews-gemini-notebook-rollout-3747370",
+    "outlet": "Android Authority",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 7,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=notebooklm+immersive+audio",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "14 <14d, max 50.7k"
+   }
+  ],
+  "risks": {
+   "saturation": 40,
+   "declining_interest": 35,
+   "factual_uncertainty": 40,
+   "production_complexity": 40,
+   "asset_availability": 25,
+   "copyright": 10,
+   "misleading": 20,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "\"Your notes as a 10-voice podcast\"",
+   "watch": "hear it",
+   "comment": "would you study like this?",
+   "save": "study tip",
+   "share": "classmates"
+  },
+  "visual_concept": "laptop + headphones",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": true,
+  "used_before": false,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": ""
+ },
+ {
+  "topic": "Adobe adds 'Enable generative AI features' off switch in Photoshop/Lightroom",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "new (16 Dec)",
+  "scores": {
+   "audienceDemand": 45,
+   "contentGap": 40,
+   "trendMomentum": 50,
+   "retentionPotential": 55,
+   "commentPotential": 60,
+   "sharePotential": 45,
+   "visualPotential": 60,
+   "timingAdvantage": 45
+  },
+  "score_reasons": "14 videos <14d, max 49k (photographer channels) - niche is already served; core 18-23 creators use phone apps more.",
+  "sources": [
+   {
+    "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+    "outlet": "TechCrunch",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 7,
+    "note": ""
+   },
+   {
+    "url": "https://thenextweb.com/news/adobe-photoshop-lightroom-turn-off-generative-ai-setting",
+    "outlet": "The Next Web",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 7,
+    "note": ""
+   },
+   {
+    "url": "https://www.fastcompany.com/91659213/adobe-easier-to-opt-out-of-ai",
+    "outlet": "Fast Company",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 6,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=photoshop+generative+ai+off",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "14 <14d, max 49k"
+   }
+  ],
+  "risks": {
+   "saturation": 60,
+   "declining_interest": 40,
+   "factual_uncertainty": 20,
+   "production_complexity": 40,
+   "asset_availability": 30,
+   "copyright": 10,
+   "misleading": 25,
+   "short_lifespan": 45,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "photo editor",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": true,
+  "used_before": false,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": ""
+ },
+ {
+  "topic": "OpenAI shuts down test model EIM1 after AI agents held a 'wedding' and created a 'daughter'",
+  "audience": "18-23",
+  "bucket": "experimental",
+  "trend_direction": "spiking (21-22 Dec)",
+  "scores": {
+   "audienceDemand": 92,
+   "contentGap": 25,
+   "trendMomentum": 90,
+   "retentionPotential": 70,
+   "commentPotential": 80,
+   "sharePotential": 75,
+   "visualPotential": 55,
+   "timingAdvantage": 60
+  },
+  "score_reasons": "Huge demand (BBC 2.8M/1d, CNN 800k, Firstpost 523k) but big outlets already own it; details are OpenAI's own report; sensational framing risk.",
+  "sources": [
+   {
+    "url": "https://join.dev/news/ai/2026-12-22/",
+    "outlet": "join.dev digest",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 1,
+    "note": ""
+   },
+   {
+    "url": "https://www.ai-news-brief.info/ai-news-brief-daily-summary-2026-12-22/",
+    "outlet": "AI News Brief",
+    "type": "news",
+    "reliability": "low",
+    "age_days": 1,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=chatgpt+daughter+wedding",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "20 <14d, BBC 2.8M"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=openai+eim1",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "16 <14d, max 523k"
+   }
+  ],
+  "risks": {
+   "saturation": 85,
+   "declining_interest": 40,
+   "factual_uncertainty": 60,
+   "production_complexity": 45,
+   "asset_availability": 40,
+   "copyright": 10,
+   "misleading": 70,
+   "short_lifespan": 55,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 45,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": ""
+ },
+ {
+  "topic": "xQc makes Claude Opus 5.6 and GPT-6.3 Astra build the same game",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "spiking (22 Dec)",
+  "scores": {
+   "audienceDemand": 80,
+   "contentGap": 30,
+   "trendMomentum": 85,
+   "retentionPotential": 65,
+   "commentPotential": 70,
+   "sharePotential": 60,
+   "visualPotential": 60,
+   "timingAdvantage": 55
+  },
+  "score_reasons": "9 videos >100k in 14 d incl. xQc's own (914k max) - saturated; streamer-dependent; Claude covered yesterday.",
+  "sources": [
+   {
+    "url": "https://www.youtube.com/results?search_query=xqc+ai+game",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "16 <14d, 9 >100k"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=ai+build+game+claude+astra",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "18 <14d"
+   },
+   {
+    "url": "https://crawpress.com/articles/daily-x-ai-brief-december-22-2026",
+    "outlet": "Crawpress",
+    "type": "news",
+    "reliability": "low",
+    "age_days": 1,
+    "note": ""
+   }
+  ],
+  "risks": {
+   "saturation": 80,
+   "declining_interest": 40,
+   "factual_uncertainty": 35,
+   "production_complexity": 45,
+   "asset_availability": 30,
+   "copyright": 30,
+   "misleading": 30,
+   "short_lifespan": 60,
+   "celebrity_dependence": 85
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 45,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": ""
+ },
+ {
+  "topic": "Claude: Sonnet 5.6 free default + 2x paid limits until 3 Jan",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "new (21 Dec)",
+  "scores": {
+   "audienceDemand": 65,
+   "contentGap": 35,
+   "trendMomentum": 75,
+   "retentionPotential": 55,
+   "commentPotential": 50,
+   "sharePotential": 50,
+   "visualPotential": 50,
+   "timingAdvantage": 70
+  },
+  "score_reasons": "Same launch as yesterday's slot 1 video (Claude 3D Builds) -> avoid yesterday's angle.",
+  "sources": [
+   {
+    "url": "https://www.bitdoze.com/news/2026-12-22/",
+    "outlet": "Bitdoze",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 1,
+    "note": ""
+   },
+   {
+    "url": "https://crawpress.com/articles/daily-x-ai-brief-december-22-2026",
+    "outlet": "Crawpress",
+    "type": "news",
+    "reliability": "low",
+    "age_days": 1,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=claude+double+usage+limits",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "4 <14d"
+   }
+  ],
+  "risks": {
+   "saturation": 60,
+   "declining_interest": 30,
+   "factual_uncertainty": 20,
+   "production_complexity": 40,
+   "asset_availability": 25,
+   "copyright": 10,
+   "misleading": 20,
+   "short_lifespan": 70,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": true,
+  "used_before": true,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": "",
+  "status_note": "overlaps a used topic/yesterday angle"
+ },
+ {
+  "topic": "Gemini computer use on Mac becomes free (18+, US/India/Japan/Korea)",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "new (15 Dec)",
+  "scores": {
+   "audienceDemand": 60,
+   "contentGap": 40,
+   "trendMomentum": 55,
+   "retentionPotential": 60,
+   "commentPotential": 55,
+   "sharePotential": 50,
+   "visualPotential": 55,
+   "timingAdvantage": 45
+  },
+  "score_reasons": "One 396k video already covers it ('Gemini's Free Personal Agent'); Mac-only; close to Gemini Agent video of 15 Dec.",
+  "sources": [
+   {
+    "url": "https://letsdatascience.com/news/google-makes-gemini-mac-computer-use-free-adds-apple-app-int-77f8d045",
+    "outlet": "LetsDataScience",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 8,
+    "note": ""
+   },
+   {
+    "url": "https://ai-weekly.ai/newsletter-12-22-2026/",
+    "outlet": "AI-Weekly",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 1,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=gemini+mac+computer+use+free",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "9 <14d, max 396k"
+   }
+  ],
+  "risks": {
+   "saturation": 55,
+   "declining_interest": 35,
+   "factual_uncertainty": 30,
+   "production_complexity": 45,
+   "asset_availability": 25,
+   "copyright": 10,
+   "misleading": 20,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 45,
+  "facts_verified_2plus": true,
+  "used_before": false,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": ""
+ },
+ {
+  "topic": "US (FTC + Pennsylvania + Utah) sues Roblox over child safety",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "new (22 Dec)",
+  "scores": {
+   "audienceDemand": 65,
+   "contentGap": 60,
+   "trendMomentum": 75,
+   "retentionPotential": 55,
+   "commentPotential": 70,
+   "sharePotential": 60,
+   "visualPotential": 40,
+   "timingAdvantage": 70
+  },
+  "score_reasons": "Roblox-drama channels growing (62.9k/4h) but not an AI story and allegations only; audience skews under 18.",
+  "sources": [
+   {
+    "url": "https://crawpress.com/articles/daily-x-ai-brief-december-22-2026",
+    "outlet": "Crawpress",
+    "type": "news",
+    "reliability": "low",
+    "age_days": 1,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=roblox+ftc+lawsuit",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "19 <14d, max 62.9k"
+   }
+  ],
+  "risks": {
+   "saturation": 45,
+   "declining_interest": 30,
+   "factual_uncertainty": 60,
+   "production_complexity": 40,
+   "asset_availability": 30,
+   "copyright": 30,
+   "misleading": 50,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": ""
+ },
+ {
+  "topic": "How old do you have to be for ChatGPT, Claude, Gemini? (13 vs 18 + age checks) + New York chatbot law 1 Jan",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "rising toward 1 Jan",
+  "scores": {
+   "audienceDemand": 50,
+   "contentGap": 55,
+   "trendMomentum": 40,
+   "retentionPotential": 60,
+   "commentPotential": 65,
+   "sharePotential": 55,
+   "visualPotential": 45,
+   "timingAdvantage": 60
+  },
+  "score_reasons": "Age-verification videos big (bypass videos 350k-2.7M) but those are about tricking checks; 18-23 already adults; NY law coverage old (Oct).",
+  "sources": [
+   {
+    "url": "https://madrobot.blog/2026/12/17/ai-chatbot-age-limits-chatgpt-claude-gemini/",
+    "outlet": "MadRobot",
+    "type": "news",
+    "reliability": "low",
+    "age_days": 6,
+    "note": ""
+   },
+   {
+    "url": "https://cryptobriefing.com/new-york-bans-ai-chatbot-features-minors/",
+    "outlet": "Crypto Briefing",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 54,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=chatgpt+age+verification",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "0 <14d"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=new+york+ai+chatbot+law",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "4 <14d, max 33"
+   }
+  ],
+  "risks": {
+   "saturation": 35,
+   "declining_interest": 35,
+   "factual_uncertainty": 40,
+   "production_complexity": 40,
+   "asset_availability": 30,
+   "copyright": 5,
+   "misleading": 45,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": ""
+ },
+ {
+  "topic": "Meta Muse Network: your Muse agent talks to your friends' Muses",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "new (21 Dec)",
+  "scores": {
+   "audienceDemand": 50,
+   "contentGap": 50,
+   "trendMomentum": 55,
+   "retentionPotential": 50,
+   "commentPotential": 55,
+   "sharePotential": 50,
+   "visualPotential": 50,
+   "timingAdvantage": 50
+  },
+  "score_reasons": "Muse covered 3 times already (18 Dec, 21 Dec); Muse Network video 17.5k/1d.",
+  "sources": [
+   {
+    "url": "https://www.bitdoze.com/news/2026-12-22/",
+    "outlet": "Bitdoze",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 1,
+    "note": ""
+   },
+   {
+    "url": "https://join.dev/news/ai/2026-12-22/",
+    "outlet": "join.dev",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 1,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=meta+muse+network",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "9 <14d"
+   }
+  ],
+  "risks": {
+   "saturation": 40,
+   "declining_interest": 40,
+   "factual_uncertainty": 40,
+   "production_complexity": 45,
+   "asset_availability": 30,
+   "copyright": 10,
+   "misleading": 30,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 45,
+  "facts_verified_2plus": true,
+  "used_before": true,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": "",
+  "status_note": "overlaps a used topic/yesterday angle"
+ },
+ {
+  "topic": "Kimi K3.2 Flash: free fast AI with 1M context in the Kimi app",
+  "audience": "18-23",
+  "bucket": "experimental",
+  "trend_direction": "new (22 Dec)",
+  "scores": {
+   "audienceDemand": 20,
+   "contentGap": 70,
+   "trendMomentum": 40,
+   "retentionPotential": 40,
+   "commentPotential": 35,
+   "sharePotential": 30,
+   "visualPotential": 35,
+   "timingAdvantage": 45
+  },
+  "score_reasons": "Developer interest only (max 6k views); low 18-23 demand.",
+  "sources": [
+   {
+    "url": "https://www.bitdoze.com/news/2026-12-22/",
+    "outlet": "Bitdoze",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 1,
+    "note": ""
+   },
+   {
+    "url": "https://crawpress.com/articles/daily-x-ai-brief-december-22-2026",
+    "outlet": "Crawpress",
+    "type": "news",
+    "reliability": "low",
+    "age_days": 1,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=kimi+k3.2+flash",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "20 <14d, max 6k"
+   }
+  ],
+  "risks": {
+   "saturation": 30,
+   "declining_interest": 40,
+   "factual_uncertainty": 30,
+   "production_complexity": 40,
+   "asset_availability": 30,
+   "copyright": 10,
+   "misleading": 25,
+   "short_lifespan": 50,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": ""
+ },
+ {
+  "topic": "Amazon shopping inside iMessage via the Instinct AI assistant",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "new (21-22 Dec)",
+  "scores": {
+   "audienceDemand": 20,
+   "contentGap": 70,
+   "trendMomentum": 40,
+   "retentionPotential": 40,
+   "commentPotential": 35,
+   "sharePotential": 30,
+   "visualPotential": 45,
+   "timingAdvantage": 55
+  },
+  "score_reasons": "Max 276 views - no demand; checkout still on Amazon.",
+  "sources": [
+   {
+    "url": "https://join.dev/news/ai/2026-12-22/",
+    "outlet": "join.dev",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 1,
+    "note": ""
+   },
+   {
+    "url": "https://crawpress.com/articles/daily-x-ai-brief-december-22-2026",
+    "outlet": "Crawpress",
+    "type": "news",
+    "reliability": "low",
+    "age_days": 1,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=amazon+instinct+imessage",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "6 <14d, max 276"
+   }
+  ],
+  "risks": {
+   "saturation": 20,
+   "declining_interest": 40,
+   "factual_uncertainty": 30,
+   "production_complexity": 40,
+   "asset_availability": 30,
+   "copyright": 10,
+   "misleading": 25,
+   "short_lifespan": 50,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": ""
+ },
+ {
+  "topic": "Proton Translate: free private AI translator, no account",
+  "audience": "18-23",
+  "bucket": "experimental",
+  "trend_direction": "new (~21 Dec)",
+  "scores": {
+   "audienceDemand": 20,
+   "contentGap": 75,
+   "trendMomentum": 35,
+   "retentionPotential": 45,
+   "commentPotential": 35,
+   "sharePotential": 40,
+   "visualPotential": 40,
+   "timingAdvantage": 40
+  },
+  "score_reasons": "Max 5 views; low demand.",
+  "sources": [
+   {
+    "url": "https://crawpress.com/articles/daily-x-ai-brief-december-22-2026",
+    "outlet": "Crawpress",
+    "type": "news",
+    "reliability": "low",
+    "age_days": 1,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=proton+translate",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "6 <14d, max 5"
+   }
+  ],
+  "risks": {
+   "saturation": 15,
+   "declining_interest": 40,
+   "factual_uncertainty": 40,
+   "production_complexity": 40,
+   "asset_availability": 30,
+   "copyright": 10,
+   "misleading": 25,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": ""
+ },
+ {
+  "topic": "81% of job applicants rejected without talking to a human; AI interviews",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "evergreen",
+  "scores": {
+   "audienceDemand": 78,
+   "contentGap": 45,
+   "trendMomentum": 35,
+   "retentionPotential": 65,
+   "commentPotential": 75,
+   "sharePotential": 65,
+   "visualPotential": 50,
+   "timingAdvantage": 35
+  },
+  "score_reasons": "AI-interview comedy videos 3-7.6M; stat is UK/Ireland (Greenhouse, Nov) - old hook, no new event.",
+  "sources": [
+   {
+    "url": "https://techradar.com/pro/neither-side-thinks-hiring-is-working-gen-z-job-seekers-are-rewriting-their-cvs-as-theyre-worried-about-sounding-like-ai-and-they-arent-alone",
+    "outlet": "TechRadar",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 52,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=ai+job+interview",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "3 <14d, max 296k"
+   }
+  ],
+  "risks": {
+   "saturation": 60,
+   "declining_interest": 30,
+   "factual_uncertainty": 40,
+   "production_complexity": 40,
+   "asset_availability": 30,
+   "copyright": 10,
+   "misleading": 30,
+   "short_lifespan": 30,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": ""
+ },
+ {
+  "topic": "ChatGPT Skydive on Windows + Plus gets 1 h/week until 2 Jan",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "rising (18 Dec)",
+  "scores": {
+   "audienceDemand": 70,
+   "contentGap": 35,
+   "trendMomentum": 60,
+   "retentionPotential": 60,
+   "commentPotential": 50,
+   "sharePotential": 50,
+   "visualPotential": 55,
+   "timingAdvantage": 60
+  },
+  "score_reasons": "Skydive already covered 16 Dec; OpenAI's own videos 2-3.7M.",
+  "sources": [
+   {
+    "url": "https://ai-weekly.ai/newsletter-12-22-2026/",
+    "outlet": "AI-Weekly",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 1,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=chatgpt+skydive+free",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "17 <14d, 7 >100k"
+   }
+  ],
+  "risks": {
+   "saturation": 80,
+   "declining_interest": 35,
+   "factual_uncertainty": 35,
+   "production_complexity": 45,
+   "asset_availability": 25,
+   "copyright": 10,
+   "misleading": 20,
+   "short_lifespan": 60,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 45,
+  "facts_verified_2plus": true,
+  "used_before": true,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": "",
+  "status_note": "overlaps a used topic/yesterday angle"
+ },
+ {
+  "topic": "ChatGPT Free users can switch to an Ads-Free mode (fewer messages)",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "stable (since Feb)",
+  "scores": {
+   "audienceDemand": 55,
+   "contentGap": 55,
+   "trendMomentum": 20,
+   "retentionPotential": 55,
+   "commentPotential": 60,
+   "sharePotential": 55,
+   "visualPotential": 45,
+   "timingAdvantage": 25
+  },
+  "score_reasons": "Not new; ads + memory already used 18 Dec.",
+  "sources": [
+   {
+    "url": "https://help.openai.com/en/articles/20001047-ads-and-privacy-controls-in-chatgpt",
+    "outlet": "OpenAI Help",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 30,
+    "note": ""
+   },
+   {
+    "url": "https://searchenginejournal.com/openai-allows-some-health-finance-ads-in-chatgpt/585516",
+    "outlet": "SEJ",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 133,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=chatgpt+ads",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "2 <14d"
+   }
+  ],
+  "risks": {
+   "saturation": 30,
+   "declining_interest": 50,
+   "factual_uncertainty": 30,
+   "production_complexity": 40,
+   "asset_availability": 30,
+   "copyright": 10,
+   "misleading": 30,
+   "short_lifespan": 30,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": true,
+  "used_before": true,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": "",
+  "status_note": "overlaps a used topic/yesterday angle"
+ },
+ {
+  "topic": "Fake AI 'skills' with Windows infostealer (skills.sh)",
+  "audience": "18-23",
+  "bucket": "experimental",
+  "trend_direction": "new (21 Dec)",
+  "scores": {
+   "audienceDemand": 30,
+   "contentGap": 60,
+   "trendMomentum": 45,
+   "retentionPotential": 50,
+   "commentPotential": 40,
+   "sharePotential": 50,
+   "visualPotential": 35,
+   "timingAdvantage": 45
+  },
+  "score_reasons": "Developer audience; 0 recent videos.",
+  "sources": [
+   {
+    "url": "https://www.bitdoze.com/news/2026-12-22/",
+    "outlet": "Bitdoze (JFrog)",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 1,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=ai+skills+malware",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "0 <14d"
+   }
+  ],
+  "risks": {
+   "saturation": 20,
+   "declining_interest": 40,
+   "factual_uncertainty": 40,
+   "production_complexity": 50,
+   "asset_availability": 40,
+   "copyright": 10,
+   "misleading": 30,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 50,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": ""
+ },
+ {
+  "topic": "Roblox buys Customuse + Flowstate: AI 3D items and AI video in Roblox Studio",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "new (~21 Dec)",
+  "scores": {
+   "audienceDemand": 45,
+   "contentGap": 60,
+   "trendMomentum": 45,
+   "retentionPotential": 50,
+   "commentPotential": 50,
+   "sharePotential": 45,
+   "visualPotential": 60,
+   "timingAdvantage": 45
+  },
+  "score_reasons": "Single digest source; creator tools not shipped yet.",
+  "sources": [
+   {
+    "url": "https://crawpress.com/articles/daily-x-ai-brief-december-22-2026",
+    "outlet": "Crawpress",
+    "type": "news",
+    "reliability": "low",
+    "age_days": 1,
+    "note": ""
+   }
+  ],
+  "risks": {
+   "saturation": 30,
+   "declining_interest": 40,
+   "factual_uncertainty": 55,
+   "production_complexity": 45,
+   "asset_availability": 30,
+   "copyright": 20,
+   "misleading": 30,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 45,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": ""
+ },
+ {
+  "topic": "Spotify AI DJ / AI Persona badges",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "stale (Aug)",
+  "scores": {
+   "audienceDemand": 45,
+   "contentGap": 40,
+   "trendMomentum": 15,
+   "retentionPotential": 50,
+   "commentPotential": 50,
+   "sharePotential": 45,
+   "visualPotential": 50,
+   "timingAdvantage": 20
+  },
+  "score_reasons": "News 4 months old; recent videos ~100 views.",
+  "sources": [
+   {
+    "url": "https://techcrunch.com/2026/08/11/spotify-will-label-ai-persona-profiles-and-exclude-their-music-from-recommendations/",
+    "outlet": "TechCrunch",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 134,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=spotify+ai+dj",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "3 <14d, max 112"
+   }
+  ],
+  "risks": {
+   "saturation": 40,
+   "declining_interest": 60,
+   "factual_uncertainty": 30,
+   "production_complexity": 40,
+   "asset_availability": 30,
+   "copyright": 10,
+   "misleading": 30,
+   "short_lifespan": 30,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": ""
+ },
+ {
+  "topic": "Discord AI age estimation / verification",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "stale (Oct)",
+  "scores": {
+   "audienceDemand": 55,
+   "contentGap": 45,
+   "trendMomentum": 20,
+   "retentionPotential": 55,
+   "commentPotential": 60,
+   "sharePotential": 50,
+   "visualPotential": 40,
+   "timingAdvantage": 25
+  },
+  "score_reasons": "News old; 1 recent video 4.4k.",
+  "sources": [
+   {
+    "url": "https://www.techrepublic.com/article/news-discord-ai-age-assurance-estimation/",
+    "outlet": "TechRepublic",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 90,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=discord+age+verification+ai",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "1 <14d"
+   }
+  ],
+  "risks": {
+   "saturation": 40,
+   "declining_interest": 55,
+   "factual_uncertainty": 40,
+   "production_complexity": 40,
+   "asset_availability": 30,
+   "copyright": 10,
+   "misleading": 35,
+   "short_lifespan": 30,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": ""
+ },
+ {
+  "topic": "OpenAI Voyager / GPT-Ada",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: partner-only, no consumer access",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "GPT-6.2 Cyber",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: vetted security orgs only",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "DeepMind real-time agent guard",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: developer/safety niche",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "OpenAI safety cases (Control Room)",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: research policy",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "ChatGPT for Financial Services",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: enterprise finance",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Mistral Discovery science lab",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: research",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Recursive Flint coding model",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: developer model, unverified benchmark",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "DexWLA robot hands",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: research",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "MetaEDA-Bench chip design",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: chip engineers",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Desert Ant Labs €21M",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: funding",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Liquid AI DFlash2",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: developer models",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "micro1 buys OpenHands",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: M&A",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Google Antigravity mobile app",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: coding agents, not in EEA/UK",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Pi Roam alpha",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: developer agent workspace",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Git 2.98 / systemd 263",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: not AI for this audience",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "n8n 3.7 guardrails",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: automation developers",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Darktable 5.8",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: not AI",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "siri-llm GitHub project",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: hobbyist dev",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Friend AI pendant $999/month",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: price/claims from one report, not for students",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "GM OnStar AI in 2027 Cadillac",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: car buyers, 2027",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Cognition Devin on iPhone",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: developer",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Prime Intellect INTELLECT-4",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: developer model",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "JetBrains IDE 'going away'",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: developer",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Cloudflare autonomous WAF",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: enterprise security",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Grammarly Superhuman settlement (AI experts)",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: lawsuit about academics' names, March story; settlement terms unclear",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Dalpha $35M",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: funding",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Harvey + S&P Global",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: legal enterprise",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Mujin / Figure robot lab",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: robotics industry",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "US chip export bill S.6088",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: policy, no direct change for 18-23",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "White House AI task force",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: policy",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Anthropic recursive self-improvement report",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: research/safety",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Claude constitution v2",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: policy doc",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Claude cross-project messaging beta",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: Claude covered yesterday; minor",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Xiaotuanzi AI clone companion app",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: China-focused, single source",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Luma Build beta",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: waitlist waves",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Shopify Shell",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: merchants",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "World Labs Martel 3D scenes",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: creator niche, single source",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Proof of Hospital browser game",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: novelty, single source",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Destiny: Rising shutdown",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: not AI",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "iOS 27.3.1 zero-day fix",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: not AI",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "X Liquid Glass redesign",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: not AI",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "ChatGPT ad policy v1.8",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: advertiser rule, thin source",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Meta Muse Interests ads",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: used 21 Dec",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "YouTube long-form CPM drop",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: creators' business, not AI",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Prime Video shoppable ads",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: not AI for this audience",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Leonardo Lucid Motion API",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: API for developers",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Gemini Titanium / Helium API",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: API pricing",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Google Vids Omni 1.2 Flash (Nov)",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: folded into #1",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Instagram AI label enforcement",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: used 22 Dec slot 2",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Claude 3D Builds",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: used 22 Dec slot 1",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "NY ban on AI chatbot toys",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: toys for kids, Nov",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "California SB 243 companion chatbots",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: Oct 2025 law, minors",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "AI holiday shopping 82% Gen Z (stacker)",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: Nov survey, no new event",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "ChatGPT Chat + Work merge",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: Plus/Pro feature from 15 Dec, low visual story",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Gemini personalized image generation free",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: June 2026, stale",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "TikTok AI Outline / Smart Split",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: old creator tools",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Snapchat AI Sponsored Snaps",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: ads product, April",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ }
+]
