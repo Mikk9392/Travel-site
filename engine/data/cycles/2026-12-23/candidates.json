@@ -135,7 +135,7 @@
   "publishing_window": "today-3 days",
   "production_complexity": 45,
   "facts_verified_2plus": true,
-  "used_before": false,
+  "used_before": true,
   "content_gap": "no short explains the Vids 25-video offer; existing free-AI-video videos are generic lists",
   "unmet_demand_evidence": "free AI video tools 76k-205k views; autocomplete free AI video queries",
   "competitor_performance": "generic 'free AI video generator' lists 76k/5d"
@@ -1497,7 +1497,7 @@
   "screened": true
  },
  {
-  "topic": "Desert Ant Labs €21M",
+  "topic": "Desert Ant Labs \u20ac21M",
   "audience": "18-23",
   "bucket": "-",
   "status_note": "screened out at discovery: funding",
@@ -1927,5 +1927,160 @@
   "scores": {},
   "sources": [],
   "screened": true
+ },
+ {
+  "topic": "Gemini chat + memory import from ChatGPT/Claude (switching guide) + catch: imported chats can train Google's AI",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "feature from 26 Mar 2026, re-covered 21-22 Dec; switching-to-Gemini videos spiking (2 wk)",
+  "scores": {
+   "audienceDemand": 66,
+   "contentGap": 75,
+   "trendMomentum": 38,
+   "retentionPotential": 62,
+   "commentPotential": 58,
+   "sharePotential": 58,
+   "visualPotential": 65,
+   "timingAdvantage": 42
+  },
+  "score_reasons": "Demand: comp 'switch from chatgpt to gemini' 5 videos <14d, 2 over 100k (479k 'Why Everyone Is Switching to Gemini' 2w, 117k 12d). Gap: comp 'gemini import chatgpt chats' recent max 45 views, 'gemini import memory' recent max 6 \u2013 nobody explains import+catch now. Trend: not new (9to5Google/eWeek Mar 2026) but Digital Trends 21 Dec, Gadget Bridge 22 Dec, India TV 22 Dec re-cover it. Retention: 3 concrete steps + training twist. Comment: 'would you switch?'. Share/save: how-to. Visual: chat bubbles/zip moving between devices. Timing: holiday break = time to switch; not breaking news.",
+  "sources": [
+   {
+    "url": "https://support.google.com/gemini/answer/16868299",
+    "outlet": "Gemini Apps Help (Google)",
+    "type": "official",
+    "reliability": "high",
+    "age_days": 2,
+    "note": "18+, personal account, 5 GB, 5 zips/day, not EEA/CH/UK, imported chats used to improve services incl. training"
+   },
+   {
+    "url": "https://www.digitaltrends.com/computing/you-can-easily-move-to-gemini-ai-from-chatgpt-and-claude-ai/",
+    "outlet": "Digital Trends",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 2,
+    "note": "steps, text only, 5GB, 24h link, training"
+   },
+   {
+    "url": "https://www.gadgetbridge.com/moving-to-gemini-how-to-import-your-memories-and-chat-history-from-chatgpt-or-claude/",
+    "outlet": "Gadget Bridge",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 1,
+    "note": "steps, 18+, 5GB"
+   },
+   {
+    "url": "https://www.indiatvnews.com/technology/news/google-gemini-can-now-import-chatgpt-and-claude-chat-history-here-s-how-to-use-it-2026-12-22-1062540",
+    "outlet": "India TV",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 1,
+    "note": "text only, images/files not imported"
+   },
+   {
+    "url": "https://9to5google.com/2026/03/26/gemini-import/",
+    "outlet": "9to5Google",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 272,
+    "note": "original launch Mar 2026"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=switch+from+chatgpt+to+gemini",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "479k/117k/77k recent"
+   }
+  ],
+  "risks": {
+   "saturation": 35,
+   "declining_interest": 30,
+   "factual_uncertainty": 20,
+   "production_complexity": 40,
+   "asset_availability": 20,
+   "copyright": 10,
+   "misleading": 45,
+   "short_lifespan": 30,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "'Switching to Gemini? Your chats can come with you'",
+   "watch": "3 steps",
+   "comment": "would you switch / which AI do you use",
+   "save": "how-to steps",
+   "share": "friends switching AI"
+  },
+  "visual_concept": "phone with chat app -> paper chat bubbles/zip parcel travel to laptop with Gemini",
+  "publishing_window": "today-7 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": true,
+  "used_before": false,
+  "content_gap": "recent import explainers max 45 views while switching videos hit 479k",
+  "unmet_demand_evidence": "comp.py switch from chatgpt to gemini",
+  "competitor_performance": "old how-tos 10-20k over 7-9 months",
+  "note": "must NOT be framed as new; say 'you can'"
+ },
+ {
+  "topic": "OpenAI retires GPT-5.6 Sol in ChatGPT today (23 Dec)",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "today",
+  "scores": {
+   "audienceDemand": 30,
+   "contentGap": 55,
+   "trendMomentum": 55,
+   "retentionPotential": 40,
+   "commentPotential": 40,
+   "sharePotential": 30,
+   "visualPotential": 40,
+   "timingAdvantage": 70
+  },
+  "score_reasons": "Affects only Plus/Pro/Business users who pick Sol; Free/Go not affected (enjoy.dev); mostly devs/Codex; low relevance for 18-23; chats fate unknown.",
+  "sources": [
+   {
+    "url": "https://enjoy.dev/blog/gpt-5-6-retirement-december-23/",
+    "outlet": "Enjoy Agentic",
+    "type": "blog",
+    "reliability": "medium",
+    "age_days": 1,
+    "note": ""
+   },
+   {
+    "url": "https://pasqualepillitteri.it/en/news/36498/openai-retires-gpt-5-6-sol-from-chatgpt",
+    "outlet": "Pasquale Pillitteri",
+    "type": "blog",
+    "reliability": "low",
+    "age_days": 5,
+    "note": ""
+   }
+  ],
+  "risks": {
+   "saturation": 40,
+   "declining_interest": 60,
+   "factual_uncertainty": 55,
+   "production_complexity": 40,
+   "asset_availability": 30,
+   "copyright": 10,
+   "misleading": 30,
+   "short_lifespan": 80,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "your model disappears today",
+   "watch": "what replaces it",
+   "comment": "miss it?",
+   "save": "low",
+   "share": "low"
+  },
+  "visual_concept": "model picker",
+  "publishing_window": "today",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": ""
  }
 ]

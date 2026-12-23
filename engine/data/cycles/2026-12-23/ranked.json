@@ -1,5 +1,106 @@
 [
  {
+  "topic": "Gemini chat + memory import from ChatGPT/Claude (switching guide) + catch: imported chats can train Google's AI",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "feature from 26 Mar 2026, re-covered 21-22 Dec; switching-to-Gemini videos spiking (2 wk)",
+  "scores": {
+   "audienceDemand": 66,
+   "contentGap": 75,
+   "trendMomentum": 38,
+   "retentionPotential": 62,
+   "commentPotential": 58,
+   "sharePotential": 58,
+   "visualPotential": 65,
+   "timingAdvantage": 42
+  },
+  "score_reasons": "Demand: comp 'switch from chatgpt to gemini' 5 videos <14d, 2 over 100k (479k 'Why Everyone Is Switching to Gemini' 2w, 117k 12d). Gap: comp 'gemini import chatgpt chats' recent max 45 views, 'gemini import memory' recent max 6 – nobody explains import+catch now. Trend: not new (9to5Google/eWeek Mar 2026) but Digital Trends 21 Dec, Gadget Bridge 22 Dec, India TV 22 Dec re-cover it. Retention: 3 concrete steps + training twist. Comment: 'would you switch?'. Share/save: how-to. Visual: chat bubbles/zip moving between devices. Timing: holiday break = time to switch; not breaking news.",
+  "sources": [
+   {
+    "url": "https://support.google.com/gemini/answer/16868299",
+    "outlet": "Gemini Apps Help (Google)",
+    "type": "official",
+    "reliability": "high",
+    "age_days": 2,
+    "note": "18+, personal account, 5 GB, 5 zips/day, not EEA/CH/UK, imported chats used to improve services incl. training"
+   },
+   {
+    "url": "https://www.digitaltrends.com/computing/you-can-easily-move-to-gemini-ai-from-chatgpt-and-claude-ai/",
+    "outlet": "Digital Trends",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 2,
+    "note": "steps, text only, 5GB, 24h link, training"
+   },
+   {
+    "url": "https://www.gadgetbridge.com/moving-to-gemini-how-to-import-your-memories-and-chat-history-from-chatgpt-or-claude/",
+    "outlet": "Gadget Bridge",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 1,
+    "note": "steps, 18+, 5GB"
+   },
+   {
+    "url": "https://www.indiatvnews.com/technology/news/google-gemini-can-now-import-chatgpt-and-claude-chat-history-here-s-how-to-use-it-2026-12-22-1062540",
+    "outlet": "India TV",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 1,
+    "note": "text only, images/files not imported"
+   },
+   {
+    "url": "https://9to5google.com/2026/03/26/gemini-import/",
+    "outlet": "9to5Google",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 272,
+    "note": "original launch Mar 2026"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=switch+from+chatgpt+to+gemini",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "479k/117k/77k recent"
+   }
+  ],
+  "risks": {
+   "saturation": 35,
+   "declining_interest": 30,
+   "factual_uncertainty": 20,
+   "production_complexity": 40,
+   "asset_availability": 20,
+   "copyright": 10,
+   "misleading": 45,
+   "short_lifespan": 30,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "'Switching to Gemini? Your chats can come with you'",
+   "watch": "3 steps",
+   "comment": "would you switch / which AI do you use",
+   "save": "how-to steps",
+   "share": "friends switching AI"
+  },
+  "visual_concept": "phone with chat app -> paper chat bubbles/zip parcel travel to laptop with Gemini",
+  "publishing_window": "today-7 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": true,
+  "used_before": false,
+  "content_gap": "recent import explainers max 45 views while switching videos hit 479k",
+  "unmet_demand_evidence": "comp.py switch from chatgpt to gemini",
+  "competitor_performance": "old how-tos 10-20k over 7-9 months",
+  "note": "must NOT be framed as new; say 'you can'",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 60.1,
+  "confidence": 100,
+  "max_risk": 45,
+  "eligible": true,
+  "rank": 1
+ },
+ {
   "topic": "Google Vids: up to 25 free AI videos until 31 Jan + free personal avatar of yourself (personal Google account)",
   "audience": "18-23",
   "bucket": "validated",
@@ -135,7 +236,7 @@
   "publishing_window": "today-3 days",
   "production_complexity": 45,
   "facts_verified_2plus": true,
-  "used_before": false,
+  "used_before": true,
   "content_gap": "no short explains the Vids 25-video offer; existing free-AI-video videos are generic lists",
   "unmet_demand_evidence": "free AI video tools 76k-205k views; autocomplete free AI video queries",
   "competitor_performance": "generic 'free AI video generator' lists 76k/5d",
@@ -144,8 +245,8 @@
   "opportunity": 74.5,
   "confidence": 100,
   "max_risk": 45,
-  "eligible": true,
-  "rank": 1
+  "eligible": false,
+  "rank": 2
  },
  {
   "topic": "OpenAI shuts down test model EIM1 after AI agents held a 'wedding' and created a 'daughter'",
@@ -229,7 +330,7 @@
   "confidence": 71,
   "max_risk": 85,
   "eligible": false,
-  "rank": 2
+  "rank": 3
  },
  {
   "topic": "Gemini Notebook Immersive Audio Overviews: your notes as a podcast with up to 10 voices, music and accents",
@@ -313,7 +414,7 @@
   "confidence": 100,
   "max_risk": 40,
   "eligible": false,
-  "rank": 3
+  "rank": 4
  },
  {
   "topic": "xQc makes Claude Opus 5.6 and GPT-6.3 Astra build the same game",
@@ -389,7 +490,7 @@
   "confidence": 54,
   "max_risk": 85,
   "eligible": false,
-  "rank": 4
+  "rank": 5
  },
  {
   "topic": "US (FTC + Pennsylvania + Utah) sues Roblox over child safety",
@@ -457,7 +558,7 @@
   "confidence": 44,
   "max_risk": 60,
   "eligible": false,
-  "rank": 5
+  "rank": 6
  },
  {
   "topic": "Adobe adds 'Enable generative AI features' off switch in Photoshop/Lightroom",
@@ -541,7 +642,7 @@
   "confidence": 100,
   "max_risk": 60,
   "eligible": false,
-  "rank": 6
+  "rank": 7
  },
  {
   "topic": "Claude: Sonnet 5.6 free default + 2x paid limits until 3 Jan",
@@ -618,7 +719,7 @@
   "confidence": 71,
   "max_risk": 70,
   "eligible": false,
-  "rank": 7
+  "rank": 8
  },
  {
   "topic": "Gemini computer use on Mac becomes free (18+, US/India/Japan/Korea)",
@@ -694,7 +795,7 @@
   "confidence": 69,
   "max_risk": 55,
   "eligible": false,
-  "rank": 8
+  "rank": 9
  },
  {
   "topic": "How old do you have to be for ChatGPT, Claude, Gemini? (13 vs 18 + age checks) + New York chatbot law 1 Jan",
@@ -778,7 +879,7 @@
   "confidence": 66,
   "max_risk": 45,
   "eligible": false,
-  "rank": 9
+  "rank": 10
  },
  {
   "topic": "Meta Muse Network: your Muse agent talks to your friends' Muses",
@@ -855,7 +956,7 @@
   "confidence": 74,
   "max_risk": 45,
   "eligible": false,
-  "rank": 10
+  "rank": 11
  },
  {
   "topic": "81% of job applicants rejected without talking to a human; AI interviews",
@@ -923,7 +1024,7 @@
   "confidence": 45,
   "max_risk": 60,
   "eligible": false,
-  "rank": 11
+  "rank": 12
  },
  {
   "topic": "ChatGPT Skydive on Windows + Plus gets 1 h/week until 2 Jan",
@@ -992,7 +1093,7 @@
   "confidence": 57,
   "max_risk": 80,
   "eligible": false,
-  "rank": 12
+  "rank": 13
  },
  {
   "topic": "ChatGPT Free users can switch to an Ads-Free mode (fewer messages)",
@@ -1069,7 +1170,7 @@
   "confidence": 70,
   "max_risk": 50,
   "eligible": false,
-  "rank": 13
+  "rank": 14
  },
  {
   "topic": "Fake AI 'skills' with Windows infostealer (skills.sh)",
@@ -1137,7 +1238,7 @@
   "confidence": 47,
   "max_risk": 50,
   "eligible": false,
-  "rank": 14
+  "rank": 15
  },
  {
   "topic": "Amazon shopping inside iMessage via the Instinct AI assistant",
@@ -1213,7 +1314,7 @@
   "confidence": 61,
   "max_risk": 50,
   "eligible": false,
-  "rank": 15
+  "rank": 16
  },
  {
   "topic": "Discord AI age estimation / verification",
@@ -1281,7 +1382,7 @@
   "confidence": 45,
   "max_risk": 55,
   "eligible": false,
-  "rank": 16
+  "rank": 17
  },
  {
   "topic": "Kimi K3.2 Flash: free fast AI with 1M context in the Kimi app",
@@ -1357,7 +1458,7 @@
   "confidence": 61,
   "max_risk": 50,
   "eligible": false,
-  "rank": 17
+  "rank": 18
  },
  {
   "topic": "Proton Translate: free private AI translator, no account",
@@ -1425,7 +1526,7 @@
   "confidence": 44,
   "max_risk": 40,
   "eligible": false,
-  "rank": 18
+  "rank": 19
  },
  {
   "topic": "Roblox buys Customuse + Flowstate: AI 3D items and AI video in Roblox Studio",
@@ -1485,7 +1586,75 @@
   "confidence": 14,
   "max_risk": 55,
   "eligible": false,
-  "rank": 19
+  "rank": 20
+ },
+ {
+  "topic": "OpenAI retires GPT-5.6 Sol in ChatGPT today (23 Dec)",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "today",
+  "scores": {
+   "audienceDemand": 30,
+   "contentGap": 55,
+   "trendMomentum": 55,
+   "retentionPotential": 40,
+   "commentPotential": 40,
+   "sharePotential": 30,
+   "visualPotential": 40,
+   "timingAdvantage": 70
+  },
+  "score_reasons": "Affects only Plus/Pro/Business users who pick Sol; Free/Go not affected (enjoy.dev); mostly devs/Codex; low relevance for 18-23; chats fate unknown.",
+  "sources": [
+   {
+    "url": "https://enjoy.dev/blog/gpt-5-6-retirement-december-23/",
+    "outlet": "Enjoy Agentic",
+    "type": "blog",
+    "reliability": "medium",
+    "age_days": 1,
+    "note": ""
+   },
+   {
+    "url": "https://pasqualepillitteri.it/en/news/36498/openai-retires-gpt-5-6-sol-from-chatgpt",
+    "outlet": "Pasquale Pillitteri",
+    "type": "blog",
+    "reliability": "low",
+    "age_days": 5,
+    "note": ""
+   }
+  ],
+  "risks": {
+   "saturation": 40,
+   "declining_interest": 60,
+   "factual_uncertainty": 55,
+   "production_complexity": 40,
+   "asset_availability": 30,
+   "copyright": 10,
+   "misleading": 30,
+   "short_lifespan": 80,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "your model disappears today",
+   "watch": "what replaces it",
+   "comment": "miss it?",
+   "save": "low",
+   "share": "low"
+  },
+  "visual_concept": "model picker",
+  "publishing_window": "today",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": "",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 43.8,
+  "confidence": 31,
+  "max_risk": 80,
+  "eligible": false,
+  "rank": 21
  },
  {
   "topic": "Spotify AI DJ / AI Persona badges",
@@ -1553,6 +1722,6 @@
   "confidence": 45,
   "max_risk": 60,
   "eligible": false,
-  "rank": 20
+  "rank": 22
  }
 ]
