@@ -1,0 +1,58 @@
+{
+ "source": "google_trends_rss",
+ "geo": "US",
+ "fetched_at": "2026-12-24T01:23:16+00:00",
+ "reliability": "high for relative daily interest; general audience, not niche",
+ "items": [
+  {
+   "query": "pacers vs suns",
+   "traffic": "2000+",
+   "date": "Wed, 23 Dec 2026 17:10:00 -0800"
+  },
+  {
+   "query": "macaulay culkin",
+   "traffic": "1000+",
+   "date": "Wed, 23 Dec 2026 17:10:00 -0800"
+  },
+  {
+   "query": "top 5 news",
+   "traffic": "500+",
+   "date": "Wed, 23 Dec 2026 17:10:00 -0800"
+  },
+  {
+   "query": "liberty vs new mexico",
+   "traffic": "5000+",
+   "date": "Wed, 23 Dec 2026 17:00:00 -0800"
+  },
+  {
+   "query": "seton hall basketball",
+   "traffic": "1000+",
+   "date": "Wed, 23 Dec 2026 17:00:00 -0800"
+  },
+  {
+   "query": "joe brady",
+   "traffic": "500+",
+   "date": "Wed, 23 Dec 2026 17:00:00 -0800"
+  },
+  {
+   "query": "bing crosby",
+   "traffic": "500+",
+   "date": "Wed, 23 Dec 2026 17:00:00 -0800"
+  },
+  {
+   "query": "missing cash portsmouth east main",
+   "traffic": "200+",
+   "date": "Wed, 23 Dec 2026 17:00:00 -0800"
+  },
+  {
+   "query": "oregon football",
+   "traffic": "200+",
+   "date": "Wed, 23 Dec 2026 17:00:00 -0800"
+  },
+  {
+   "query": "jalen suggs",
+   "traffic": "200+",
+   "date": "Wed, 23 Dec 2026 17:00:00 -0800"
+  }
+ ]
+}

@@ -1,0 +1,209 @@
+{
+ "source": "youtube_search",
+ "query": "lm studio bionic iphone",
+ "url": "https://www.youtube.com/results?search_query=lm%20studio%20bionic%20iphone",
+ "fetched_at": "2026-12-24T01:29:35+00:00",
+ "reliability": "high (platform data, public counts)",
+ "results": [
+  {
+   "title": "LM Studio vs LM Studio Bionic: What\u2019s the Difference?",
+   "channel": "TechCodeRealm",
+   "views": 43505,
+   "published": "4mo ago",
+   "age_days": 121.6,
+   "length": "3:57",
+   "id": "HAUU24I6tpk",
+   "views_per_day": 358
+  },
+  {
+   "title": "LM Studio Bionic Explained \u2014 The Agentic AI Tool for Open Models (Is It Worth It?)",
+   "channel": "Execute Automation",
+   "views": 26245,
+   "published": "4mo ago",
+   "age_days": 121.6,
+   "length": "12:46",
+   "id": "_K-uXNpP4Pw",
+   "views_per_day": 216
+  },
+  {
+   "title": "How to Enable AI Voice Dictation in LM Studio Bionic",
+   "channel": "AsapGuide",
+   "views": 6613,
+   "published": "3mo ago",
+   "age_days": 91.2,
+   "length": "7:30",
+   "id": "-8ohUWkyHso",
+   "views_per_day": 73
+  },
+  {
+   "title": "LM Studio vs Bionic (2026): Best Local AI App for M1 MacBook 2026",
+   "channel": "Tech Toolkit",
+   "views": 1268,
+   "published": "2w ago",
+   "age_days": 14,
+   "length": "10:56",
+   "id": "KMV3WiWRlxE",
+   "views_per_day": 91
+  },
+  {
+   "title": "Your 12GB GPU is now a local agent: LM Studio Bionic + Qwen 4 35B",
+   "channel": "KernelBrief",
+   "views": 2437,
+   "published": "2w ago",
+   "age_days": 14,
+   "length": "18:07",
+   "id": "2GrUGaUSt-U",
+   "views_per_day": 174
+  },
+  {
+   "title": "LM Studio Bionic: Local Agentic AI Experiments",
+   "channel": "ExplainingComputers",
+   "views": 208712,
+   "published": "2mo ago",
+   "age_days": 60.8,
+   "length": "24:20",
+   "id": "KlEU3tv5g7Q",
+   "views_per_day": 3433
+  },
+  {
+   "title": "How to Create Images in LM Studio Bionic Using a OFFLINE Image Model",
+   "channel": "AsapGuide",
+   "views": 10125,
+   "published": "2mo ago",
+   "age_days": 60.8,
+   "length": "17:51",
+   "id": "bmwp-_bfDe0",
+   "views_per_day": 167
+  },
+  {
+   "title": "How to Use LM Studio Bionic | Claude Code but 100% Local",
+   "channel": "StraightToPoint",
+   "views": 15995,
+   "published": "4mo ago",
+   "age_days": 121.6,
+   "length": "5:08",
+   "id": "p2RCrAXfDQI",
+   "views_per_day": 132
+  },
+  {
+   "title": "Your Code Stays Private | LM Studio Bionic Changes Everything",
+   "channel": "DIY Smart Code",
+   "views": 37608,
+   "published": "5mo ago",
+   "age_days": 152.0,
+   "length": "7:19",
+   "id": "B8PNTtZNdJQ",
+   "views_per_day": 247
+  },
+  {
+   "title": "How to Create LM Studio Bionic CUSTOM Skills That Automates Your Task",
+   "channel": "AsapGuide",
+   "views": 17017,
+   "published": "3mo ago",
+   "age_days": 91.2,
+   "length": "10:49",
+   "id": "is_owIXK0Ws",
+   "views_per_day": 187
+  },
+  {
+   "title": "LM Studio Bionic: The Missing Layer for Local AI",
+   "channel": "tech it away",
+   "views": 1691,
+   "published": "4mo ago",
+   "age_days": 121.6,
+   "length": "5:26",
+   "id": "lZ_55NyXRyg",
+   "views_per_day": 14
+  },
+  {
+   "title": "LM Studio + Hermes Free Local AI Agents!",
+   "channel": "Julian Goldie SEO",
+   "views": 19698,
+   "published": "6mo ago",
+   "age_days": 182.4,
+   "length": "7:21",
+   "id": "Rgfip7Q3D-8",
+   "views_per_day": 108
+  },
+  {
+   "title": "How to Find and Install GREAT Plugins in LM Studio",
+   "channel": "AsapGuide",
+   "views": 7452,
+   "published": "2mo ago",
+   "age_days": 60.8,
+   "length": "11:14",
+   "id": "xqjt-iIBNKk",
+   "views_per_day": 123
+  },
+  {
+   "title": "Apple Just Made Local AI Coding Official \u2014 Xcode + LM Studio Setup on M5",
+   "channel": "IamVikramjit",
+   "views": 1411,
+   "published": "5mo ago",
+   "age_days": 152.0,
+   "length": "5:06",
+   "id": "h1VrcMq-bmE",
+   "views_per_day": 9
+  },
+  {
+   "title": "LM Studio Just Got a Huge Upgrade \u2014 This Changes Everything (Bionic)",
+   "channel": "Bart Slodyczka",
+   "views": 235413,
+   "published": "4mo ago",
+   "age_days": 121.6,
+   "length": "16:43",
+   "id": "3txBLHPG_rg",
+   "views_per_day": 1936
+  },
+  {
+   "title": "Local LLM Coding on Apple Silicon, part 2: LM Studio/Bionic",
+   "channel": "Unbiased Bob",
+   "views": 773,
+   "published": "4mo ago",
+   "age_days": 121.6,
+   "length": "5:42",
+   "id": "6aJ6qXfSiGE",
+   "views_per_day": 6
+  },
+  {
+   "title": "How to Use LM Studio Bionic to Build PRIVATE AI Agents on Your Computer",
+   "channel": "AsapGuide",
+   "views": 33174,
+   "published": "4mo ago",
+   "age_days": 121.6,
+   "length": "17:35",
+   "id": "Om40vnAG3sI",
+   "views_per_day": 273
+  },
+  {
+   "title": "How to Use MCP in LM Studio to SUPERCHARGE Your Local AI",
+   "channel": "AsapGuide",
+   "views": 11343,
+   "published": "2mo ago",
+   "age_days": 60.8,
+   "length": "9:30",
+   "id": "9I9omN0znKw",
+   "views_per_day": 187
+  },
+  {
+   "title": "LM Studio brings its agentic AI app Bionic to iPhone and iPad",
+   "channel": null,
+   "views": 138,
+   "published": null,
+   "age_days": null,
+   "length": "short",
+   "id": "6SiQ-ADcdXQ",
+   "views_per_day": null
+  },
+  {
+   "title": "LM Studio launches Bionic AI agent app for iPhone and iPad",
+   "channel": null,
+   "views": 18,
+   "published": null,
+   "age_days": null,
+   "length": "short",
+   "id": "ddpKIkW4lrg",
+   "views_per_day": null
+  }
+ ]
+}
