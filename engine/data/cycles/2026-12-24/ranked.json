@@ -1,5 +1,122 @@
 [
  {
+  "topic": "Claude's new 5.6 models refuse a lot of math (cryptography safeguard): an early MathArena test saw Opus 5.6 refuse about half; blocked questions get rerouted to the older 5.5 model; Sonnet 5.6 is the new free default; Anthropic says it's on purpose and will narrow it, no timeline",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "new (launch 21 Dec, refusals reported 22-23 Dec), riding the Opus 5.6 launch wave",
+  "scores": {
+   "audienceDemand": 74,
+   "contentGap": 72,
+   "trendMomentum": 76,
+   "retentionPotential": 68,
+   "commentPotential": 74,
+   "sharePotential": 62,
+   "visualPotential": 70,
+   "timingAdvantage": 72
+  },
+  "score_reasons": "Demand: comp.py 'claude opus 5.6' -> 20 videos in 14 d, median 76k, 7 over 100k (696k Brock Mesarich 2d, xQc 268k 1d) = huge interest in the new model; students use AI for math homework. Gap: comp.py 'claude refusing math' -> only 6 recent videos, median 34 views, newest 'Claude Refused 104 of 212 Math Questions' 4.9k (8 h) and Lunduke 31k - no short explains what it means for normal users. Momentum: Verge story 23 Dec syndicated by Android Headlines, aiparabellum, aitoolly, sureno 23-24 Dec. Retention: 3 concrete points + 'it switches models without telling you' twist. Comments: 'did Claude refuse your homework?' / 'ChatGPT or Claude for math'. Share: medium (student group chats). Visual: a math notebook on a study desk, a laptop chat with a refusal, a model badge that swaps 5.6 -> 5.5. Timing: 1-3 days old, exam/holiday homework period.",
+  "sources": [
+   {
+    "url": "https://www.androidheadlines.com/2026/12/claude-opus-5-6-refuses-math-encryption-rules.html",
+    "outlet": "Android Headlines",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 1,
+    "note": "MathArena early test: Opus 5.6 refused half (Dekoninck via The Verge); safeguards target cryptography, number theory, complexity, quantum algorithms; Litt bumped to Opus 5.5; Anthropic: strict, 5.5 stays available, will reduce false positives, no timeline"
+   },
+   {
+    "url": "https://aiparabellum.com/claude-opus-5-6-math-safeguards-mathematicians-complain/",
+    "outlet": "AI Parabellum",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 1,
+    "note": "about half of MathArena refused; blocked requests usually redirected to an earlier model; Opus 5.6 + Sonnet 5.6 affected; conservative by design, narrow over time, no timeline"
+   },
+   {
+    "url": "https://www.technobezz.com/news/claude-opus-sonnet-prices-free-default",
+    "outlet": "Technobezz",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 3,
+    "note": "launch 21 Dec; Sonnet 5.6 default for Free accounts; safeguards cover biology, cyber, cryptography; affected requests usually redirected to an older model; Anthropic plans to narrow"
+   },
+   {
+    "url": "https://9to5mac.com/2026/12/21/claude-opus-5-6-sonnet-5-6/",
+    "outlet": "9to5Mac",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 3,
+    "note": "launch 21 Dec; Sonnet 5.6 default for free users"
+   },
+   {
+    "url": "https://sureno.ai/news/2026-12-23/claude-is-refusing-to-do-a-ton-of-math-now",
+    "outlet": "Sureno (The Verge summary)",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 1,
+    "note": "cryptanalysis safeguards cited in refusals; Litt moved to Opus 5.5"
+   },
+   {
+    "url": "https://cryptobriefing.com/claude-5-6-refusal-rates-artificial-analysis/",
+    "outlet": "Crypto Briefing (Artificial Analysis)",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 2,
+    "note": "Sonnet 5.6 refusals 0.3% -> 2.9% on Intelligence Index - single source, not used on screen"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=claude+refusing+math",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "6 recent, median 34 views, top 4.9k/31k"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=claude+opus+5.6",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "20 recent, median 76k, 7 >100k"
+   }
+  ],
+  "risks": {
+   "saturation": 40,
+   "declining_interest": 30,
+   "factual_uncertainty": 35,
+   "production_complexity": 40,
+   "asset_availability": 20,
+   "copyright": 10,
+   "misleading": 35,
+   "short_lifespan": 50,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "\"Claude's new AI won't do some of your math\"",
+   "watch": "wait to see which math and what happens instead",
+   "comment": "did it refuse you? Claude or ChatGPT for math?",
+   "save": "check-which-model tip",
+   "share": "send to the friend who does homework with Claude"
+  },
+  "visual_concept": "study desk: math notebook with equations, laptop with a Claude-like chat that refuses, a physical model badge/tag that flips 5.6 -> 5.5, a padlock-like brass combination lock as the 'encryption' element",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": true,
+  "used_before": false,
+  "content_gap": "no short for normal users; existing videos are researcher/benchmark angles with tiny views",
+  "unmet_demand_evidence": "Opus 5.6 videos median 76k in 14 d; refusal videos median 34 views",
+  "competitor_performance": "Proof Checked 4.9k (8 h), Lunduke 31k (13 d, older ban topic)",
+  "added_by": "slot 2 refresh 2026-12-24",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 71.5,
+  "confidence": 100,
+  "max_risk": 50,
+  "eligible": true,
+  "rank": 1
+ },
+ {
   "topic": "Gen Z is turning away from AI content: Bain survey (21 Dec) - 53% of US 18-24s refuse to engage with AI-made content (43% a year ago); all adults 38% (27%); AI doing the core creative work is penalised ~50% vs ~30% for helper tasks",
   "audience": "18-23",
   "bucket": "validated",
@@ -119,17 +236,18 @@
   "publishing_window": "today-3 days",
   "production_complexity": 40,
   "facts_verified_2plus": false,
-  "used_before": false,
+  "used_before": true,
   "content_gap": "no short explains the new Bain numbers; the big 'Gen Z hates AI' videos are 3-6 months old and opinion-based",
   "unmet_demand_evidence": "'gen z hate ai' 561k-1.86M; 'ai slop' typed on every platform seed",
   "competitor_performance": "1 video on the study, 22k",
+  "used_note": "slot 1 2026-12-24",
   "status": "scored",
   "missing": [],
   "opportunity": 76.8,
   "confidence": 90,
   "max_risk": 40,
-  "eligible": true,
-  "rank": 1
+  "eligible": false,
+  "rank": 2
  },
  {
   "topic": "Last-minute Christmas gifts with AI: 58% of Americans plan to use AI to find gifts, most won't let it buy",
@@ -213,7 +331,7 @@
   "confidence": 77,
   "max_risk": 95,
   "eligible": false,
-  "rank": 2
+  "rank": 3
  },
  {
   "topic": "Amazon opens its catalog to the Instinct AI agent (US, iMessage/RCS) - but checkout goes through Alexa",
@@ -297,7 +415,7 @@
   "confidence": 87,
   "max_risk": 55,
   "eligible": false,
-  "rank": 3
+  "rank": 4
  },
  {
   "topic": "OpenAI GPT-Ada builds a 3D platformer in 2 weeks; Epic COO: 'game development will never be the same'",
@@ -365,7 +483,7 @@
   "confidence": 47,
   "max_risk": 85,
   "eligible": false,
-  "rank": 4
+  "rank": 5
  },
  {
   "topic": "Real photos flagged as AI: Snoopy-mug Starbucks photo wrongly tagged, trail led to Adobe; NYT photographers leave Photoshop",
@@ -441,7 +559,7 @@
   "confidence": 72,
   "max_risk": 45,
   "eligible": false,
-  "rank": 5
+  "rank": 6
  },
  {
   "topic": "OpenAI shuts down test model EIM1 after AI agents held a 'wedding'",
@@ -509,7 +627,7 @@
   "confidence": 31,
   "max_risk": 85,
   "eligible": false,
-  "rank": 6
+  "rank": 7
  },
  {
   "topic": "AI and entry-level jobs: employment of 22-25s in AI-exposed jobs down 4.2% y/y (Stanford/ADP)",
@@ -577,7 +695,7 @@
   "confidence": 50,
   "max_risk": 70,
   "eligible": false,
-  "rank": 7
+  "rank": 8
  },
  {
   "topic": "Gemini Live now takes several tasks at once and keeps working after the call (free, 18+)",
@@ -653,7 +771,7 @@
   "confidence": 61,
   "max_risk": 70,
   "eligible": false,
-  "rank": 8
+  "rank": 9
  },
  {
   "topic": "AI scam videos this holiday season (fake AI ads / AI-video scams)",
@@ -721,7 +839,7 @@
   "confidence": 47,
   "max_risk": 60,
   "eligible": false,
-  "rank": 9
+  "rank": 10
  },
  {
   "topic": "US (FTC + Pennsylvania + Utah) sues Roblox over child safety",
@@ -781,7 +899,7 @@
   "confidence": 14,
   "max_risk": 60,
   "eligible": false,
-  "rank": 10
+  "rank": 11
  },
  {
   "topic": "TikTok 2026 Recap (22 Dec - 6 Jan) + Autocut from your camera roll",
@@ -849,7 +967,7 @@
   "confidence": 50,
   "max_risk": 80,
   "eligible": false,
-  "rank": 11
+  "rank": 12
  },
  {
   "topic": "Gemini Notebook Immersive Audio Overviews: notes as a podcast with up to 10 voices",
@@ -917,7 +1035,7 @@
   "confidence": 40,
   "max_risk": 40,
   "eligible": false,
-  "rank": 12
+  "rank": 13
  },
  {
   "topic": "Friend launches $199/month AI errand agent and plans a $999/month pendant",
@@ -985,7 +1103,7 @@
   "confidence": 50,
   "max_risk": 55,
   "eligible": false,
-  "rank": 13
+  "rank": 14
  },
  {
   "topic": "Spotify AI remixes/covers add-on (~$4-5 extra) rumoured around the Grammys (Feb 2027)",
@@ -1053,7 +1171,7 @@
   "confidence": 45,
   "max_risk": 75,
   "eligible": false,
-  "rank": 14
+  "rank": 15
  },
  {
   "topic": "Meta accused of seeding ~82 TiB of pirated books on AWS for AI training",
@@ -1121,7 +1239,7 @@
   "confidence": 47,
   "max_risk": 55,
   "eligible": false,
-  "rank": 15
+  "rank": 16
  },
  {
   "topic": "Crusader Kings 3 / Clair Obscur 2: gamers push back on AI in games",
@@ -1189,7 +1307,7 @@
   "confidence": 35,
   "max_risk": 55,
   "eligible": false,
-  "rank": 16
+  "rank": 17
  },
  {
   "topic": "Gallup: young Americans angrier about AI (31% angry, up from 22%; excited 36% -> 22%)",
@@ -1257,7 +1375,7 @@
   "confidence": 35,
   "max_risk": 50,
   "eligible": false,
-  "rank": 17
+  "rank": 18
  },
  {
   "topic": "What is free on Grok in 2026 and what isn't (Engadget)",
@@ -1325,7 +1443,7 @@
   "confidence": 55,
   "max_risk": 50,
   "eligible": false,
-  "rank": 18
+  "rank": 19
  },
  {
   "topic": "LM Studio brings the local agent app Bionic to iPhone/iPad",
@@ -1393,7 +1511,7 @@
   "confidence": 50,
   "max_risk": 45,
   "eligible": false,
-  "rank": 19
+  "rank": 20
  },
  {
   "topic": "How old do you have to be for ChatGPT, Claude, Gemini? + New York chatbot law 1 Jan",
@@ -1453,7 +1571,7 @@
   "confidence": 12,
   "max_risk": 45,
   "eligible": false,
-  "rank": 20
+  "rank": 21
  },
  {
   "topic": "Lionsgate used AI dubbing to re-voice 'Michael' after re-cutting the third act",
@@ -1513,6 +1631,6 @@
   "confidence": 20,
   "max_risk": 60,
   "eligible": false,
-  "rank": 21
+  "rank": 22
  }
 ]

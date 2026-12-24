@@ -119,10 +119,121 @@
   "publishing_window": "today-3 days",
   "production_complexity": 40,
   "facts_verified_2plus": false,
-  "used_before": false,
+  "used_before": true,
   "content_gap": "no short explains the new Bain numbers; the big 'Gen Z hates AI' videos are 3-6 months old and opinion-based",
   "unmet_demand_evidence": "'gen z hate ai' 561k-1.86M; 'ai slop' typed on every platform seed",
-  "competitor_performance": "1 video on the study, 22k"
+  "competitor_performance": "1 video on the study, 22k",
+  "used_note": "slot 1 2026-12-24"
+ },
+ {
+  "topic": "Claude's new 5.6 models refuse a lot of math (cryptography safeguard): an early MathArena test saw Opus 5.6 refuse about half; blocked questions get rerouted to the older 5.5 model; Sonnet 5.6 is the new free default; Anthropic says it's on purpose and will narrow it, no timeline",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "new (launch 21 Dec, refusals reported 22-23 Dec), riding the Opus 5.6 launch wave",
+  "scores": {
+   "audienceDemand": 74,
+   "contentGap": 72,
+   "trendMomentum": 76,
+   "retentionPotential": 68,
+   "commentPotential": 74,
+   "sharePotential": 62,
+   "visualPotential": 70,
+   "timingAdvantage": 72
+  },
+  "score_reasons": "Demand: comp.py 'claude opus 5.6' -> 20 videos in 14 d, median 76k, 7 over 100k (696k Brock Mesarich 2d, xQc 268k 1d) = huge interest in the new model; students use AI for math homework. Gap: comp.py 'claude refusing math' -> only 6 recent videos, median 34 views, newest 'Claude Refused 104 of 212 Math Questions' 4.9k (8 h) and Lunduke 31k - no short explains what it means for normal users. Momentum: Verge story 23 Dec syndicated by Android Headlines, aiparabellum, aitoolly, sureno 23-24 Dec. Retention: 3 concrete points + 'it switches models without telling you' twist. Comments: 'did Claude refuse your homework?' / 'ChatGPT or Claude for math'. Share: medium (student group chats). Visual: a math notebook on a study desk, a laptop chat with a refusal, a model badge that swaps 5.6 -> 5.5. Timing: 1-3 days old, exam/holiday homework period.",
+  "sources": [
+   {
+    "url": "https://www.androidheadlines.com/2026/12/claude-opus-5-6-refuses-math-encryption-rules.html",
+    "outlet": "Android Headlines",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 1,
+    "note": "MathArena early test: Opus 5.6 refused half (Dekoninck via The Verge); safeguards target cryptography, number theory, complexity, quantum algorithms; Litt bumped to Opus 5.5; Anthropic: strict, 5.5 stays available, will reduce false positives, no timeline"
+   },
+   {
+    "url": "https://aiparabellum.com/claude-opus-5-6-math-safeguards-mathematicians-complain/",
+    "outlet": "AI Parabellum",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 1,
+    "note": "about half of MathArena refused; blocked requests usually redirected to an earlier model; Opus 5.6 + Sonnet 5.6 affected; conservative by design, narrow over time, no timeline"
+   },
+   {
+    "url": "https://www.technobezz.com/news/claude-opus-sonnet-prices-free-default",
+    "outlet": "Technobezz",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 3,
+    "note": "launch 21 Dec; Sonnet 5.6 default for Free accounts; safeguards cover biology, cyber, cryptography; affected requests usually redirected to an older model; Anthropic plans to narrow"
+   },
+   {
+    "url": "https://9to5mac.com/2026/12/21/claude-opus-5-6-sonnet-5-6/",
+    "outlet": "9to5Mac",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 3,
+    "note": "launch 21 Dec; Sonnet 5.6 default for free users"
+   },
+   {
+    "url": "https://sureno.ai/news/2026-12-23/claude-is-refusing-to-do-a-ton-of-math-now",
+    "outlet": "Sureno (The Verge summary)",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 1,
+    "note": "cryptanalysis safeguards cited in refusals; Litt moved to Opus 5.5"
+   },
+   {
+    "url": "https://cryptobriefing.com/claude-5-6-refusal-rates-artificial-analysis/",
+    "outlet": "Crypto Briefing (Artificial Analysis)",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 2,
+    "note": "Sonnet 5.6 refusals 0.3% -> 2.9% on Intelligence Index - single source, not used on screen"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=claude+refusing+math",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "6 recent, median 34 views, top 4.9k/31k"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=claude+opus+5.6",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "20 recent, median 76k, 7 >100k"
+   }
+  ],
+  "risks": {
+   "saturation": 40,
+   "declining_interest": 30,
+   "factual_uncertainty": 35,
+   "production_complexity": 40,
+   "asset_availability": 20,
+   "copyright": 10,
+   "misleading": 35,
+   "short_lifespan": 50,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "\"Claude's new AI won't do some of your math\"",
+   "watch": "wait to see which math and what happens instead",
+   "comment": "did it refuse you? Claude or ChatGPT for math?",
+   "save": "check-which-model tip",
+   "share": "send to the friend who does homework with Claude"
+  },
+  "visual_concept": "study desk: math notebook with equations, laptop with a Claude-like chat that refuses, a physical model badge/tag that flips 5.6 -> 5.5, a padlock-like brass combination lock as the 'encryption' element",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": true,
+  "used_before": false,
+  "content_gap": "no short for normal users; existing videos are researcher/benchmark angles with tiny views",
+  "unmet_demand_evidence": "Opus 5.6 videos median 76k in 14 d; refusal videos median 34 views",
+  "competitor_performance": "Proof Checked 4.9k (8 h), Lunduke 31k (13 d, older ban topic)",
+  "added_by": "slot 2 refresh 2026-12-24"
  },
  {
   "topic": "Last-minute Christmas gifts with AI: 58% of Americans plan to use AI to find gifts, most won't let it buy",
