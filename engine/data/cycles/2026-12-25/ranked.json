@@ -1,5 +1,122 @@
 [
  {
+  "topic": "Snapchat 'Camera Roll understanding' (updated ~19-22 Dec): optional AI setting for eligible US 18+ users uploads your photos, videos and screenshots to Snap servers on an ongoing basis, AI spots places/activities/objects to learn your interests for Spotlight, Lenses, Recaps and ads; Disable stops uploads and deletes media + what it learned; twist: Snap patent application (published 17 Dec) for ads that put your face on an actor from one photo - not a product",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "new (19-22 Dec), US rollout",
+  "scores": {
+   "audienceDemand": 70,
+   "contentGap": 85,
+   "trendMomentum": 60,
+   "retentionPotential": 68,
+   "commentPotential": 66,
+   "sharePotential": 68,
+   "visualPotential": 75,
+   "timingAdvantage": 75
+  },
+  "score_reasons": "Demand: Snapchat is a core 18-23 app; 'How to Remove Camera Roll Access From Snapchat' 100k, AI-ads videos 2.25M + 646k in 2 weeks (comp.py 'snapchat ai ads'). Gap: comp.py 'snapchat camera roll understanding' -> 1 video in 14 d with 2 views, 'snapchat camera roll ai' -> recent max 1,066 views. Momentum: news 3-6 days old, several outlets. Retention: 'what is it looking at in my photos' + off-switch payoff. Comment: privacy split opinions. Share: send to friends who use Snapchat. Visual: camera roll grid -> tags -> ads, strong physical metaphor. Timing: early, before explainers exist.",
+  "sources": [
+   {
+    "url": "https://socialglyphs.com/snapchat/snapchat-camera-roll-understanding/",
+    "outlet": "SocialGlyphs",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 6,
+    "note": "optional/off by default, US 18+, menu path, disable deletes"
+   },
+   {
+    "url": "https://www.socialsamosa.com/news-2/snapchat-updates-camera-roll-understanding-personalise-content-ads-12933856",
+    "outlet": "Social Samosa",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 4,
+    "note": "ongoing uploads, screenshots-only option, not shared with advertisers"
+   },
+   {
+    "url": "https://www.netinfluencer.com/snapchat-updates-ai-camera-roll-feature-that-informs-content-and-ads/",
+    "outlet": "Net Influencer",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 3,
+    "note": "off by default, disable deletes, no face recognition"
+   },
+   {
+    "url": "https://www.prdaily.com/social-media-updates-and-new-features-to-know-this-week-69/",
+    "outlet": "PR Daily",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 3,
+    "note": "optional, US 18+, ads personalization"
+   },
+   {
+    "url": "https://www.mediapost.com/publications/article/420233/snap-wants-to-change-how-ads-are-created.html",
+    "outlet": "MediaPost",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 4,
+    "note": "patent application, face synthesis ads, not a product"
+   },
+   {
+    "url": "https://www.mobilemarketingreads.com/snap-ai-generated-ads-user-faces-patent/",
+    "outlet": "Mobile Marketing Reads",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 3,
+    "note": "patent filed 19 Aug, published 17 Dec, no rollout announced"
+   },
+   {
+    "url": "https://patentlyze.com/patent/snap-ads-put-your-face-commercial/",
+    "outlet": "Patentlyze",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 5,
+    "note": "US 2026/0408144 A1, waiting for examiner"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=snapchat+camera+roll+understanding",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "1 video <14d, 2 views"
+   }
+  ],
+  "risks": {
+   "saturation": 15,
+   "declining_interest": 30,
+   "factual_uncertainty": 25,
+   "production_complexity": 35,
+   "asset_availability": 20,
+   "copyright": 5,
+   "misleading": 35,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "Snapchat's AI looking through your camera roll",
+   "watch": "what does it learn, is it on for me",
+   "comment": "would you turn it on? 1/2/3",
+   "save": "off-switch path",
+   "share": "send to Snapchat friends"
+  },
+  "visual_concept": "phone camera roll grid; photos lift off as physical prints, AI tags them (beach, gym, sneakers), tags fly to an ad",
+  "publishing_window": "today-7 days",
+  "production_complexity": 35,
+  "facts_verified_2plus": true,
+  "used_before": false,
+  "content_gap": "no explainer video yet (max 2 views in 14 d)",
+  "unmet_demand_evidence": "camera-roll-access how-to 100k; AI ads videos 2.25M/646k in 2 weeks",
+  "competitor_performance": "none on this feature",
+  "overlap_note": "slot 1 today = Discord messages on Google (public posts, opt-out); this = private camera roll, opt-in, ads",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 71.1,
+  "confidence": 100,
+  "max_risk": 40,
+  "eligible": true,
+  "rank": 1
+ },
+ {
   "topic": "Discord's Dec 15 update: public messages from 63,000+ Discoverable servers (1,000+ members) can now show up on public web pages and in search - ON by default for adults in the US and most countries (off in EU/UK/Canada/Brazil/Australia/South Korea); no usernames shown; AI-written Channel Summaries keep running even if you opt out (only admins can stop them); turning it off doesn't remove what's already public",
   "audience": "18-23",
   "bucket": "validated",
@@ -119,7 +236,7 @@
   "publishing_window": "today-3 days",
   "production_complexity": 40,
   "facts_verified_2plus": true,
-  "used_before": false,
+  "used_before": true,
   "content_gap": "the only explainers are 1 month old (announcement); nothing since it went live on 15 Dec",
   "unmet_demand_evidence": "302k/84k/41k on the announcement; 'discord ai' autocomplete",
   "competitor_performance": "announcement videos 5k-302k, Dec videos <400",
@@ -128,8 +245,8 @@
   "opportunity": 78.5,
   "confidence": 90,
   "max_risk": 40,
-  "eligible": true,
-  "rank": 1
+  "eligible": false,
+  "rank": 2
  },
  {
   "topic": "Roblox Build: AI game-maker rolling out to eligible US players (since Dec 8), publish to players 16+, 1.3M players made 300k games in alpha, global 2027",
@@ -205,7 +322,7 @@
   "confidence": 57,
   "max_risk": 80,
   "eligible": false,
-  "rank": 2
+  "rank": 3
  },
  {
   "topic": "OpenAI shuts down test model EIM-1 after 17 agents held a 'wedding' - full report 23 Dec",
@@ -273,7 +390,7 @@
   "confidence": 47,
   "max_risk": 90,
   "eligible": false,
-  "rank": 3
+  "rank": 4
  },
  {
   "topic": "ChatGPT's Santa voice is back for free (Free, Go, Plus, Pro) until Jan 1, with a snowflake button to switch mid-chat",
@@ -349,7 +466,7 @@
   "confidence": 62,
   "max_risk": 95,
   "eligible": false,
-  "rank": 4
+  "rank": 5
  },
  {
   "topic": "ChatGPT sound generation in Codex/Work (Dec 23): text-prompted sound effects, ambience, music, speech - all paid plans",
@@ -417,7 +534,7 @@
   "confidence": 47,
   "max_risk": 75,
   "eligible": false,
-  "rank": 5
+  "rank": 6
  },
  {
   "topic": "ChatGPT gets an Apple Watch app (Dec 17) - only for Dots, Plus/Pro/Business 18+, no regular chats; Claude had a watch app 16 days earlier",
@@ -493,7 +610,7 @@
   "confidence": 60,
   "max_risk": 60,
   "eligible": false,
-  "rank": 6
+  "rank": 7
  },
  {
   "topic": "Tidal is deleting 29 million fully-AI songs (from Dec 9, gone by 2027); 96% of AI songs get zero plays",
@@ -561,7 +678,7 @@
   "confidence": 55,
   "max_risk": 50,
   "eligible": false,
-  "rank": 7
+  "rank": 8
  },
  {
   "topic": "AI holiday shopping: ~20% of shoppers use AI to shop (Salesforce), 23% comfortable with AI paying (Visa), 60% worry it overspends (NMI)",
@@ -629,7 +746,7 @@
   "confidence": 47,
   "max_risk": 95,
   "eligible": false,
-  "rank": 8
+  "rank": 9
  },
  {
   "topic": "AI voice-clone scams over the holidays (ABC Australia 4 d ago; FTC-style warnings)",
@@ -697,7 +814,7 @@
   "confidence": 45,
   "max_risk": 60,
   "eligible": false,
-  "rank": 9
+  "rank": 10
  },
  {
   "topic": "Parents sue Google over Gemini/AI in school services (Hagens Berman, WA + MN) - allegations",
@@ -765,7 +882,7 @@
   "confidence": 47,
   "max_risk": 50,
   "eligible": false,
-  "rank": 10
+  "rank": 11
  },
  {
   "topic": "YouTube custom AI feeds: describe a feed, save up to 3 (8 with Premium), US English",
@@ -833,7 +950,7 @@
   "confidence": 30,
   "max_risk": 60,
   "eligible": false,
-  "rank": 11
+  "rank": 12
  },
  {
   "topic": "Lionsgate used AI to retool its Michael Jackson biopic (The Verge, 23 Dec)",
@@ -893,7 +1010,7 @@
   "confidence": 20,
   "max_risk": 80,
   "eligible": false,
-  "rank": 12
+  "rank": 13
  },
  {
   "topic": "Cloudflare: incident-response calls up 3,000% in December as AI hacking takes off",
@@ -961,7 +1078,7 @@
   "confidence": 40,
   "max_risk": 50,
   "eligible": false,
-  "rank": 13
+  "rank": 14
  },
  {
   "topic": "TikTok public AI content checker + likeness detection goes global",
@@ -1029,7 +1146,7 @@
   "confidence": 30,
   "max_risk": 60,
   "eligible": false,
-  "rank": 14
+  "rank": 15
  },
  {
   "topic": "Claude Apple Watch app vs ChatGPT dots on the watch",
@@ -1089,7 +1206,7 @@
   "confidence": 30,
   "max_risk": 55,
   "eligible": false,
-  "rank": 15
+  "rank": 16
  },
  {
   "topic": "Altman proposes a federal AI agency for frontier labs (23 Dec)",
@@ -1149,6 +1266,6 @@
   "confidence": 17,
   "max_risk": 60,
   "eligible": false,
-  "rank": 16
+  "rank": 17
  }
 ]
