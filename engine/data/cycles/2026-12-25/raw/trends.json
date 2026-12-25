@@ -1,0 +1,58 @@
+{
+ "source": "google_trends_rss",
+ "geo": "US",
+ "fetched_at": "2026-12-25T01:23:57+00:00",
+ "reliability": "high for relative daily interest; general audience, not niche",
+ "items": [
+  {
+   "query": "jalen hurts",
+   "traffic": "1000+",
+   "date": "Thu, 24 Dec 2026 17:10:00 -0800"
+  },
+  {
+   "query": "jordan mailata",
+   "traffic": "500+",
+   "date": "Thu, 24 Dec 2026 17:10:00 -0800"
+  },
+  {
+   "query": "jimmy movie",
+   "traffic": "500+",
+   "date": "Thu, 24 Dec 2026 17:10:00 -0800"
+  },
+  {
+   "query": "top 5 news",
+   "traffic": "500+",
+   "date": "Thu, 24 Dec 2026 17:10:00 -0800"
+  },
+  {
+   "query": "vince vaughn",
+   "traffic": "1000+",
+   "date": "Thu, 24 Dec 2026 17:10:00 -0800"
+  },
+  {
+   "query": "demeco ryans",
+   "traffic": "200+",
+   "date": "Thu, 24 Dec 2026 17:10:00 -0800"
+  },
+  {
+   "query": "al michaels",
+   "traffic": "2000+",
+   "date": "Thu, 24 Dec 2026 17:00:00 -0800"
+  },
+  {
+   "query": "eagles record",
+   "traffic": "500+",
+   "date": "Thu, 24 Dec 2026 17:00:00 -0800"
+  },
+  {
+   "query": "dennis rodman",
+   "traffic": "200+",
+   "date": "Thu, 24 Dec 2026 16:40:00 -0800"
+  },
+  {
+   "query": "harry potter cast",
+   "traffic": "1000+",
+   "date": "Thu, 24 Dec 2026 16:40:00 -0800"
+  }
+ ]
+}

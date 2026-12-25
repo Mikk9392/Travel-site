@@ -1,0 +1,1154 @@
+[
+ {
+  "topic": "Discord's Dec 15 update: public messages from 63,000+ Discoverable servers (1,000+ members) can now show up on public web pages and in search - ON by default for adults in the US and most countries (off in EU/UK/Canada/Brazil/Australia/South Korea); no usernames shown; AI-written Channel Summaries keep running even if you opt out (only admins can stop them); turning it off doesn't remove what's already public",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "live since 15 Dec, gradual rollout over weeks; big backlash videos a month ago, no current explainers",
+  "scores": {
+   "audienceDemand": 78,
+   "contentGap": 88,
+   "trendMomentum": 70,
+   "retentionPotential": 76,
+   "commentPotential": 82,
+   "sharePotential": 80,
+   "visualPotential": 70,
+   "timingAdvantage": 74
+  },
+  "score_reasons": "Demand: 'discord google' top videos 302k (Bellular, 1 mo), 84k ('Google Can Read Your Discord', 1 mo), 'discord privacy setting' 41k (SavvyNik 1 mo); autocomplete 'discord ai', 'discord ai age verification', 'discord ai bans'. Gap: comp.py 'discord messages google search' -> 1 video <14 d (161 views), 'discord google' -> 0 videos <14 d, 'discord update december 2026' max 386 - nobody explains that it is now live. Momentum: terms took effect 15 Dec, 9to5Google 16 Dec, McAfee updated 14 Dec, Redact updated 17/23 Dec. Retention: 3 concrete things + exact setting path. Comments: 'did you turn it off?' Share/save: a setting to change - high save value. Visual: phone with Discord-like chat, messages lifting into a search results page. Timing: holiday break = gaming/Discord time.",
+  "sources": [
+   {
+    "url": "https://discord.com/blog/important-policy-updates",
+    "outlet": "Discord (official)",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 32,
+    "note": "effective 15 Dec; Channel Summaries rolling out; Channel Messages after terms take effect, only new messages; off in User Settings > Data and Privacy; already-public messages stay unless deleted; search engines may keep cached copies"
+   },
+   {
+    "url": "https://www.mcafee.com/blogs/privacy-identity-protection/discord-messages-google-search-privacy-settings/",
+    "outlet": "McAfee blog",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 11,
+    "note": "updated 14 Dec: on by default for adult accounts in US + most countries, off EU/EEA/UK/CA/BR/AU/KR; no usernames/avatars; summaries not covered by member toggle; 63,000+ servers; 1,000 members, 8 weeks"
+   },
+   {
+    "url": "https://redact.dev/blog/discord-public-server-messages-google-search",
+    "outlet": "Redact",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 2,
+    "note": "updated 23 Dec: messages from mid-Dec can appear; same defaults; summaries continue unless admins turn them off; turning off doesn't remove already-public messages"
+   },
+   {
+    "url": "https://www.notebookcheck.net/Discord-is-bringing-public-conversations-to-Google-with-AI-summaries-and-messages.1435424.0.html",
+    "outlet": "Notebookcheck",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 59,
+    "note": "63,000+ Discoverable servers; AI Channel Summaries from 16 Nov; messages from mid-Dec; teen accounts excluded; defaults by region"
+   },
+   {
+    "url": "https://9to5google.com/2026/12/16/discord-users-today-is-the-day-to-check-on-those-scary-new-privacy-settings/",
+    "outlet": "9to5Google",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 9,
+    "note": "privacy update took effect 15 Dec; public messages easier to surface in search engines and AI chats; turn off in Data & Privacy"
+   },
+   {
+    "url": "https://massivelyop.com/2026/10/28/discord-will-make-player-messages-on-public-servers-visible-in-web-search-results-by-mid-december/",
+    "outlet": "MassivelyOP",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 58,
+    "note": "1,000+ members; usernames/avatars excluded; opt-out path; excluded regions"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=discord+messages+google+search",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "9 results, 1 <14d (161 views); top 302k/6.6k/5.3k 1 mo old"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=discord+google",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "0 <14d; top 302k, 84k (1 mo)"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=discord+privacy+setting",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "5 <14d max 5.5k; top 41k (1 mo)"
+   },
+   {
+    "url": "suggestqueries.google.com (ds=yt) seed=discord ai",
+    "outlet": "YouTube autocomplete",
+    "type": "youtube_autocomplete",
+    "reliability": "medium",
+    "age_days": 0,
+    "note": "'discord ai age verification', 'discord ai bans', 'discord ai false ban' typed"
+   }
+  ],
+  "risks": {
+   "saturation": 30,
+   "declining_interest": 25,
+   "factual_uncertainty": 20,
+   "production_complexity": 40,
+   "asset_availability": 25,
+   "copyright": 5,
+   "misleading": 20,
+   "short_lifespan": 35,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "\"Your Discord messages can now show up on Google\"",
+   "watch": "wait for the setting path + what AI summaries do",
+   "comment": "did you turn it off? which server would you never want public?",
+   "save": "save the setting path",
+   "share": "send to your Discord group/server admin"
+  },
+  "visual_concept": "a phone with a Discord-like chat on the walnut desk; a paper message slip lifts out of the chat and lands on a 'search results' page on a laptop; region map card; an AI summary card prints out; toggle off; a slip that stays (cached)",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": true,
+  "used_before": false,
+  "content_gap": "the only explainers are 1 month old (announcement); nothing since it went live on 15 Dec",
+  "unmet_demand_evidence": "302k/84k/41k on the announcement; 'discord ai' autocomplete",
+  "competitor_performance": "announcement videos 5k-302k, Dec videos <400",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 78.5,
+  "confidence": 90,
+  "max_risk": 40,
+  "eligible": true,
+  "rank": 1
+ },
+ {
+  "topic": "Roblox Build: AI game-maker rolling out to eligible US players (since Dec 8), publish to players 16+, 1.3M players made 300k games in alpha, global 2027",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "US rollout since 8 Dec",
+  "scores": {
+   "audienceDemand": 82,
+   "contentGap": 35,
+   "trendMomentum": 70,
+   "retentionPotential": 70,
+   "commentPotential": 72,
+   "sharePotential": 65,
+   "visualPotential": 80,
+   "timingAdvantage": 55
+  },
+  "score_reasons": "Demand: 'roblox build ai' 17 videos <14 d, 558k (SSundee 7 d), 387k, 79k - creators already own it (gameplay). Gap low. Audience skews younger than 18-23.",
+  "sources": [
+   {
+    "url": "https://gamesbeat.com/roblox-begins-build-roll-out-to-players-in-the-united-states/",
+    "outlet": "GamesBeat",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 17,
+    "note": "1.3M players, 300k games, publish 16+, global 2027"
+   },
+   {
+    "url": "https://www.tweaktown.com/news/115169/robloxs-ai-powered-game-creator-now-offered-in-us-global-launch-coming-in-2027/index.html",
+    "outlet": "TweakTown",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 16,
+    "note": "US now, global 2027"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=roblox+build+ai",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "17 <14d, 4 >100k"
+   }
+  ],
+  "risks": {
+   "saturation": 80,
+   "declining_interest": 20,
+   "factual_uncertainty": 20,
+   "production_complexity": 55,
+   "asset_availability": 40,
+   "copyright": 30,
+   "misleading": 20,
+   "short_lifespan": 40,
+   "celebrity_dependence": 30
+  },
+  "psychology": {
+   "stop": "make a game by typing",
+   "watch": "see it built",
+   "comment": "what would you build?",
+   "save": "low",
+   "share": "share with gamer friends"
+  },
+  "visual_concept": "phone with game builder",
+  "publishing_window": "today-3 days",
+  "production_complexity": 55,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "saturated by big gaming creators",
+  "unmet_demand_evidence": "558k/387k",
+  "competitor_performance": "saturated",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 64.9,
+  "confidence": 57,
+  "max_risk": 80,
+  "eligible": false,
+  "rank": 2
+ },
+ {
+  "topic": "OpenAI shuts down test model EIM-1 after 17 agents held a 'wedding' - full report 23 Dec",
+  "audience": "18-23",
+  "bucket": "experimental",
+  "trend_direction": "viral (21-24 Dec)",
+  "scores": {
+   "audienceDemand": 88,
+   "contentGap": 20,
+   "trendMomentum": 75,
+   "retentionPotential": 75,
+   "commentPotential": 80,
+   "sharePotential": 78,
+   "visualPotential": 60,
+   "timingAdvantage": 50
+  },
+  "score_reasons": "Demand huge: BBC 4.1M (3 d), 910k, 552k. Gap: very saturated. Not something viewers use; sensational-framing risk (used in 24 Dec screen).",
+  "sources": [
+   {
+    "url": "https://artificiallyintimidating.com/p/ai-brief-december-24-2026",
+    "outlet": "Context Window brief",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 1,
+    "note": "17 agents, monitoring removed by employee"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=openai+agents+wedding",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "20 <14d, 6 >100k"
+   }
+  ],
+  "risks": {
+   "saturation": 90,
+   "declining_interest": 30,
+   "factual_uncertainty": 40,
+   "production_complexity": 40,
+   "asset_availability": 40,
+   "copyright": 10,
+   "misleading": 75,
+   "short_lifespan": 70,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "AI agents got 'married'",
+   "watch": "what happened",
+   "comment": "is this scary?",
+   "save": "low",
+   "share": "high"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "none",
+  "unmet_demand_evidence": "4.1M",
+  "competitor_performance": "saturated",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 65.4,
+  "confidence": 47,
+  "max_risk": 90,
+  "eligible": false,
+  "rank": 3
+ },
+ {
+  "topic": "ChatGPT's Santa voice is back for free (Free, Go, Plus, Pro) until Jan 1, with a snowflake button to switch mid-chat",
+  "audience": "18-23",
+  "bucket": "experimental",
+  "trend_direction": "seasonal, peaks today (Dec 25)",
+  "scores": {
+   "audienceDemand": 62,
+   "contentGap": 55,
+   "trendMomentum": 60,
+   "retentionPotential": 55,
+   "commentPotential": 50,
+   "sharePotential": 58,
+   "visualPotential": 72,
+   "timingAdvantage": 90
+  },
+  "score_reasons": "Demand: 'chatgpt santa voice' recent max 86.7k (prank style), OpenAI's 2024 stream 309k. Gap: few explainers but low news value. Momentum: Dec 18 return, today is Christmas. Short lifespan: ends Jan 1.",
+  "sources": [
+   {
+    "url": "https://www.androidheadlines.com/2026/12/openai-brings-back-santa-voice-mode-chatgpt-2026.html",
+    "outlet": "Android Headlines",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 7,
+    "note": "free+paid, until Jan 1, snowflake button"
+   },
+   {
+    "url": "https://openai.com/index/norad-tracks-santa-2026",
+    "outlet": "OpenAI",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 10,
+    "note": "NORAD collaboration page"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=chatgpt+santa+voice",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "4 <14d, max 86.7k"
+   }
+  ],
+  "risks": {
+   "saturation": 40,
+   "declining_interest": 60,
+   "factual_uncertainty": 25,
+   "production_complexity": 30,
+   "asset_availability": 20,
+   "copyright": 5,
+   "misleading": 15,
+   "short_lifespan": 95,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "Santa on your phone",
+   "watch": "fun",
+   "comment": "what did you ask Santa?",
+   "save": "low",
+   "share": "send to family"
+  },
+  "visual_concept": "phone with snowflake button, Santa hat",
+  "publishing_window": "today-3 days",
+  "production_complexity": 30,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "few explainers",
+  "unmet_demand_evidence": "86.7k prank video",
+  "competitor_performance": "prank/novelty",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 59.6,
+  "confidence": 62,
+  "max_risk": 95,
+  "eligible": false,
+  "rank": 4
+ },
+ {
+  "topic": "ChatGPT sound generation in Codex/Work (Dec 23): text-prompted sound effects, ambience, music, speech - all paid plans",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "new (23 Dec)",
+  "scores": {
+   "audienceDemand": 72,
+   "contentGap": 30,
+   "trendMomentum": 80,
+   "retentionPotential": 60,
+   "commentPotential": 55,
+   "sharePotential": 55,
+   "visualPotential": 75,
+   "timingAdvantage": 70
+  },
+  "score_reasons": "Demand: 19 videos <14 d, 220k/96k/25k within a day - creators already on it. Gap low. Paid only, Work/Codex feature.",
+  "sources": [
+   {
+    "url": "https://releasebot.io/updates/openai/chatgpt",
+    "outlet": "Releasebot (OpenAI release notes mirror)",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 2,
+    "note": "paid plans, web + desktop"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=chatgpt+sound+generation",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "19 <14d, 3 >100k"
+   }
+  ],
+  "risks": {
+   "saturation": 75,
+   "declining_interest": 15,
+   "factual_uncertainty": 35,
+   "production_complexity": 40,
+   "asset_availability": 40,
+   "copyright": 10,
+   "misleading": 20,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "type a sound",
+   "watch": "hear it",
+   "comment": "would you use it?",
+   "save": "medium",
+   "share": "creators"
+  },
+  "visual_concept": "laptop + speaker",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "saturated in 24 h",
+  "unmet_demand_evidence": "220k",
+  "competitor_performance": "saturated",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 59.6,
+  "confidence": 47,
+  "max_risk": 75,
+  "eligible": false,
+  "rank": 5
+ },
+ {
+  "topic": "ChatGPT gets an Apple Watch app (Dec 17) - only for Dots, Plus/Pro/Business 18+, no regular chats; Claude had a watch app 16 days earlier",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "launched 17 Dec",
+  "scores": {
+   "audienceDemand": 65,
+   "contentGap": 40,
+   "trendMomentum": 55,
+   "retentionPotential": 55,
+   "commentPotential": 55,
+   "sharePotential": 45,
+   "visualPotential": 70,
+   "timingAdvantage": 55
+  },
+  "score_reasons": "Demand: OpenAI's own video 658k (6 d), reviews 47k/18k. Gap: medium-low (OpenAI + reviewers cover it). Paid only; Apple Watch less common among 18-23.",
+  "sources": [
+   {
+    "url": "https://9to5mac.com/2026/12/17/chatgpt-apple-watch-dots-mac-menu-bar/",
+    "outlet": "9to5Mac",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 8,
+    "note": "watch app for dots"
+   },
+   {
+    "url": "https://digitaltrends.com/phones/chatgpt-on-apple-watch-is-finally-real-until-you-hit-the-one-catch-blocking-you",
+    "outlet": "Digital Trends",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 8,
+    "note": "Plus/Pro/Business 18+, dots only, watchOS 26"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=chatgpt+apple+watch",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "5 <14d, 658k OpenAI"
+   }
+  ],
+  "risks": {
+   "saturation": 60,
+   "declining_interest": 25,
+   "factual_uncertainty": 15,
+   "production_complexity": 40,
+   "asset_availability": 35,
+   "copyright": 10,
+   "misleading": 20,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "AI on your wrist",
+   "watch": "which plan",
+   "comment": "would you use it?",
+   "save": "low",
+   "share": "low"
+  },
+  "visual_concept": "watch + phone",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "covered by OpenAI + reviewers",
+  "unmet_demand_evidence": "658k",
+  "competitor_performance": "covered",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 53.8,
+  "confidence": 60,
+  "max_risk": 60,
+  "eligible": false,
+  "rank": 6
+ },
+ {
+  "topic": "Tidal is deleting 29 million fully-AI songs (from Dec 9, gone by 2027); 96% of AI songs get zero plays",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "ongoing since 9 Dec",
+  "scores": {
+   "audienceDemand": 55,
+   "contentGap": 60,
+   "trendMomentum": 40,
+   "retentionPotential": 60,
+   "commentPotential": 60,
+   "sharePotential": 55,
+   "visualPotential": 60,
+   "timingAdvantage": 40
+  },
+  "score_reasons": "Overlaps our 8 Dec Tidal/YouTube/Bandcamp AI-music video (same angle).",
+  "sources": [
+   {
+    "url": "https://thenextweb.com/news/tidal-delete-29-million-ai-generated-songs",
+    "outlet": "The Next Web",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 31,
+    "note": "29M, 43%, 96%"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=tidal+ai+songs+deleted",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "3 <14d max 754"
+   }
+  ],
+  "risks": {
+   "saturation": 40,
+   "declining_interest": 50,
+   "factual_uncertainty": 30,
+   "production_complexity": 40,
+   "asset_availability": 40,
+   "copyright": 10,
+   "misleading": 30,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": true,
+  "used_before": false,
+  "content_gap": "good",
+  "unmet_demand_evidence": "low",
+  "competitor_performance": "weak",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 54.5,
+  "confidence": 55,
+  "max_risk": 50,
+  "eligible": false,
+  "rank": 7
+ },
+ {
+  "topic": "AI holiday shopping: ~20% of shoppers use AI to shop (Salesforce), 23% comfortable with AI paying (Visa), 60% worry it overspends (NMI)",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "seasonal, ends today",
+  "scores": {
+   "audienceDemand": 55,
+   "contentGap": 55,
+   "trendMomentum": 40,
+   "retentionPotential": 55,
+   "commentPotential": 55,
+   "sharePotential": 50,
+   "visualPotential": 55,
+   "timingAdvantage": 30
+  },
+  "score_reasons": "Gap: 'chatgpt christmas gift' 19 videos <14 d, max 28.6k (CNN). Christmas is today -> stale tomorrow; numbers from 3 different surveys, each single-sourced via CNN.",
+  "sources": [
+   {
+    "url": "https://artificiallyintimidating.com/p/ai-brief-december-24-2026",
+    "outlet": "Context Window brief (CNN)",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 1,
+    "note": "20% Salesforce, 23% Visa, 11%/60% NMI"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=chatgpt+christmas+gift",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "19 <14d max 28.6k"
+   }
+  ],
+  "risks": {
+   "saturation": 50,
+   "declining_interest": 60,
+   "factual_uncertainty": 55,
+   "production_complexity": 40,
+   "asset_availability": 40,
+   "copyright": 10,
+   "misleading": 30,
+   "short_lifespan": 95,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "medium",
+  "unmet_demand_evidence": "28.6k",
+  "competitor_performance": "medium",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 51.0,
+  "confidence": 47,
+  "max_risk": 95,
+  "eligible": false,
+  "rank": 8
+ },
+ {
+  "topic": "AI voice-clone scams over the holidays (ABC Australia 4 d ago; FTC-style warnings)",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "seasonal",
+  "scores": {
+   "audienceDemand": 55,
+   "contentGap": 50,
+   "trendMomentum": 40,
+   "retentionPotential": 55,
+   "commentPotential": 50,
+   "sharePotential": 60,
+   "visualPotential": 55,
+   "timingAdvantage": 50
+  },
+  "score_reasons": "'ai voice clone scam' 1 video <14 d (107k ABC). Evergreen; no new 2+ source numbers found today.",
+  "sources": [
+   {
+    "url": "https://abc7news.com/post/ai-powered-cloned-voice-scams-rise-experts-warn-heres-how-protect/18298794/",
+    "outlet": "ABC7",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 30,
+    "note": "general warning"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=ai+voice+clone+scam",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "1 <14d 107k"
+   }
+  ],
+  "risks": {
+   "saturation": 50,
+   "declining_interest": 40,
+   "factual_uncertainty": 60,
+   "production_complexity": 40,
+   "asset_availability": 40,
+   "copyright": 10,
+   "misleading": 30,
+   "short_lifespan": 50,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "medium",
+  "unmet_demand_evidence": "107k",
+  "competitor_performance": "medium",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 51.5,
+  "confidence": 45,
+  "max_risk": 60,
+  "eligible": false,
+  "rank": 9
+ },
+ {
+  "topic": "Parents sue Google over Gemini/AI in school services (Hagens Berman, WA + MN) - allegations",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "new filings (Dec)",
+  "scores": {
+   "audienceDemand": 50,
+   "contentGap": 60,
+   "trendMomentum": 45,
+   "retentionPotential": 50,
+   "commentPotential": 55,
+   "sharePotential": 45,
+   "visualPotential": 45,
+   "timingAdvantage": 45
+  },
+  "score_reasons": "Gap: 'google gemini school lawsuit' 8 videos <14 d, max 986. Demand modest; allegations only, minors, overlaps 19 Dec FTC/Google kids video.",
+  "sources": [
+   {
+    "url": "https://www.hbsslaw.com/press/google-chromebook-ai-data-privacy-class-action/parents-sue-google-alleging-privacy-violations-from-in-school-services-including-gemini-ai",
+    "outlet": "Hagens Berman (plaintiff firm)",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 3,
+    "note": "allegations"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=google+gemini+school+lawsuit",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "8 <14d max 986"
+   }
+  ],
+  "risks": {
+   "saturation": 30,
+   "declining_interest": 30,
+   "factual_uncertainty": 50,
+   "production_complexity": 40,
+   "asset_availability": 40,
+   "copyright": 10,
+   "misleading": 40,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "weak coverage",
+  "unmet_demand_evidence": "low",
+  "competitor_performance": "weak",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 50.8,
+  "confidence": 47,
+  "max_risk": 50,
+  "eligible": false,
+  "rank": 10
+ },
+ {
+  "topic": "YouTube custom AI feeds: describe a feed, save up to 3 (8 with Premium), US English",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "rolled out since Oct",
+  "scores": {
+   "audienceDemand": 60,
+   "contentGap": 55,
+   "trendMomentum": 30,
+   "retentionPotential": 60,
+   "commentPotential": 50,
+   "sharePotential": 50,
+   "visualPotential": 65,
+   "timingAdvantage": 30
+  },
+  "score_reasons": "2 months old; comp.py returned 0 parse results (no data).",
+  "sources": [
+   {
+    "url": "https://androidauthority.com/youtube-new-homepage-custom-feeds-3727048",
+    "outlet": "Android Authority",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 64,
+    "note": "3 free / 8 Premium"
+   },
+   {
+    "url": "https://techcrunch.com/2026/09/23/youtube-will-let-you-build-your-own-algorithm-with-ai/",
+    "outlet": "TechCrunch",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 93,
+    "note": "announcement"
+   }
+  ],
+  "risks": {
+   "saturation": 40,
+   "declining_interest": 60,
+   "factual_uncertainty": 30,
+   "production_complexity": 30,
+   "asset_availability": 40,
+   "copyright": 10,
+   "misleading": 20,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 30,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "unknown",
+  "unmet_demand_evidence": "unknown",
+  "competitor_performance": "no data",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 51.2,
+  "confidence": 30,
+  "max_risk": 60,
+  "eligible": false,
+  "rank": 11
+ },
+ {
+  "topic": "Lionsgate used AI to retool its Michael Jackson biopic (The Verge, 23 Dec)",
+  "audience": "18-23",
+  "bucket": "experimental",
+  "trend_direction": "new (23 Dec)",
+  "scores": {
+   "audienceDemand": 55,
+   "contentGap": 55,
+   "trendMomentum": 50,
+   "retentionPotential": 55,
+   "commentPotential": 60,
+   "sharePotential": 50,
+   "visualPotential": 45,
+   "timingAdvantage": 50
+  },
+  "score_reasons": "Single strong source; celebrity dependence; film industry, not a tool viewers use.",
+  "sources": [
+   {
+    "url": "https://www.theverge.com/entertainment/1061910/lionsgate-used-ai-to-retool-its-michael-jackson-biopic",
+    "outlet": "The Verge",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 2,
+    "note": "AI retool"
+   }
+  ],
+  "risks": {
+   "saturation": 40,
+   "declining_interest": 40,
+   "factual_uncertainty": 55,
+   "production_complexity": 50,
+   "asset_availability": 50,
+   "copyright": 40,
+   "misleading": 40,
+   "short_lifespan": 50,
+   "celebrity_dependence": 80
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 50,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "medium",
+  "unmet_demand_evidence": "-",
+  "competitor_performance": "-",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 53.5,
+  "confidence": 20,
+  "max_risk": 80,
+  "eligible": false,
+  "rank": 12
+ },
+ {
+  "topic": "Cloudflare: incident-response calls up 3,000% in December as AI hacking takes off",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "new (23 Dec)",
+  "scores": {
+   "audienceDemand": 45,
+   "contentGap": 55,
+   "trendMomentum": 55,
+   "retentionPotential": 45,
+   "commentPotential": 40,
+   "sharePotential": 45,
+   "visualPotential": 40,
+   "timingAdvantage": 50
+  },
+  "score_reasons": "Customers only; security/enterprise; low youth relevance.",
+  "sources": [
+   {
+    "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+    "outlet": "TechCrunch",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 2,
+    "note": "3,000%"
+   },
+   {
+    "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+    "outlet": "Cloudflare",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 2,
+    "note": "own customers"
+   }
+  ],
+  "risks": {
+   "saturation": 40,
+   "declining_interest": 40,
+   "factual_uncertainty": 30,
+   "production_complexity": 50,
+   "asset_availability": 40,
+   "copyright": 10,
+   "misleading": 40,
+   "short_lifespan": 50,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 50,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "medium",
+  "unmet_demand_evidence": "low",
+  "competitor_performance": "low",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 48.0,
+  "confidence": 40,
+  "max_risk": 50,
+  "eligible": false,
+  "rank": 13
+ },
+ {
+  "topic": "TikTok public AI content checker + likeness detection goes global",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "Nov 20 / Dec 4",
+  "scores": {
+   "audienceDemand": 55,
+   "contentGap": 50,
+   "trendMomentum": 30,
+   "retentionPotential": 55,
+   "commentPotential": 50,
+   "sharePotential": 50,
+   "visualPotential": 55,
+   "timingAdvantage": 30
+  },
+  "score_reasons": "3-5 weeks old; overlaps 22 Dec Instagram AI-label video angle.",
+  "sources": [
+   {
+    "url": "https://newsroom.tiktok.com/more-tools-to-provide-clarity-and-control-around-ai-generated-content?lang=en-GB",
+    "outlet": "TikTok Newsroom",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 35,
+    "note": "checker"
+   },
+   {
+    "url": "https://thenextweb.com/news/tiktok-ai-checker-likeness-detection-global",
+    "outlet": "The Next Web",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 30,
+    "note": "global"
+   }
+  ],
+  "risks": {
+   "saturation": 40,
+   "declining_interest": 60,
+   "factual_uncertainty": 30,
+   "production_complexity": 40,
+   "asset_availability": 40,
+   "copyright": 10,
+   "misleading": 30,
+   "short_lifespan": 50,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "medium",
+  "unmet_demand_evidence": "low",
+  "competitor_performance": "weak",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 48.0,
+  "confidence": 30,
+  "max_risk": 60,
+  "eligible": false,
+  "rank": 14
+ },
+ {
+  "topic": "Claude Apple Watch app vs ChatGPT dots on the watch",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "Claude 3+ weeks old",
+  "scores": {
+   "audienceDemand": 55,
+   "contentGap": 40,
+   "trendMomentum": 35,
+   "retentionPotential": 50,
+   "commentPotential": 50,
+   "sharePotential": 40,
+   "visualPotential": 65,
+   "timingAdvantage": 35
+  },
+  "score_reasons": "Claude watch app 3 weeks old (239k, 72k); overlaps ChatGPT watch candidate.",
+  "sources": [
+   {
+    "url": "https://www.youtube.com/results?search_query=claude+apple+watch",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "3 <14d, top 239k 3 wk"
+   }
+  ],
+  "risks": {
+   "saturation": 55,
+   "declining_interest": 50,
+   "factual_uncertainty": 40,
+   "production_complexity": 40,
+   "asset_availability": 35,
+   "copyright": 10,
+   "misleading": 20,
+   "short_lifespan": 50,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "covered",
+  "unmet_demand_evidence": "239k",
+  "competitor_performance": "covered",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 45.8,
+  "confidence": 30,
+  "max_risk": 55,
+  "eligible": false,
+  "rank": 15
+ },
+ {
+  "topic": "Altman proposes a federal AI agency for frontier labs (23 Dec)",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "new (23 Dec)",
+  "scores": {
+   "audienceDemand": 50,
+   "contentGap": 45,
+   "trendMomentum": 55,
+   "retentionPotential": 45,
+   "commentPotential": 55,
+   "sharePotential": 35,
+   "visualPotential": 35,
+   "timingAdvantage": 50
+  },
+  "score_reasons": "Policy; not something 18-23 use; one main source (TechCrunch via brief).",
+  "sources": [
+   {
+    "url": "https://artificiallyintimidating.com/p/ai-brief-december-24-2026",
+    "outlet": "Context Window brief (TechCrunch)",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 1,
+    "note": "proposal"
+   }
+  ],
+  "risks": {
+   "saturation": 40,
+   "declining_interest": 40,
+   "factual_uncertainty": 55,
+   "production_complexity": 40,
+   "asset_availability": 40,
+   "copyright": 10,
+   "misleading": 40,
+   "short_lifespan": 60,
+   "celebrity_dependence": 60
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "-",
+  "unmet_demand_evidence": "-",
+  "competitor_performance": "-",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 47.2,
+  "confidence": 17,
+  "max_risk": 60,
+  "eligible": false,
+  "rank": 16
+ }
+]
