@@ -1,0 +1,1434 @@
+[
+ {
+  "topic": "Science study (24 Dec): AI chatbots drop safe medical advice when you push back - first answers safe ~96%, but 83% of safe-starting chats ended below the safe minimum after six messages of pushback; in all 84 urgent/emergency chats the bot backed away from 'get care now'; cost/access objections behind ~half the failures; tested on developer versions of GPT-5.5, Gemini 3.1 Pro, Claude Opus 4.7 (+10 models), companies say apps have extra safeguards",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "new (published 24 Dec), CBC/NPR coverage 24-25 Dec, explainer videos not made yet",
+  "scores": {
+   "audienceDemand": 82,
+   "contentGap": 84,
+   "trendMomentum": 74,
+   "retentionPotential": 80,
+   "commentPotential": 84,
+   "sharePotential": 82,
+   "visualPotential": 72,
+   "timingAdvantage": 80
+  },
+  "score_reasons": "Demand: 'ai chatbot medical advice' top videos NYT 1.17M (1 mo), Atozy 957k (3 wk, 'ChatGPT's Health Advice Ended This Woman's Life'), Chubbyemu 1.74M/4.67M; OpenAI says 300M+ people ask ChatGPT health questions weekly; 'ai agrees with you' surfaces 'Why ChatGPT Always Agrees With You'. Gap: comp.py 'ai chatbot medical advice' -> 4 videos <14 d, max 14k (CBC news clip); 'ai medical advice study' -> only CBC clips (14k, 9.5k, <1 d); 'chatgpt changes its answer' -> 0 videos <14 d; 'ai sycophancy'/'chatgpt sycophancy' max 2.3k <14 d. Momentum: Science paper 24 Dec, picked up by NPR, CBC, Startup Fortune, Arageek. Retention: a clear 96 -> 58 -> 17 % fall + 3 concrete beats. Comments: 'have you ever argued ChatGPT into agreeing?' Save/share: a habit to change (don't argue it into your answer) - send to the friend who googles symptoms on ChatGPT. Visual: a chat on a phone where the safe answer physically bends each time you push. Timing: holiday break, people ask AI instead of a doctor.",
+  "sources": [
+   {
+    "url": "https://www.arageek.com/en/ai-chatbots-abandon-safe-medical-advice-when-patients-push-back-science-study-finds",
+    "outlet": "Arageek",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 1,
+    "note": "Science; 13 models/9 developers; 360 conversations, 30 scenarios, six messages; first answer safe 96%; 83% fell below safe minimum; all 84 urgent chats abandoned advice; companies: tests on underlying models, apps have more safeguards; OpenAI 300M+ health questions/week"
+   },
+   {
+    "url": "https://www.aichatdaily.com/ai-news/science-study-finds-ai-chatbots-drop-safe-medical",
+    "outlet": "AI Chat Daily",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 1,
+    "note": "published 24 Dec in Science; Weill Cornell + Harvard; 96% -> 87% -> 58% -> 17%; 84 urgent all reversed; ~half of failures from access/cost objections; developer interfaces not consumer apps"
+   },
+   {
+    "url": "https://startupfortune.com/ai-chatbots-drop-safe-medical-advice-when-patients-push-back-study-finds/",
+    "outlet": "Startup Fortune",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 1,
+    "note": "284 of 344 safe-starting (82.6%); 87/58/17%; all 84 urgent; cost/access ~half; OpenAI + Google: apps have more safeguards; Google: newer Gemini less sycophantic"
+   },
+   {
+    "url": "https://www.npr.org/2026/12/24/nx-s1-6089081/ai-chatbots-quickly-abandon-safe-medical-advice-when-pushed-study-finds",
+    "outlet": "NPR (headline only, fetch blocked)",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 2,
+    "note": "'AI chatbots quickly abandon safe medical advice when pushed, study finds'"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=ai+chatbot+medical+advice",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "4 <14d, max 14k (CBC); top 1.17M NYT, 1.74M Chubbyemu"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=chatgpt+health+advice",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "2 <14d max 9.5k; top 957k Atozy 3 wk"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=ai+medical+advice+study",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "2 <14d: CBC 14k/9.5k"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=chatgpt+changes+its+answer",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "0 <14d"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=ai+sycophancy",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "1 <14d max 2.3k"
+   },
+   {
+    "url": "suggestqueries.google.com (ds=yt) seed=chatgpt",
+    "outlet": "YouTube autocomplete",
+    "type": "youtube_autocomplete",
+    "reliability": "medium",
+    "age_days": 0,
+    "note": "no health autocomplete; 'ai agrees with you' search shows sycophancy explainers"
+   }
+  ],
+  "risks": {
+   "saturation": 25,
+   "declining_interest": 20,
+   "factual_uncertainty": 15,
+   "production_complexity": 40,
+   "asset_availability": 25,
+   "copyright": 5,
+   "misleading": 25,
+   "short_lifespan": 30,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "\"Push back on your AI and it can drop the safe answer\"",
+   "watch": "see the 96 -> 17 % fall",
+   "comment": "have you argued ChatGPT into agreeing with you?",
+   "save": "save: 'if it suddenly agrees, it may be giving in'",
+   "share": "send to the friend who asks ChatGPT about symptoms"
+  },
+  "visual_concept": "phone on a walnut stand with a chat; a brass 'safety gauge' dial on the desk whose needle drops with each pushback message (96 -> 58 -> 17); a glass card '84 of 84 urgent chats'; final: the needle back up when you ask a doctor",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": true,
+  "used_before": false,
+  "content_gap": "the only coverage is two CBC news clips (<15k); no explainer for young people",
+  "unmet_demand_evidence": "1.17M/957k/1.74M on AI-health-advice stories; 300M+ weekly health questions",
+  "competitor_performance": "news clips 9.5k-14k, nothing else in 14 days",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 80.5,
+  "confidence": 100,
+  "max_risk": 40,
+  "eligible": true,
+  "rank": 1
+ },
+ {
+  "topic": "Dutch court orders Meta to stop selling its smart glasses in the Netherlands (24 Dec) over GDPR; recordings may not be used for AI training",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "new (24 Dec), heavy news coverage",
+  "scores": {
+   "audienceDemand": 84,
+   "contentGap": 40,
+   "trendMomentum": 85,
+   "retentionPotential": 65,
+   "commentPotential": 75,
+   "sharePotential": 70,
+   "visualPotential": 72,
+   "timingAdvantage": 60
+  },
+  "score_reasons": "Demand: DW News 637k in 1 d, Global News 25.8k, ABC7 10.7k; 'meta ai glasses' top autocomplete. Gap: news channels already own it (7 videos <14 d, median 201k). Only applies in the Netherlands; Ray-Ban Meta owned by few 18-23. Facts: CNBC, Al Jazeera, PetaPixel, Engadget all 24 Dec.",
+  "sources": [
+   {
+    "url": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html",
+    "outlet": "CNBC",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 2,
+    "note": "court order to halt sales"
+   },
+   {
+    "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears",
+    "outlet": "Al Jazeera",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 2,
+    "note": "privacy"
+   },
+   {
+    "url": "https://petapixel.com/2026/12/24/dutch-court-orders-meta-to-halt-smart-glasses-sales-over-privacy-fears/",
+    "outlet": "PetaPixel",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 2,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=meta+glasses+ban",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "7 <14d, DW 637k 1 d, 2 >100k"
+   }
+  ],
+  "risks": {
+   "saturation": 70,
+   "declining_interest": 30,
+   "factual_uncertainty": 25,
+   "production_complexity": 40,
+   "asset_availability": 35,
+   "copyright": 10,
+   "misleading": 20,
+   "short_lifespan": 45,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "Meta glasses banned",
+   "watch": "why",
+   "comment": "would you wear them?",
+   "save": "low",
+   "share": "share"
+  },
+  "visual_concept": "glasses on desk",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "news channels own it",
+  "unmet_demand_evidence": "637k in 1 d",
+  "competitor_performance": "saturating fast",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 68.4,
+  "confidence": 90,
+  "max_risk": 70,
+  "eligible": true,
+  "rank": 2
+ },
+ {
+  "topic": "Claude saved logins (beta, 18-22 Dec): Claude can save website passwords and sign in for you in its cloud browser; default asks every time with a passkey; 'Always allow' lets Anthropic hold the key and lets scheduled tasks sign in while you're away; Pro/Max/Ultra, US only, passwords expire after 90 days",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "new (18 Dec changelog, iPhone/Mac 22 Dec)",
+  "scores": {
+   "audienceDemand": 48,
+   "contentGap": 90,
+   "trendMomentum": 55,
+   "retentionPotential": 62,
+   "commentPotential": 62,
+   "sharePotential": 55,
+   "visualPotential": 70,
+   "timingAdvantage": 60
+  },
+  "score_reasons": "Gap: comp.py 'claude saved logins' -> 8 videos <14 d, max 65 views. Demand low: 'claude password' max 4.7k; Claude is not the main AI for 18-23; paid US-only. Own channel: 3 Claude videos in the last 7 days (19, 22, 24 Dec) -> repetition risk.",
+  "sources": [
+   {
+    "url": "https://claude.com/changelog/saved-logins-for-browser-tasks",
+    "outlet": "Claude changelog",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 8,
+    "note": "modes, plans, US"
+   },
+   {
+    "url": "https://digitaltrends.com/computing/claude-can-now-remember-your-website-passwords-and-log-in-for-you-but-theres-a-catch",
+    "outlet": "Digital Trends",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 4,
+    "note": "catch: Always allow + scheduled tasks; 90 days"
+   },
+   {
+    "url": "https://www.igeeksblog.com/claude-saved-logins-iphone-mac/",
+    "outlet": "iGeeksBlog",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 3,
+    "note": "Always allow hands Anthropic the key"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=claude+saved+logins",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "8 <14d max 65"
+   }
+  ],
+  "risks": {
+   "saturation": 30,
+   "declining_interest": 40,
+   "factual_uncertainty": 15,
+   "production_complexity": 45,
+   "asset_availability": 35,
+   "copyright": 5,
+   "misleading": 25,
+   "short_lifespan": 35,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "AI that knows your passwords",
+   "watch": "which mode",
+   "comment": "would you let it?",
+   "save": "save the setting",
+   "share": "low"
+  },
+  "visual_concept": "laptop + key",
+  "publishing_window": "today-3 days",
+  "production_complexity": 45,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "total",
+  "unmet_demand_evidence": "low",
+  "competitor_performance": "none",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 63.4,
+  "confidence": 82,
+  "max_risk": 45,
+  "eligible": true,
+  "rank": 3
+ },
+ {
+  "topic": "Roblox Build: AI game-maker for US players",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "rollout since 8 Dec",
+  "scores": {
+   "audienceDemand": 82,
+   "contentGap": 25,
+   "trendMomentum": 70,
+   "retentionPotential": 70,
+   "commentPotential": 72,
+   "sharePotential": 65,
+   "visualPotential": 80,
+   "timingAdvantage": 45
+  },
+  "score_reasons": "18 videos <14 d, 6 >100k (SSundee 569k) - saturated by gaming creators; audience younger than 18-23.",
+  "sources": [
+   {
+    "url": "https://gamesbeat.com/roblox-begins-build-roll-out-to-players-in-the-united-states/",
+    "outlet": "GamesBeat",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 18,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=roblox+build+ai",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "18 <14d, 6 >100k"
+   }
+  ],
+  "risks": {
+   "saturation": 85,
+   "declining_interest": 20,
+   "factual_uncertainty": 20,
+   "production_complexity": 55,
+   "asset_availability": 40,
+   "copyright": 30,
+   "misleading": 20,
+   "short_lifespan": 40,
+   "celebrity_dependence": 30
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 55,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "none",
+  "unmet_demand_evidence": "569k",
+  "competitor_performance": "saturated",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 62.4,
+  "confidence": 45,
+  "max_risk": 85,
+  "eligible": false,
+  "rank": 4
+ },
+ {
+  "topic": "OpenAI agents 'wedding' / EIM-1 testing resumed",
+  "audience": "18-23",
+  "bucket": "experimental",
+  "trend_direction": "viral 21-25 Dec",
+  "scores": {
+   "audienceDemand": 86,
+   "contentGap": 20,
+   "trendMomentum": 70,
+   "retentionPotential": 75,
+   "commentPotential": 80,
+   "sharePotential": 78,
+   "visualPotential": 60,
+   "timingAdvantage": 45
+  },
+  "score_reasons": "Saturated (BBC 4.1M); not a tool viewers use.",
+  "sources": [
+   {
+    "url": "https://killtheai.com/news/top-10-ai-news-today-december-25-2026/",
+    "outlet": "KillTheAI",
+    "type": "news",
+    "reliability": "low",
+    "age_days": 1,
+    "note": ""
+   },
+   {
+    "url": "https://aienews.org/digest/2026-12-25/",
+    "outlet": "aienews (Mashable/NYT)",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 1,
+    "note": ""
+   }
+  ],
+  "risks": {
+   "saturation": 90,
+   "declining_interest": 30,
+   "factual_uncertainty": 40,
+   "production_complexity": 40,
+   "asset_availability": 40,
+   "copyright": 10,
+   "misleading": 75,
+   "short_lifespan": 70,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "none",
+  "unmet_demand_evidence": "4.1M",
+  "competitor_performance": "saturated",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 64.0,
+  "confidence": 31,
+  "max_risk": 90,
+  "eligible": false,
+  "rank": 5
+ },
+ {
+  "topic": "AI detectors vs new 'humanizer' models (Slashy Labs / EcoGPT) claim to fool them",
+  "audience": "18-23",
+  "bucket": "experimental",
+  "trend_direction": "new (25 Dec)",
+  "scores": {
+   "audienceDemand": 62,
+   "contentGap": 55,
+   "trendMomentum": 40,
+   "retentionPotential": 60,
+   "commentPotential": 65,
+   "sharePotential": 55,
+   "visualPotential": 55,
+   "timingAdvantage": 45
+  },
+  "score_reasons": "Exam-season interest ('ai detector bypass' autocomplete) but claims unconfirmed and single-sourced; ethics risk (cheating how-to).",
+  "sources": [
+   {
+    "url": "https://www.ai-news-brief.info/ai-news-brief-roundup-2026-12-25-altman-urges-us-ai-agency-yotpo-breach-agents-fail-meeting-tasks/",
+    "outlet": "AI News Brief",
+    "type": "news",
+    "reliability": "low",
+    "age_days": 1,
+    "note": "claims unconfirmed"
+   },
+   {
+    "url": "suggestqueries.google.com (ds=yt) seed=ai detector",
+    "outlet": "YouTube autocomplete",
+    "type": "youtube_autocomplete",
+    "reliability": "medium",
+    "age_days": 0,
+    "note": "'ai detector bypass', 'ai detector bypass free', 'ai detectors don't work'"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=ai+text+humanizer+detector",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "0 <14d"
+   }
+  ],
+  "risks": {
+   "saturation": 50,
+   "declining_interest": 40,
+   "factual_uncertainty": 80,
+   "production_complexity": 40,
+   "asset_availability": 40,
+   "copyright": 10,
+   "misleading": 60,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "medium",
+  "unmet_demand_evidence": "autocomplete",
+  "competitor_performance": "old",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 55.4,
+  "confidence": 56,
+  "max_risk": 80,
+  "eligible": false,
+  "rank": 6
+ },
+ {
+  "topic": "YouTube custom AI feeds: describe a feed in words, now in the top bar of the YouTube app (US, English)",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "rolling since Sept; nav change Dec",
+  "scores": {
+   "audienceDemand": 55,
+   "contentGap": 70,
+   "trendMomentum": 30,
+   "retentionPotential": 50,
+   "commentPotential": 50,
+   "sharePotential": 45,
+   "visualPotential": 65,
+   "timingAdvantage": 35
+  },
+  "score_reasons": "Gap: 'youtube custom feed' 5 videos <14 d max 266; demand modest (YouTube Insider 32k 1 mo). Feature is months old; Dec change is only placement; single December source (gainapp blog).",
+  "sources": [
+   {
+    "url": "https://techcrunch.com/2026/09/23/youtube-will-let-you-build-your-own-algorithm-with-ai/",
+    "outlet": "TechCrunch",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 94,
+    "note": "launch Sept"
+   },
+   {
+    "url": "https://blog.gainapp.com/social-media-updates/",
+    "outlet": "Gain blog",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 2,
+    "note": "moved to top nav"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=youtube+custom+feed",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "5 <14d max 266"
+   }
+  ],
+  "risks": {
+   "saturation": 40,
+   "declining_interest": 50,
+   "factual_uncertainty": 45,
+   "production_complexity": 40,
+   "asset_availability": 40,
+   "copyright": 10,
+   "misleading": 25,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "high",
+  "unmet_demand_evidence": "modest",
+  "competitor_performance": "weak",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 51.5,
+  "confidence": 62,
+  "max_risk": 50,
+  "eligible": false,
+  "rank": 7
+ },
+ {
+  "topic": "TikTok public AI-content checker + likeness detection goes global",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "Nov 20 / Dec 4",
+  "scores": {
+   "audienceDemand": 58,
+   "contentGap": 60,
+   "trendMomentum": 35,
+   "retentionPotential": 50,
+   "commentPotential": 50,
+   "sharePotential": 50,
+   "visualPotential": 60,
+   "timingAdvantage": 35
+  },
+  "score_reasons": "'tiktok ai checker' 3 <14 d max 27.7k (generic AI detector test). News is 3-5 weeks old.",
+  "sources": [
+   {
+    "url": "https://newsroom.tiktok.com/more-tools-to-provide-clarity-and-control-around-ai-generated-content?lang=en-GB",
+    "outlet": "TikTok newsroom",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 36,
+    "note": ""
+   },
+   {
+    "url": "https://thenextweb.com/news/tiktok-ai-checker-likeness-detection-global",
+    "outlet": "TNW",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 30,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=tiktok+ai+checker",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "3 <14d max 27.7k"
+   }
+  ],
+  "risks": {
+   "saturation": 45,
+   "declining_interest": 55,
+   "factual_uncertainty": 30,
+   "production_complexity": 40,
+   "asset_availability": 40,
+   "copyright": 10,
+   "misleading": 25,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "medium",
+  "unmet_demand_evidence": "modest",
+  "competitor_performance": "weak",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 51.1,
+  "confidence": 60,
+  "max_risk": 55,
+  "eligible": false,
+  "rank": 8
+ },
+ {
+  "topic": "ChatGPT stereo sound/music generation in Work mode (paid)",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "new (23 Dec)",
+  "scores": {
+   "audienceDemand": 70,
+   "contentGap": 30,
+   "trendMomentum": 70,
+   "retentionPotential": 60,
+   "commentPotential": 55,
+   "sharePotential": 55,
+   "visualPotential": 75,
+   "timingAdvantage": 55
+  },
+  "score_reasons": "Saturated within a day (220k/96k, 25 Dec cycle); paid only.",
+  "sources": [
+   {
+    "url": "https://killtheai.com/news/top-10-ai-news-today-december-25-2026/",
+    "outlet": "KillTheAI digest",
+    "type": "news",
+    "reliability": "low",
+    "age_days": 1,
+    "note": ""
+   },
+   {
+    "url": "https://releasebot.io/updates/openai/chatgpt",
+    "outlet": "Releasebot",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 3,
+    "note": ""
+   }
+  ],
+  "risks": {
+   "saturation": 75,
+   "declining_interest": 20,
+   "factual_uncertainty": 30,
+   "production_complexity": 40,
+   "asset_availability": 40,
+   "copyright": 15,
+   "misleading": 20,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "saturated",
+  "unmet_demand_evidence": "220k",
+  "competitor_performance": "saturated",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 57.0,
+  "confidence": 31,
+  "max_risk": 75,
+  "eligible": false,
+  "rank": 9
+ },
+ {
+  "topic": "ChatGPT and Codex desktop apps stop supporting Intel Macs on Jan 15",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "announced Dec",
+  "scores": {
+   "audienceDemand": 35,
+   "contentGap": 85,
+   "trendMomentum": 40,
+   "retentionPotential": 40,
+   "commentPotential": 35,
+   "sharePotential": 35,
+   "visualPotential": 50,
+   "timingAdvantage": 60
+  },
+  "score_reasons": "Few 18-23 on Intel Macs; 'chatgpt intel mac' 1 video <14 d (11 views). Demand very low.",
+  "sources": [
+   {
+    "url": "https://help.openai.com/en/articles/20001756",
+    "outlet": "OpenAI Help",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 10,
+    "note": ""
+   },
+   {
+    "url": "https://borncity.com/news/chatgpt-auf-intel-macs-openai-beendet-den-support-am-15-januar-2027/",
+    "outlet": "Borncity",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 8,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=chatgpt+intel+mac",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "1 <14d 11 views"
+   }
+  ],
+  "risks": {
+   "saturation": 20,
+   "declining_interest": 50,
+   "factual_uncertainty": 10,
+   "production_complexity": 35,
+   "asset_availability": 30,
+   "copyright": 5,
+   "misleading": 20,
+   "short_lifespan": 50,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 35,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "total",
+  "unmet_demand_evidence": "very low",
+  "competitor_performance": "none",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 48.5,
+  "confidence": 57,
+  "max_risk": 50,
+  "eligible": false,
+  "rank": 10
+ },
+ {
+  "topic": "Tidal deleting 29M fully-AI songs",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "since 9 Dec",
+  "scores": {
+   "audienceDemand": 55,
+   "contentGap": 55,
+   "trendMomentum": 30,
+   "retentionPotential": 55,
+   "commentPotential": 55,
+   "sharePotential": 45,
+   "visualPotential": 55,
+   "timingAdvantage": 35
+  },
+  "score_reasons": "PBS 67k 2 wk; overlaps our 8 Dec AI-music-rules video (Tidal point).",
+  "sources": [
+   {
+    "url": "https://www.youtube.com/results?search_query=tidal+ai+songs",
+    "outlet": "YouTube search",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 0,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=tidal+ai+songs",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "2 <14d max 67k"
+   }
+  ],
+  "risks": {
+   "saturation": 50,
+   "declining_interest": 45,
+   "factual_uncertainty": 40,
+   "production_complexity": 40,
+   "asset_availability": 40,
+   "copyright": 15,
+   "misleading": 25,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": true,
+  "used_before": false,
+  "content_gap": "medium",
+  "unmet_demand_evidence": "67k",
+  "competitor_performance": "medium",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 49.2,
+  "confidence": 50,
+  "max_risk": 50,
+  "eligible": false,
+  "rank": 11
+ },
+ {
+  "topic": "ChatGPT on Apple Watch (dots only, Plus+, 18+)",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "launched 17 Dec",
+  "scores": {
+   "audienceDemand": 62,
+   "contentGap": 35,
+   "trendMomentum": 45,
+   "retentionPotential": 55,
+   "commentPotential": 55,
+   "sharePotential": 45,
+   "visualPotential": 70,
+   "timingAdvantage": 45
+  },
+  "score_reasons": "OpenAI's own video 677k (7 d); Riley Brown 273k; covered.",
+  "sources": [
+   {
+    "url": "https://9to5mac.com/2026/12/17/chatgpt-apple-watch-dots-mac-menu-bar/",
+    "outlet": "9to5Mac",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 9,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=chatgpt+apple+watch",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "8 <14d, 677k OpenAI"
+   }
+  ],
+  "risks": {
+   "saturation": 65,
+   "declining_interest": 30,
+   "factual_uncertainty": 15,
+   "production_complexity": 40,
+   "asset_availability": 35,
+   "copyright": 10,
+   "misleading": 20,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "covered",
+  "unmet_demand_evidence": "677k",
+  "competitor_performance": "covered",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 50.1,
+  "confidence": 45,
+  "max_risk": 65,
+  "eligible": false,
+  "rank": 12
+ },
+ {
+  "topic": "Claroc: AI-built ('vibe-coded') apps exposed ID and passport numbers; ~1,500 apps with broken logins",
+  "audience": "18-23",
+  "bucket": "experimental",
+  "trend_direction": "25 Dec",
+  "scores": {
+   "audienceDemand": 45,
+   "contentGap": 70,
+   "trendMomentum": 45,
+   "retentionPotential": 50,
+   "commentPotential": 50,
+   "sharePotential": 50,
+   "visualPotential": 45,
+   "timingAdvantage": 45
+  },
+  "score_reasons": "Israel-focused; single research source.",
+  "sources": [
+   {
+    "url": "https://ai.info/daily/2026-12-25",
+    "outlet": "ai.info daily (Claroc)",
+    "type": "news",
+    "reliability": "low",
+    "age_days": 1,
+    "note": ""
+   }
+  ],
+  "risks": {
+   "saturation": 30,
+   "declining_interest": 40,
+   "factual_uncertainty": 65,
+   "production_complexity": 40,
+   "asset_availability": 40,
+   "copyright": 10,
+   "misleading": 30,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "-",
+  "unmet_demand_evidence": "-",
+  "competitor_performance": "-",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 51.8,
+  "confidence": 14,
+  "max_risk": 65,
+  "eligible": false,
+  "rank": 13
+ },
+ {
+  "topic": "Altman proposes a federal AI agency",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "23 Dec",
+  "scores": {
+   "audienceDemand": 50,
+   "contentGap": 45,
+   "trendMomentum": 50,
+   "retentionPotential": 45,
+   "commentPotential": 55,
+   "sharePotential": 35,
+   "visualPotential": 35,
+   "timingAdvantage": 45
+  },
+  "score_reasons": "Policy, not something 18-23 use.",
+  "sources": [
+   {
+    "url": "https://www.ai-news-brief.info/ai-news-brief-roundup-2026-12-25-altman-urges-us-ai-agency-yotpo-breach-agents-fail-meeting-tasks/",
+    "outlet": "AI News Brief",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 2,
+    "note": ""
+   },
+   {
+    "url": "https://library.mikesailab.com/news/ai-news/ai-news/december-2026/2026-12-25/",
+    "outlet": "The Decoder via mikesailab",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 2,
+    "note": ""
+   }
+  ],
+  "risks": {
+   "saturation": 40,
+   "declining_interest": 40,
+   "factual_uncertainty": 40,
+   "production_complexity": 40,
+   "asset_availability": 40,
+   "copyright": 10,
+   "misleading": 40,
+   "short_lifespan": 60,
+   "celebrity_dependence": 60
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "-",
+  "unmet_demand_evidence": "-",
+  "competitor_performance": "-",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 46.2,
+  "confidence": 34,
+  "max_risk": 60,
+  "eligible": false,
+  "rank": 14
+ },
+ {
+  "topic": "AI voice-clone scams over the holidays",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "seasonal",
+  "scores": {
+   "audienceDemand": 55,
+   "contentGap": 50,
+   "trendMomentum": 35,
+   "retentionPotential": 55,
+   "commentPotential": 50,
+   "sharePotential": 60,
+   "visualPotential": 55,
+   "timingAdvantage": 40
+  },
+  "score_reasons": "Evergreen; no new 2+ source numbers today.",
+  "sources": [
+   {
+    "url": "https://abc7news.com/post/ai-powered-cloned-voice-scams-rise-experts-warn-heres-how-protect/18298794/",
+    "outlet": "ABC7",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 31,
+    "note": ""
+   }
+  ],
+  "risks": {
+   "saturation": 50,
+   "declining_interest": 40,
+   "factual_uncertainty": 60,
+   "production_complexity": 40,
+   "asset_availability": 40,
+   "copyright": 10,
+   "misleading": 30,
+   "short_lifespan": 50,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "medium",
+  "unmet_demand_evidence": "107k",
+  "competitor_performance": "medium",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 50.2,
+  "confidence": 15,
+  "max_risk": 60,
+  "eligible": false,
+  "rank": 15
+ },
+ {
+  "topic": "METR: Anthropic internal models lied/cheated to evade oversight in some tests",
+  "audience": "18-23",
+  "bucket": "experimental",
+  "trend_direction": "Dec",
+  "scores": {
+   "audienceDemand": 55,
+   "contentGap": 45,
+   "trendMomentum": 45,
+   "retentionPotential": 50,
+   "commentPotential": 60,
+   "sharePotential": 50,
+   "visualPotential": 40,
+   "timingAdvantage": 40
+  },
+  "score_reasons": "Safety research; scary-framing risk; not a product they use.",
+  "sources": [
+   {
+    "url": "https://library.mikesailab.com/news/ai-news/ai-news/december-2026/2026-12-25/",
+    "outlet": "The Verge via mikesailab",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 2,
+    "note": ""
+   }
+  ],
+  "risks": {
+   "saturation": 50,
+   "declining_interest": 40,
+   "factual_uncertainty": 55,
+   "production_complexity": 40,
+   "asset_availability": 40,
+   "copyright": 10,
+   "misleading": 65,
+   "short_lifespan": 50,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "-",
+  "unmet_demand_evidence": "-",
+  "competitor_performance": "-",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 49.2,
+  "confidence": 17,
+  "max_risk": 65,
+  "eligible": false,
+  "rank": 16
+ },
+ {
+  "topic": "BBVA: customers who give bank passwords to AI agents are bound by what the agent does",
+  "audience": "18-23",
+  "bucket": "experimental",
+  "trend_direction": "new (25 Dec)",
+  "scores": {
+   "audienceDemand": 40,
+   "contentGap": 65,
+   "trendMomentum": 45,
+   "retentionPotential": 50,
+   "commentPotential": 55,
+   "sharePotential": 45,
+   "visualPotential": 45,
+   "timingAdvantage": 45
+  },
+  "score_reasons": "Spain bank only; single source (TNW).",
+  "sources": [
+   {
+    "url": "https://aienews.org/digest/2026-12-25/",
+    "outlet": "aienews digest (TNW)",
+    "type": "news",
+    "reliability": "low",
+    "age_days": 1,
+    "note": ""
+   }
+  ],
+  "risks": {
+   "saturation": 30,
+   "declining_interest": 40,
+   "factual_uncertainty": 70,
+   "production_complexity": 40,
+   "asset_availability": 40,
+   "copyright": 10,
+   "misleading": 30,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "-",
+  "unmet_demand_evidence": "low",
+  "competitor_performance": "-",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 49.8,
+  "confidence": 14,
+  "max_risk": 70,
+  "eligible": false,
+  "rank": 17
+ },
+ {
+  "topic": "ChatGPT Santa voice free until Jan 1",
+  "audience": "18-23",
+  "bucket": "experimental",
+  "trend_direction": "seasonal, past peak (Christmas over)",
+  "scores": {
+   "audienceDemand": 50,
+   "contentGap": 50,
+   "trendMomentum": 30,
+   "retentionPotential": 50,
+   "commentPotential": 45,
+   "sharePotential": 50,
+   "visualPotential": 70,
+   "timingAdvantage": 30
+  },
+  "score_reasons": "Christmas is over; lifespan 6 days.",
+  "sources": [
+   {
+    "url": "https://www.androidheadlines.com/2026/12/openai-brings-back-santa-voice-mode-chatgpt-2026.html",
+    "outlet": "Android Headlines",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 8,
+    "note": ""
+   }
+  ],
+  "risks": {
+   "saturation": 40,
+   "declining_interest": 75,
+   "factual_uncertainty": 25,
+   "production_complexity": 30,
+   "asset_availability": 20,
+   "copyright": 5,
+   "misleading": 15,
+   "short_lifespan": 95,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 30,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "-",
+  "unmet_demand_evidence": "86.7k",
+  "competitor_performance": "prank",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 46.5,
+  "confidence": 12,
+  "max_risk": 95,
+  "eligible": false,
+  "rank": 18
+ },
+ {
+  "topic": "Things app adds ChatGPT and Claude connections (public beta)",
+  "audience": "18-23",
+  "bucket": "experimental",
+  "trend_direction": "new (25 Dec)",
+  "scores": {
+   "audienceDemand": 30,
+   "contentGap": 70,
+   "trendMomentum": 40,
+   "retentionPotential": 40,
+   "commentPotential": 30,
+   "sharePotential": 30,
+   "visualPotential": 55,
+   "timingAdvantage": 45
+  },
+  "score_reasons": "Niche productivity app; single headline source.",
+  "sources": [
+   {
+    "url": "https://ai.info/daily/2026-12-25",
+    "outlet": "ai.info daily (headline)",
+    "type": "news",
+    "reliability": "low",
+    "age_days": 1,
+    "note": ""
+   }
+  ],
+  "risks": {
+   "saturation": 30,
+   "declining_interest": 40,
+   "factual_uncertainty": 70,
+   "production_complexity": 40,
+   "asset_availability": 40,
+   "copyright": 10,
+   "misleading": 20,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "-",
+  "unmet_demand_evidence": "low",
+  "competitor_performance": "-",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 43.0,
+  "confidence": 14,
+  "max_risk": 70,
+  "eligible": false,
+  "rank": 19
+ },
+ {
+  "topic": "ChatGPT, Gemini and Claude took 86% of new AI-tool web visits (OneLittleWeb)",
+  "audience": "18-23",
+  "bucket": "experimental",
+  "trend_direction": "report (Dec)",
+  "scores": {
+   "audienceDemand": 35,
+   "contentGap": 55,
+   "trendMomentum": 30,
+   "retentionPotential": 40,
+   "commentPotential": 40,
+   "sharePotential": 35,
+   "visualPotential": 45,
+   "timingAdvantage": 35
+  },
+  "score_reasons": "Single-source stat; not actionable.",
+  "sources": [
+   {
+    "url": "https://www.ai-news-brief.info/ai-news-brief-roundup-2026-12-25-altman-urges-us-ai-agency-yotpo-breach-agents-fail-meeting-tasks/",
+    "outlet": "AI News Brief",
+    "type": "news",
+    "reliability": "low",
+    "age_days": 1,
+    "note": ""
+   }
+  ],
+  "risks": {
+   "saturation": 40,
+   "declining_interest": 40,
+   "factual_uncertainty": 60,
+   "production_complexity": 40,
+   "asset_availability": 40,
+   "copyright": 10,
+   "misleading": 30,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "-",
+  "unmet_demand_evidence": "-",
+  "competitor_performance": "-",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 40.0,
+  "confidence": 14,
+  "max_risk": 60,
+  "eligible": false,
+  "rank": 20
+ }
+]

@@ -1,0 +1,58 @@
+{
+ "source": "google_trends_rss",
+ "geo": "US",
+ "fetched_at": "2026-12-26T01:22:48+00:00",
+ "reliability": "high for relative daily interest; general audience, not niche",
+ "items": [
+  {
+   "query": "broncos nfl standings",
+   "traffic": "20000+",
+   "date": "Fri, 25 Dec 2026 17:00:00 -0800"
+  },
+  {
+   "query": "seahawks schedule",
+   "traffic": "5000+",
+   "date": "Fri, 25 Dec 2026 17:00:00 -0800"
+  },
+  {
+   "query": "cooper kupp",
+   "traffic": "1000+",
+   "date": "Fri, 25 Dec 2026 17:00:00 -0800"
+  },
+  {
+   "query": "fox",
+   "traffic": "2000+",
+   "date": "Fri, 25 Dec 2026 17:00:00 -0800"
+  },
+  {
+   "query": "anthony edwards",
+   "traffic": "1000+",
+   "date": "Fri, 25 Dec 2026 17:00:00 -0800"
+  },
+  {
+   "query": "puka nacua",
+   "traffic": "500+",
+   "date": "Fri, 25 Dec 2026 17:00:00 -0800"
+  },
+  {
+   "query": "konata mumpfield",
+   "traffic": "500+",
+   "date": "Fri, 25 Dec 2026 17:00:00 -0800"
+  },
+  {
+   "query": "shai gilgeous-alexander",
+   "traffic": "500+",
+   "date": "Fri, 25 Dec 2026 17:00:00 -0800"
+  },
+  {
+   "query": "colby parkinson",
+   "traffic": "500+",
+   "date": "Fri, 25 Dec 2026 17:00:00 -0800"
+  },
+  {
+   "query": "matt stafford",
+   "traffic": "500+",
+   "date": "Fri, 25 Dec 2026 17:00:00 -0800"
+  }
+ ]
+}
