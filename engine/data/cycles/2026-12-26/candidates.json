@@ -119,7 +119,7 @@
   "publishing_window": "today-3 days",
   "production_complexity": 40,
   "facts_verified_2plus": true,
-  "used_before": false,
+  "used_before": true,
   "content_gap": "the only coverage is two CBC news clips (<15k); no explainer for young people",
   "unmet_demand_evidence": "1.17M/957k/1.74M on AI-health-advice stories; 300M+ weekly health questions",
   "competitor_performance": "news clips 9.5k-14k, nothing else in 14 days"
@@ -139,7 +139,7 @@
    "visualPotential": 72,
    "timingAdvantage": 60
   },
-  "score_reasons": "Demand: DW News 637k in 1 d, Global News 25.8k, ABC7 10.7k; 'meta ai glasses' top autocomplete. Gap: news channels already own it (7 videos <14 d, median 201k). Only applies in the Netherlands; Ray-Ban Meta owned by few 18-23. Facts: CNBC, Al Jazeera, PetaPixel, Engadget all 24 Dec.",
+  "score_reasons": "Demand: DW News 637k in 1 d, Global News 25.8k, ABC7 10.7k; 'meta ai glasses' top autocomplete. Gap: news channels already own it (7 videos <14 d, median 201k). Only applies in the Netherlands; Ray-Ban Meta owned by few 18-23. Facts: CNBC, Al Jazeera, PetaPixel, Engadget all 24 Dec. | Slot-2 refresh 26 Dec: comp.py 'meta glasses banned netherlands' -> 20 videos <14 d but median 913 views, only DW >100k (720k) - news clips, no 'what it means for you / can you still wear them' explainer. Facts now 2+: sales stop now (AP/CP24, AndroidHeadlines, GadgetReview, TNW), no AI training on NL residents' recordings (AP, AndroidHeadlines, Neoteo, TNW), recording light too easy to miss (GadgetReview, TNW), EUR100k/day from 18 Jan (all), owners may keep wearing (GadgetReview/BBC, TNW), Meta appeals (AP, ITV, Neoteo).",
   "sources": [
    {
     "url": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html",
@@ -172,6 +172,30 @@
     "reliability": "high",
     "age_days": 0,
     "note": "7 <14d, DW 637k 1 d, 2 >100k"
+   },
+   {
+    "url": "https://thenextweb.com/news/dutch-court-bans-meta-smart-glasses-sales-netherlands",
+    "outlet": "The Next Web",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 2,
+    "note": "light does too little; owners keep glasses; appeal"
+   },
+   {
+    "url": "https://www.gadgetreview.com/dutch-court-orders-meta-to-pull-smart-glasses-from-sale-in-the-netherlands",
+    "outlet": "GadgetReview (citing BBC/AP)",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 2,
+    "note": "owners can keep wearing; indicator easy to miss"
+   },
+   {
+    "url": "https://www.androidheadlines.com/2026/12/dutch-court-orders-meta-halt-smart-glasses-sales.html",
+    "outlet": "Android Headlines",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 2,
+    "note": "AI training ban, fines"
    }
   ],
   "risks": {
@@ -195,7 +219,7 @@
   "visual_concept": "glasses on desk",
   "publishing_window": "today-3 days",
   "production_complexity": 40,
-  "facts_verified_2plus": false,
+  "facts_verified_2plus": true,
   "used_before": false,
   "content_gap": "news channels own it",
   "unmet_demand_evidence": "637k in 1 d",
@@ -1614,5 +1638,74 @@
   "scores": {},
   "sources": [],
   "screened": true
+ },
+ {
+  "topic": "Amazon delivery drivers' AI smart glasses photograph doorsteps; customers can't opt out (Bloomberg via TNW, ~24 Dec)",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "new (Bloomberg report ~23-24 Dec), Fox Business clip 2 d",
+  "scores": {
+   "audienceDemand": 45,
+   "contentGap": 55,
+   "trendMomentum": 60,
+   "retentionPotential": 55,
+   "commentPotential": 65,
+   "sharePotential": 50,
+   "visualPotential": 60,
+   "timingAdvantage": 55
+  },
+  "score_reasons": "Demand: comp.py 'amazon delivery smart glasses' median 925, max 42.8k (Fox Business, 2 d) - modest. Gap: 3 videos <14 d, none explain the no-opt-out part. Momentum: fresh Bloomberg report. Retention/comment: 'they photograph your door' is sticky but 18-23 rarely own homes. Visual: glasses + parcel. Timing: 1-3 days. Facts: TNW (Bloomberg), Moneywise - not yet 2 independent primaries checked in depth.",
+  "sources": [
+   {
+    "url": "https://thenextweb.com/news/amazon-smart-glasses-delivery-drivers-photos-no-opt-out",
+    "outlet": "The Next Web (Bloomberg)",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 2,
+    "note": "no opt-out"
+   },
+   {
+    "url": "https://moneywise.com/news/top-stories/amazon-delivery-drivers-smart-glasses-photos-privacy-concerns-no-opt-out",
+    "outlet": "Moneywise",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 2,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=amazon+delivery+smart+glasses",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "3 <14d, max 42.8k"
+   }
+  ],
+  "risks": {
+   "saturation": 30,
+   "declining_interest": 40,
+   "factual_uncertainty": 50,
+   "production_complexity": 40,
+   "asset_availability": 40,
+   "copyright": 10,
+   "misleading": 30,
+   "short_lifespan": 50,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "your delivery driver films your door",
+   "watch": "what they keep",
+   "comment": "creepy or fine?",
+   "save": "low",
+   "share": "medium"
+  },
+  "visual_concept": "glasses + parcel on doorstep",
+  "publishing_window": "1-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "no explainer of no-opt-out",
+  "unmet_demand_evidence": "Fox Business 42.8k in 2 d",
+  "competitor_performance": "low"
  }
 ]

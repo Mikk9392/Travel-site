@@ -1,5 +1,197 @@
 [
  {
+  "topic": "Dutch court orders Meta to stop selling its smart glasses in the Netherlands (24 Dec) over GDPR; recordings may not be used for AI training",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "new (24 Dec), heavy news coverage",
+  "scores": {
+   "audienceDemand": 84,
+   "contentGap": 40,
+   "trendMomentum": 85,
+   "retentionPotential": 65,
+   "commentPotential": 75,
+   "sharePotential": 70,
+   "visualPotential": 72,
+   "timingAdvantage": 60
+  },
+  "score_reasons": "Demand: DW News 637k in 1 d, Global News 25.8k, ABC7 10.7k; 'meta ai glasses' top autocomplete. Gap: news channels already own it (7 videos <14 d, median 201k). Only applies in the Netherlands; Ray-Ban Meta owned by few 18-23. Facts: CNBC, Al Jazeera, PetaPixel, Engadget all 24 Dec. | Slot-2 refresh 26 Dec: comp.py 'meta glasses banned netherlands' -> 20 videos <14 d but median 913 views, only DW >100k (720k) - news clips, no 'what it means for you / can you still wear them' explainer. Facts now 2+: sales stop now (AP/CP24, AndroidHeadlines, GadgetReview, TNW), no AI training on NL residents' recordings (AP, AndroidHeadlines, Neoteo, TNW), recording light too easy to miss (GadgetReview, TNW), EUR100k/day from 18 Jan (all), owners may keep wearing (GadgetReview/BBC, TNW), Meta appeals (AP, ITV, Neoteo).",
+  "sources": [
+   {
+    "url": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html",
+    "outlet": "CNBC",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 2,
+    "note": "court order to halt sales"
+   },
+   {
+    "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears",
+    "outlet": "Al Jazeera",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 2,
+    "note": "privacy"
+   },
+   {
+    "url": "https://petapixel.com/2026/12/24/dutch-court-orders-meta-to-halt-smart-glasses-sales-over-privacy-fears/",
+    "outlet": "PetaPixel",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 2,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=meta+glasses+ban",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "7 <14d, DW 637k 1 d, 2 >100k"
+   },
+   {
+    "url": "https://thenextweb.com/news/dutch-court-bans-meta-smart-glasses-sales-netherlands",
+    "outlet": "The Next Web",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 2,
+    "note": "light does too little; owners keep glasses; appeal"
+   },
+   {
+    "url": "https://www.gadgetreview.com/dutch-court-orders-meta-to-pull-smart-glasses-from-sale-in-the-netherlands",
+    "outlet": "GadgetReview (citing BBC/AP)",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 2,
+    "note": "owners can keep wearing; indicator easy to miss"
+   },
+   {
+    "url": "https://www.androidheadlines.com/2026/12/dutch-court-orders-meta-halt-smart-glasses-sales.html",
+    "outlet": "Android Headlines",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 2,
+    "note": "AI training ban, fines"
+   }
+  ],
+  "risks": {
+   "saturation": 70,
+   "declining_interest": 30,
+   "factual_uncertainty": 25,
+   "production_complexity": 40,
+   "asset_availability": 35,
+   "copyright": 10,
+   "misleading": 20,
+   "short_lifespan": 45,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "Meta glasses banned",
+   "watch": "why",
+   "comment": "would you wear them?",
+   "save": "low",
+   "share": "share"
+  },
+  "visual_concept": "glasses on desk",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": true,
+  "used_before": false,
+  "content_gap": "news channels own it",
+  "unmet_demand_evidence": "637k in 1 d",
+  "competitor_performance": "saturating fast",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 68.4,
+  "confidence": 100,
+  "max_risk": 70,
+  "eligible": true,
+  "rank": 1
+ },
+ {
+  "topic": "Claude saved logins (beta, 18-22 Dec): Claude can save website passwords and sign in for you in its cloud browser; default asks every time with a passkey; 'Always allow' lets Anthropic hold the key and lets scheduled tasks sign in while you're away; Pro/Max/Ultra, US only, passwords expire after 90 days",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "new (18 Dec changelog, iPhone/Mac 22 Dec)",
+  "scores": {
+   "audienceDemand": 48,
+   "contentGap": 90,
+   "trendMomentum": 55,
+   "retentionPotential": 62,
+   "commentPotential": 62,
+   "sharePotential": 55,
+   "visualPotential": 70,
+   "timingAdvantage": 60
+  },
+  "score_reasons": "Gap: comp.py 'claude saved logins' -> 8 videos <14 d, max 65 views. Demand low: 'claude password' max 4.7k; Claude is not the main AI for 18-23; paid US-only. Own channel: 3 Claude videos in the last 7 days (19, 22, 24 Dec) -> repetition risk.",
+  "sources": [
+   {
+    "url": "https://claude.com/changelog/saved-logins-for-browser-tasks",
+    "outlet": "Claude changelog",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 8,
+    "note": "modes, plans, US"
+   },
+   {
+    "url": "https://digitaltrends.com/computing/claude-can-now-remember-your-website-passwords-and-log-in-for-you-but-theres-a-catch",
+    "outlet": "Digital Trends",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 4,
+    "note": "catch: Always allow + scheduled tasks; 90 days"
+   },
+   {
+    "url": "https://www.igeeksblog.com/claude-saved-logins-iphone-mac/",
+    "outlet": "iGeeksBlog",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 3,
+    "note": "Always allow hands Anthropic the key"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=claude+saved+logins",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "8 <14d max 65"
+   }
+  ],
+  "risks": {
+   "saturation": 30,
+   "declining_interest": 40,
+   "factual_uncertainty": 15,
+   "production_complexity": 45,
+   "asset_availability": 35,
+   "copyright": 5,
+   "misleading": 25,
+   "short_lifespan": 35,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "AI that knows your passwords",
+   "watch": "which mode",
+   "comment": "would you let it?",
+   "save": "save the setting",
+   "share": "low"
+  },
+  "visual_concept": "laptop + key",
+  "publishing_window": "today-3 days",
+  "production_complexity": 45,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "total",
+  "unmet_demand_evidence": "low",
+  "competitor_performance": "none",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 63.4,
+  "confidence": 82,
+  "max_risk": 45,
+  "eligible": true,
+  "rank": 2
+ },
+ {
   "topic": "Science study (24 Dec): AI chatbots drop safe medical advice when you push back - first answers safe ~96%, but 83% of safe-starting chats ended below the safe minimum after six messages of pushback; in all 84 urgent/emergency chats the bot backed away from 'get care now'; cost/access objections behind ~half the failures; tested on developer versions of GPT-5.5, Gemini 3.1 Pro, Claude Opus 4.7 (+10 models), companies say apps have extra safeguards",
   "audience": "18-23",
   "bucket": "validated",
@@ -119,7 +311,7 @@
   "publishing_window": "today-3 days",
   "production_complexity": 40,
   "facts_verified_2plus": true,
-  "used_before": false,
+  "used_before": true,
   "content_gap": "the only coverage is two CBC news clips (<15k); no explainer for young people",
   "unmet_demand_evidence": "1.17M/957k/1.74M on AI-health-advice stories; 300M+ weekly health questions",
   "competitor_performance": "news clips 9.5k-14k, nothing else in 14 days",
@@ -128,175 +320,7 @@
   "opportunity": 80.5,
   "confidence": 100,
   "max_risk": 40,
-  "eligible": true,
-  "rank": 1
- },
- {
-  "topic": "Dutch court orders Meta to stop selling its smart glasses in the Netherlands (24 Dec) over GDPR; recordings may not be used for AI training",
-  "audience": "18-23",
-  "bucket": "validated",
-  "trend_direction": "new (24 Dec), heavy news coverage",
-  "scores": {
-   "audienceDemand": 84,
-   "contentGap": 40,
-   "trendMomentum": 85,
-   "retentionPotential": 65,
-   "commentPotential": 75,
-   "sharePotential": 70,
-   "visualPotential": 72,
-   "timingAdvantage": 60
-  },
-  "score_reasons": "Demand: DW News 637k in 1 d, Global News 25.8k, ABC7 10.7k; 'meta ai glasses' top autocomplete. Gap: news channels already own it (7 videos <14 d, median 201k). Only applies in the Netherlands; Ray-Ban Meta owned by few 18-23. Facts: CNBC, Al Jazeera, PetaPixel, Engadget all 24 Dec.",
-  "sources": [
-   {
-    "url": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html",
-    "outlet": "CNBC",
-    "type": "news",
-    "reliability": "high",
-    "age_days": 2,
-    "note": "court order to halt sales"
-   },
-   {
-    "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears",
-    "outlet": "Al Jazeera",
-    "type": "news",
-    "reliability": "high",
-    "age_days": 2,
-    "note": "privacy"
-   },
-   {
-    "url": "https://petapixel.com/2026/12/24/dutch-court-orders-meta-to-halt-smart-glasses-sales-over-privacy-fears/",
-    "outlet": "PetaPixel",
-    "type": "news",
-    "reliability": "high",
-    "age_days": 2,
-    "note": ""
-   },
-   {
-    "url": "https://www.youtube.com/results?search_query=meta+glasses+ban",
-    "outlet": "YouTube search",
-    "type": "youtube_search",
-    "reliability": "high",
-    "age_days": 0,
-    "note": "7 <14d, DW 637k 1 d, 2 >100k"
-   }
-  ],
-  "risks": {
-   "saturation": 70,
-   "declining_interest": 30,
-   "factual_uncertainty": 25,
-   "production_complexity": 40,
-   "asset_availability": 35,
-   "copyright": 10,
-   "misleading": 20,
-   "short_lifespan": 45,
-   "celebrity_dependence": 0
-  },
-  "psychology": {
-   "stop": "Meta glasses banned",
-   "watch": "why",
-   "comment": "would you wear them?",
-   "save": "low",
-   "share": "share"
-  },
-  "visual_concept": "glasses on desk",
-  "publishing_window": "today-3 days",
-  "production_complexity": 40,
-  "facts_verified_2plus": false,
-  "used_before": false,
-  "content_gap": "news channels own it",
-  "unmet_demand_evidence": "637k in 1 d",
-  "competitor_performance": "saturating fast",
-  "status": "scored",
-  "missing": [],
-  "opportunity": 68.4,
-  "confidence": 90,
-  "max_risk": 70,
-  "eligible": true,
-  "rank": 2
- },
- {
-  "topic": "Claude saved logins (beta, 18-22 Dec): Claude can save website passwords and sign in for you in its cloud browser; default asks every time with a passkey; 'Always allow' lets Anthropic hold the key and lets scheduled tasks sign in while you're away; Pro/Max/Ultra, US only, passwords expire after 90 days",
-  "audience": "18-23",
-  "bucket": "emerging",
-  "trend_direction": "new (18 Dec changelog, iPhone/Mac 22 Dec)",
-  "scores": {
-   "audienceDemand": 48,
-   "contentGap": 90,
-   "trendMomentum": 55,
-   "retentionPotential": 62,
-   "commentPotential": 62,
-   "sharePotential": 55,
-   "visualPotential": 70,
-   "timingAdvantage": 60
-  },
-  "score_reasons": "Gap: comp.py 'claude saved logins' -> 8 videos <14 d, max 65 views. Demand low: 'claude password' max 4.7k; Claude is not the main AI for 18-23; paid US-only. Own channel: 3 Claude videos in the last 7 days (19, 22, 24 Dec) -> repetition risk.",
-  "sources": [
-   {
-    "url": "https://claude.com/changelog/saved-logins-for-browser-tasks",
-    "outlet": "Claude changelog",
-    "type": "news",
-    "reliability": "high",
-    "age_days": 8,
-    "note": "modes, plans, US"
-   },
-   {
-    "url": "https://digitaltrends.com/computing/claude-can-now-remember-your-website-passwords-and-log-in-for-you-but-theres-a-catch",
-    "outlet": "Digital Trends",
-    "type": "news",
-    "reliability": "high",
-    "age_days": 4,
-    "note": "catch: Always allow + scheduled tasks; 90 days"
-   },
-   {
-    "url": "https://www.igeeksblog.com/claude-saved-logins-iphone-mac/",
-    "outlet": "iGeeksBlog",
-    "type": "news",
-    "reliability": "medium",
-    "age_days": 3,
-    "note": "Always allow hands Anthropic the key"
-   },
-   {
-    "url": "https://www.youtube.com/results?search_query=claude+saved+logins",
-    "outlet": "YouTube search",
-    "type": "youtube_search",
-    "reliability": "high",
-    "age_days": 0,
-    "note": "8 <14d max 65"
-   }
-  ],
-  "risks": {
-   "saturation": 30,
-   "declining_interest": 40,
-   "factual_uncertainty": 15,
-   "production_complexity": 45,
-   "asset_availability": 35,
-   "copyright": 5,
-   "misleading": 25,
-   "short_lifespan": 35,
-   "celebrity_dependence": 0
-  },
-  "psychology": {
-   "stop": "AI that knows your passwords",
-   "watch": "which mode",
-   "comment": "would you let it?",
-   "save": "save the setting",
-   "share": "low"
-  },
-  "visual_concept": "laptop + key",
-  "publishing_window": "today-3 days",
-  "production_complexity": 45,
-  "facts_verified_2plus": false,
-  "used_before": false,
-  "content_gap": "total",
-  "unmet_demand_evidence": "low",
-  "competitor_performance": "none",
-  "status": "scored",
-  "missing": [],
-  "opportunity": 63.4,
-  "confidence": 82,
-  "max_risk": 45,
-  "eligible": true,
+  "eligible": false,
   "rank": 3
  },
  {
@@ -436,6 +460,82 @@
   "rank": 5
  },
  {
+  "topic": "Amazon delivery drivers' AI smart glasses photograph doorsteps; customers can't opt out (Bloomberg via TNW, ~24 Dec)",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "new (Bloomberg report ~23-24 Dec), Fox Business clip 2 d",
+  "scores": {
+   "audienceDemand": 45,
+   "contentGap": 55,
+   "trendMomentum": 60,
+   "retentionPotential": 55,
+   "commentPotential": 65,
+   "sharePotential": 50,
+   "visualPotential": 60,
+   "timingAdvantage": 55
+  },
+  "score_reasons": "Demand: comp.py 'amazon delivery smart glasses' median 925, max 42.8k (Fox Business, 2 d) - modest. Gap: 3 videos <14 d, none explain the no-opt-out part. Momentum: fresh Bloomberg report. Retention/comment: 'they photograph your door' is sticky but 18-23 rarely own homes. Visual: glasses + parcel. Timing: 1-3 days. Facts: TNW (Bloomberg), Moneywise - not yet 2 independent primaries checked in depth.",
+  "sources": [
+   {
+    "url": "https://thenextweb.com/news/amazon-smart-glasses-delivery-drivers-photos-no-opt-out",
+    "outlet": "The Next Web (Bloomberg)",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 2,
+    "note": "no opt-out"
+   },
+   {
+    "url": "https://moneywise.com/news/top-stories/amazon-delivery-drivers-smart-glasses-photos-privacy-concerns-no-opt-out",
+    "outlet": "Moneywise",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 2,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=amazon+delivery+smart+glasses",
+    "outlet": "YouTube search",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "3 <14d, max 42.8k"
+   }
+  ],
+  "risks": {
+   "saturation": 30,
+   "declining_interest": 40,
+   "factual_uncertainty": 50,
+   "production_complexity": 40,
+   "asset_availability": 40,
+   "copyright": 10,
+   "misleading": 30,
+   "short_lifespan": 50,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "your delivery driver films your door",
+   "watch": "what they keep",
+   "comment": "creepy or fine?",
+   "save": "low",
+   "share": "medium"
+  },
+  "visual_concept": "glasses + parcel on doorstep",
+  "publishing_window": "1-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "no explainer of no-opt-out",
+  "unmet_demand_evidence": "Fox Business 42.8k in 2 d",
+  "competitor_performance": "low",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 54.5,
+  "confidence": 67,
+  "max_risk": 50,
+  "eligible": false,
+  "rank": 6
+ },
+ {
   "topic": "AI detectors vs new 'humanizer' models (Slashy Labs / EcoGPT) claim to fool them",
   "audience": "18-23",
   "bucket": "experimental",
@@ -509,7 +609,7 @@
   "confidence": 56,
   "max_risk": 80,
   "eligible": false,
-  "rank": 6
+  "rank": 7
  },
  {
   "topic": "YouTube custom AI feeds: describe a feed in words, now in the top bar of the YouTube app (US, English)",
@@ -585,7 +685,7 @@
   "confidence": 62,
   "max_risk": 50,
   "eligible": false,
-  "rank": 7
+  "rank": 8
  },
  {
   "topic": "TikTok public AI-content checker + likeness detection goes global",
@@ -661,7 +761,7 @@
   "confidence": 60,
   "max_risk": 55,
   "eligible": false,
-  "rank": 8
+  "rank": 9
  },
  {
   "topic": "ChatGPT stereo sound/music generation in Work mode (paid)",
@@ -729,7 +829,7 @@
   "confidence": 31,
   "max_risk": 75,
   "eligible": false,
-  "rank": 9
+  "rank": 10
  },
  {
   "topic": "ChatGPT and Codex desktop apps stop supporting Intel Macs on Jan 15",
@@ -805,7 +905,7 @@
   "confidence": 57,
   "max_risk": 50,
   "eligible": false,
-  "rank": 10
+  "rank": 11
  },
  {
   "topic": "Tidal deleting 29M fully-AI songs",
@@ -873,7 +973,7 @@
   "confidence": 50,
   "max_risk": 50,
   "eligible": false,
-  "rank": 11
+  "rank": 12
  },
  {
   "topic": "ChatGPT on Apple Watch (dots only, Plus+, 18+)",
@@ -941,7 +1041,7 @@
   "confidence": 45,
   "max_risk": 65,
   "eligible": false,
-  "rank": 12
+  "rank": 13
  },
  {
   "topic": "Claroc: AI-built ('vibe-coded') apps exposed ID and passport numbers; ~1,500 apps with broken logins",
@@ -1001,7 +1101,7 @@
   "confidence": 14,
   "max_risk": 65,
   "eligible": false,
-  "rank": 13
+  "rank": 14
  },
  {
   "topic": "Altman proposes a federal AI agency",
@@ -1069,7 +1169,7 @@
   "confidence": 34,
   "max_risk": 60,
   "eligible": false,
-  "rank": 14
+  "rank": 15
  },
  {
   "topic": "AI voice-clone scams over the holidays",
@@ -1129,7 +1229,7 @@
   "confidence": 15,
   "max_risk": 60,
   "eligible": false,
-  "rank": 15
+  "rank": 16
  },
  {
   "topic": "METR: Anthropic internal models lied/cheated to evade oversight in some tests",
@@ -1189,7 +1289,7 @@
   "confidence": 17,
   "max_risk": 65,
   "eligible": false,
-  "rank": 16
+  "rank": 17
  },
  {
   "topic": "BBVA: customers who give bank passwords to AI agents are bound by what the agent does",
@@ -1249,7 +1349,7 @@
   "confidence": 14,
   "max_risk": 70,
   "eligible": false,
-  "rank": 17
+  "rank": 18
  },
  {
   "topic": "ChatGPT Santa voice free until Jan 1",
@@ -1309,7 +1409,7 @@
   "confidence": 12,
   "max_risk": 95,
   "eligible": false,
-  "rank": 18
+  "rank": 19
  },
  {
   "topic": "Things app adds ChatGPT and Claude connections (public beta)",
@@ -1369,7 +1469,7 @@
   "confidence": 14,
   "max_risk": 70,
   "eligible": false,
-  "rank": 19
+  "rank": 20
  },
  {
   "topic": "ChatGPT, Gemini and Claude took 86% of new AI-tool web visits (OneLittleWeb)",
@@ -1429,6 +1529,6 @@
   "confidence": 14,
   "max_risk": 60,
   "eligible": false,
-  "rank": 20
+  "rank": 21
  }
 ]
