@@ -1,0 +1,209 @@
+{
+ "source": "youtube_search",
+ "query": "pangram ai detector",
+ "url": "https://www.youtube.com/results?search_query=pangram%20ai%20detector",
+ "fetched_at": "2026-12-27T01:25:30+00:00",
+ "reliability": "high (platform data, public counts)",
+ "results": [
+  {
+   "title": "I Tested 3 AI Detectors on the SAME Text: The Results Were Wild",
+   "channel": "Anangsha Alammyan",
+   "views": 75,
+   "published": "1d ago",
+   "age_days": 1,
+   "length": "9:45",
+   "id": "ARsBbC_9dkM",
+   "views_per_day": 75
+  },
+  {
+   "title": "Making Human Slop To Trigger An AI Detector Because Some Guy On Twitter Called Me A Scammer",
+   "channel": "PeeMcGee",
+   "views": 1500,
+   "published": "3d ago",
+   "age_days": 3,
+   "length": "53:52",
+   "id": "mGK9rrhkRS8",
+   "views_per_day": 500
+  },
+  {
+   "title": "How to Humanize AI Essays Without Leaving ChatGPT (using ChatGPT Plugins)",
+   "channel": "Patrick Gerard",
+   "views": 222,
+   "published": "7d ago",
+   "age_days": 7,
+   "length": "5:15",
+   "id": "4zv1L8dTNdw",
+   "views_per_day": 32
+  },
+  {
+   "title": "I Found the ONLY Humanizer That Bypasses Pangram",
+   "channel": "The AI Shortcut",
+   "views": 4451,
+   "published": "2mo ago",
+   "age_days": 60.8,
+   "length": "5:42",
+   "id": "3i1CwJR7yUQ",
+   "views_per_day": 73
+  },
+  {
+   "title": "Pangram AI detector repeats the polygraph's old mistake",
+   "channel": "Long Reads, Explained",
+   "views": 130,
+   "published": "4d ago",
+   "age_days": 4,
+   "length": "15:54",
+   "id": "1u_rS0UbytQ",
+   "views_per_day": 32
+  },
+  {
+   "title": "Is Pangram Being Astroturfed Or Is It Racist?",
+   "channel": "W.P. Ogilvie",
+   "views": 2537,
+   "published": "4w ago",
+   "age_days": 28,
+   "length": "24:43",
+   "id": "nlvYwkQVgds",
+   "views_per_day": 91
+  },
+  {
+   "title": "Why ChatGPT and Claude Still Don\u2019t Write Like Humans",
+   "channel": "a16z",
+   "views": 10370,
+   "published": "3w ago",
+   "age_days": 21,
+   "length": "50:44",
+   "id": "2q3hhDDmgpQ",
+   "views_per_day": 494
+  },
+  {
+   "title": "11 Drafts. Debut Author Loses Dream Agent Over AI Detection (The Mertens Scandal Unpacked)",
+   "channel": "The Novelist Studio",
+   "views": 6252,
+   "published": "3w ago",
+   "age_days": 21,
+   "length": "11:02",
+   "id": "RoLEI2k5XbI",
+   "views_per_day": 298
+  },
+  {
+   "title": "Watch Me Beat Pangram 4 - In One Shot",
+   "channel": "Max Kotin",
+   "views": 6928,
+   "published": "2mo ago",
+   "age_days": 60.8,
+   "length": "15:02",
+   "id": "SdJguccdWSQ",
+   "views_per_day": 114
+  },
+  {
+   "title": "AI Detectors Can't Prove You Used AI. Here's the Math",
+   "channel": "Gaurav Tiwari",
+   "views": 153,
+   "published": "3d ago",
+   "age_days": 3,
+   "length": "2:49",
+   "id": "RyXwxstSNL8",
+   "views_per_day": 51
+  },
+  {
+   "title": "How to Bypass AI Text on Pangram AI Detection Tool \u2014 Ethically",
+   "channel": "The Research Vault",
+   "views": 10330,
+   "published": "1y ago",
+   "age_days": 365,
+   "length": "6:53",
+   "id": "nPcnQznHctE",
+   "views_per_day": 28
+  },
+  {
+   "title": "Everyone Says AI Detectors Don't Work. So I Tested One.",
+   "channel": "The Novelist Studio",
+   "views": 6472,
+   "published": "2w ago",
+   "age_days": 14,
+   "length": "6:21",
+   "id": "lXw1wNNsT2E",
+   "views_per_day": 462
+  },
+  {
+   "title": "How I Humanize AI Generated Content With Rephrasy (Perfectly)",
+   "channel": "Akanne Tech",
+   "views": 687,
+   "published": "4mo ago",
+   "age_days": 121.6,
+   "length": "4:42",
+   "id": "kCLFKNBxpSo",
+   "views_per_day": 6
+  },
+  {
+   "title": "Can Pangram Accurately Detect AI?",
+   "channel": "W.P. Ogilvie",
+   "views": 4792,
+   "published": "4mo ago",
+   "age_days": 121.6,
+   "length": "20:35",
+   "id": "jJnkPU2O_Ts",
+   "views_per_day": 39
+  },
+  {
+   "title": "What Is the Best AI Humanizer? Testing StealthGPT Super vs Pangram",
+   "channel": "Zoetry AI",
+   "views": 23926,
+   "published": "1mo ago",
+   "age_days": 30.4,
+   "length": "5:43",
+   "id": "rL4WXsE-ck8",
+   "views_per_day": 787
+  },
+  {
+   "title": "I Tested If AI Text Can Pass Pangram \u2014 Here's What Happened",
+   "channel": "Patrick Gerard",
+   "views": 2881,
+   "published": "3mo ago",
+   "age_days": 91.2,
+   "length": "3:43",
+   "id": "qI2VdAaJAe0",
+   "views_per_day": 32
+  },
+  {
+   "title": "I Tested Pangram AI: The Best AI Detection Tool Yet?",
+   "channel": "The Nerdy Novelist",
+   "views": 17083,
+   "published": "6mo ago",
+   "age_days": 182.4,
+   "length": "10:15",
+   "id": "YoZ5aXKxiDM",
+   "views_per_day": 94
+  },
+  {
+   "title": "StealthGPT Review: AI Humanizer Tested on GPTZero & Pangram \u2014 Does It Really Work?",
+   "channel": "Useful Things",
+   "views": 4588,
+   "published": "2w ago",
+   "age_days": 14,
+   "length": "6:13",
+   "id": "ERPlprCKOWw",
+   "views_per_day": 328
+  },
+  {
+   "title": "AI Detection Is Destroying Writers",
+   "channel": "Writing Theory",
+   "views": 45054,
+   "published": "4mo ago",
+   "age_days": 121.6,
+   "length": "18:13",
+   "id": "x3f44jarlE8",
+   "views_per_day": 371
+  },
+  {
+   "title": "Publishers And Agents Just Got Caught Using AI Detectors... Again (The Pangram Incident Explained)",
+   "channel": "Vee Dries",
+   "views": 34485,
+   "published": "3w ago",
+   "age_days": 21,
+   "length": "19:42",
+   "id": "We01Y0I_Rrk",
+   "views_per_day": 1642
+  }
+ ]
+}

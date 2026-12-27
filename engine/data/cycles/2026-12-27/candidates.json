@@ -1,0 +1,1806 @@
+[
+ {
+  "topic": "ChatGPT sound generation (23-24 Dec): type a sound and it makes sound effects, ambience, instrumental music and synthetic speech, timed to moments in your clip; tweak with follow-ups (louder, later); on every paid plan from Go ($8/mo US) up, web + desktop only, Work mode with higher reasoning; catch: no songs/singing/lyrics, no artist styles, no voice cloning, can't edit your own audio; free plan excluded",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "new (rolling out from 24 Dec), early tutorials 2 days old",
+  "scores": {
+   "audienceDemand": 80,
+   "contentGap": 70,
+   "trendMomentum": 84,
+   "retentionPotential": 76,
+   "commentPotential": 72,
+   "sharePotential": 70,
+   "visualPotential": 86,
+   "timingAdvantage": 80
+  },
+  "score_reasons": "Demand: comp 'chatgpt sound generation' Paul J Lipsky 168.7k in 2 d, Busy Works Beats 58k in 2 d, 'chatgpt sound effects' xQc 189.7k (2 wk, testing AI SFX); autocomplete 'ai free' -> 'ai free ambience', 'ai free background music', 'ai free beat' (creators look for free sound). Gap: 12 videos <14 d but median 131 views; the hits are long tutorials/hype - no short explainer of who gets it (Go $8, not free), web/desktop + Work mode only and what it refuses. Momentum: OpenAI launch 23-24 Dec, covered by TNW, Neowin, Android Headlines, Arageek, Data Studios. Retention: 3 concrete beats + a catch. Comments: 'what sound would you make first?'. Save: how-to steps. Share: creator friends who edit TikToks. Visual: a physical mixing desk whose channels light up/move as sounds are generated. Timing: holiday editing season (recaps).",
+  "sources": [
+   {
+    "url": "https://neowin.net/news/openai-brings-sound-generation-to-chatgpt-and-codex-for-all-paid-users",
+    "outlet": "Neowin",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 3,
+    "note": "all paid plans incl. Go; web+desktop; Work with higher reasoning, not Instant; no API; set when sounds play, adjust with follow-ups (F1 example); no songs/lyrics/singing, no artist style, no voice cloning, no audio input"
+   },
+   {
+    "url": "https://www.androidheadlines.com/2026/12/chatgpt-codex-sound-generation-paid-plans.html",
+    "outlet": "Android Headlines",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 3,
+    "note": "Go/Plus/Pro/Business/Enterprise/Edu, free excluded; no published limits/length; SynthID watermark; same can't-do list"
+   },
+   {
+    "url": "https://thenextweb.com/news/openai-chatgpt-codex-sound-generation-effects",
+    "outlet": "The Next Web",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 3,
+    "note": "paid from Go up; Work + higher reasoning; web/desktop; time to a moment (thunder after lightning); no songs with vocals, no style copy, no voice clone, can't edit uploaded audio; SynthID"
+   },
+   {
+    "url": "https://www.arageek.com/en/chatgpt-and-codex-can-now-turn-written-prompts-into-layered-stereo-sound",
+    "outlet": "Arageek",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 3,
+    "note": "usage limits from existing plan allowances, no separate add-on; follow-up fixes volume/timing; rain/creaking door examples"
+   },
+   {
+    "url": "https://www.datastudios.org/post/chatgpt-codex-sound-generation-paid-plans-go-plus-pro-synthid",
+    "outlet": "Data Studios",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 4,
+    "note": "Sound System Card 23 Dec; on by default for eligible users; limits not published"
+   },
+   {
+    "url": "https://www.macrumors.com/2026/01/16/chatgpt-go-now-available-worldwide/",
+    "outlet": "MacRumors",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 345,
+    "note": "Go = $8/month in US"
+   },
+   {
+    "url": "https://www.neowin.net/news/chatgpt-go-goes-global-affordable-ai-access-for-8month/",
+    "outlet": "Neowin",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 345,
+    "note": "Go $8/month"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=chatgpt+sound+generation",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "12 <14d, median 131, max 168.7k (2 d, long tutorial)"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=chatgpt+sound+effects",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "9 <14d, xQc 189.7k"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=ai+sound+effects+generator",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "0 <14d; ElevenLabs SFX 15.6M (1 y)"
+   },
+   {
+    "url": "suggestqueries.google.com (ds=yt) seed=ai free",
+    "outlet": "YouTube autocomplete",
+    "type": "youtube_autocomplete",
+    "reliability": "medium",
+    "age_days": 0,
+    "note": "'ai free ambience', 'ai free background music', 'ai free beat'"
+   }
+  ],
+  "risks": {
+   "saturation": 35,
+   "declining_interest": 15,
+   "factual_uncertainty": 10,
+   "production_complexity": 40,
+   "asset_availability": 35,
+   "copyright": 10,
+   "misleading": 20,
+   "short_lifespan": 35,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "\"ChatGPT can make the sound effects for your videos now\"",
+   "watch": "see what $8 gets you vs free",
+   "comment": "what sound would you make first / is $8 worth it",
+   "save": "how-to + limits list",
+   "share": "send to the friend who edits TikToks"
+  },
+  "visual_concept": "walnut 3-channel mixing desk: faders rise when ChatGPT makes each sound; laptop shows a clip timeline with sound markers",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": true,
+  "used_before": false,
+  "content_gap": "no Short explains plan/limits/refusals; top results long-form",
+  "unmet_demand_evidence": "168.7k in 2 d; xQc 189.7k; free-sound autocomplete",
+  "competitor_performance": "12 videos <14d, median 131"
+ },
+ {
+  "topic": "Windows 11 Paint + Notepad AI now needs a Microsoft account + Microsoft 365 subscription (Image Creator, Write/Rewrite/Summarize); Generative Erase + Remove background stay free; Copilot+ PCs run Notepad tools locally",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "reported 22-24 Dec",
+  "scores": {
+   "audienceDemand": 52,
+   "contentGap": 82,
+   "trendMomentum": 50,
+   "retentionPotential": 62,
+   "commentPotential": 66,
+   "sharePotential": 58,
+   "visualPotential": 72,
+   "timingAdvantage": 55
+  },
+  "score_reasons": "Demand: 'microsoft paint ai' max 236 views <14 d, 'windows 11 ai paywall' -> debloat videos 56k (2 d) - interest in removing AI, not this change. Gap: almost no videos. Momentum: Windows Latest 22/24 Dec + Tom's Hardware (via Rio Rundown) 26 Dec. Students use Windows daily, but Paint AI use is niche.",
+  "sources": [
+   {
+    "url": "https://www.windowslatest.com/2026/12/22/paint-and-notepad-have-been-account-free-since-windows-1-0-but-windows-11-now-wants-a-microsoft-account-before-you-can-use-their-ai-tools/",
+    "outlet": "Windows Latest",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 5,
+    "note": "Image Creator: account + M365 sub; Erase/Remove bg free; Notepad writing tools sub; Copilot+ local"
+   },
+   {
+    "url": "https://riorundown.substack.com/p/ai-news-dec-26-2026-ai-products-security",
+    "outlet": "Rio Rundown (Tom's Hardware)",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 1,
+    "note": "M365 from $9.99/mo; 60 tokens/month no rollover (only this source)"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=microsoft+paint+ai",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "2 <14d max 236"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=windows+11+ai+paywall",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "debloat 56k"
+   }
+  ],
+  "risks": {
+   "saturation": 10,
+   "declining_interest": 40,
+   "factual_uncertainty": 30,
+   "production_complexity": 30,
+   "asset_availability": 30,
+   "copyright": 5,
+   "misleading": 25,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "\"Paint now wants a subscription?\"",
+   "watch": "what stays free",
+   "comment": "do you even use Paint AI",
+   "save": "workaround to hide it",
+   "share": "Windows friends"
+  },
+  "visual_concept": "old-school Paint canvas on a laptop, brush/eraser props",
+  "publishing_window": "today-3 days",
+  "production_complexity": 30,
+  "facts_verified_2plus": true,
+  "used_before": false,
+  "content_gap": "near empty",
+  "unmet_demand_evidence": "low-moderate",
+  "competitor_performance": "2 videos <14d max 236"
+ },
+ {
+  "topic": "Gemini Helium replaces Hydrogen (18 Dec): free users get it only via Auto, AI Plus can pick it + thinking level; 40% fewer output tokens; limits drain faster on bigger models",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "rolling out since 18 Dec",
+  "scores": {
+   "audienceDemand": 72,
+   "contentGap": 35,
+   "trendMomentum": 62,
+   "retentionPotential": 55,
+   "commentPotential": 55,
+   "sharePotential": 50,
+   "visualPotential": 55,
+   "timingAdvantage": 50
+  },
+  "score_reasons": "Demand: 'gemini helium' 19 videos <14 d, AI Revolution 248k (6 d), 'gemini free model' Jeff Su 1.05M (2 wk). Gap: already covered by many mid-size channels; free-user angle exists (Paul Lipsky 'Gemini's free agent' 413k). Momentum flattening after 9 days.",
+  "sources": [
+   {
+    "url": "https://www.notebookcheck.net/Gemini-Helium-replaces-Hydrogen-What-free-and-AI-Plus-users-get.1483508.0.html",
+    "outlet": "Notebookcheck",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 8,
+    "note": ""
+   },
+   {
+    "url": "https://www.androidheadlines.com/2026/12/google-launches-gemini-helium-replaces-hydrogen.html",
+    "outlet": "Android Headlines",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 9,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=gemini+helium",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "19 <14d max 248k"
+   }
+  ],
+  "risks": {
+   "saturation": 65,
+   "declining_interest": 40,
+   "factual_uncertainty": 20,
+   "production_complexity": 40,
+   "asset_availability": 40,
+   "copyright": 5,
+   "misleading": 25,
+   "short_lifespan": 50,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": true,
+  "used_before": false,
+  "content_gap": "low-medium",
+  "unmet_demand_evidence": "248k/1.05M",
+  "competitor_performance": "19 videos <14d"
+ },
+ {
+  "topic": "Defilade: AI-assisted solo-dev RTS topped Steam sellers at launch (15 Dec) despite AI disclosure; 16k peak players; AI for some text/buildings/FX, humans for models/voices/music",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "12 days old",
+  "scores": {
+   "audienceDemand": 86,
+   "contentGap": 25,
+   "trendMomentum": 55,
+   "retentionPotential": 70,
+   "commentPotential": 82,
+   "sharePotential": 70,
+   "visualPotential": 65,
+   "timingAdvantage": 40
+  },
+  "score_reasons": "Demand: Asmongold 2.17M/1.21M/2.30M on AI Steam games (5-13 d). Gap: saturated by big gaming channels. Facts: rank (#1 vs #3 vs #5 non-F2P) and price ($18 vs $19) and reviews (Very Positive vs 79%) disagree across sources.",
+  "sources": [
+   {
+    "url": "https://9to5windows.com/defilade-ai-disclosure-cant-hold-back-streams-top-seller/",
+    "outlet": "9to5Windows",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 10,
+    "note": "#1 best sellers, $18, Very Positive"
+   },
+   {
+    "url": "https://pro-gamer.gg/defilade-steam-top-sellers-ai/",
+    "outlet": "Pro-Gamer",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 11,
+    "note": "#5 overall / #1 paid, $19, 79%"
+   },
+   {
+    "url": "https://fourweekmba.com/ai-assisted-rts-defilade-hits-no-3-on-steam-15868-players/",
+    "outlet": "FourWeekMBA",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 12,
+    "note": "#3, $19"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=steam+ai+games",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "9 <14d, 4 >100k, Asmongold 2.3M"
+   }
+  ],
+  "risks": {
+   "saturation": 80,
+   "declining_interest": 45,
+   "factual_uncertainty": 50,
+   "production_complexity": 45,
+   "asset_availability": 40,
+   "copyright": 15,
+   "misleading": 30,
+   "short_lifespan": 45,
+   "celebrity_dependence": 20
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 45,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "low",
+  "unmet_demand_evidence": "2.3M",
+  "competitor_performance": "saturated"
+ },
+ {
+  "topic": "Pangram 4.2 AI-text detector (23 Dec): claims fewer misses on GPT-6.3 Astra (7.1% -> 2.2%) and <1 in 10,000 false positives; independent 2025 test found ~2% for older model",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "new (23-24 Dec)",
+  "scores": {
+   "audienceDemand": 58,
+   "contentGap": 68,
+   "trendMomentum": 45,
+   "retentionPotential": 60,
+   "commentPotential": 70,
+   "sharePotential": 58,
+   "visualPotential": 50,
+   "timingAdvantage": 55
+  },
+  "score_reasons": "Demand: autocomplete 'ai detector false positive', 'ai detector bypass', 'ai detectors don't work'; 'ai detector' best video 30k <14 d. Gap: 'pangram ai detector' max 6.5k <14 d. But all accuracy numbers are company-reported; risk of implying detectors are reliable.",
+  "sources": [
+   {
+    "url": "https://siliconangle.com/2026/12/24/ai-generated-text-detector-pangram-releases-improved-system-to-catch-newest-frontier-models/",
+    "outlet": "SiliconANGLE",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 3,
+    "note": ""
+   },
+   {
+    "url": "https://www.pangram.com/research/model-card/pangram-4-2",
+    "outlet": "Pangram (company)",
+    "type": "news",
+    "reliability": "low",
+    "age_days": 4,
+    "note": "self-reported"
+   },
+   {
+    "url": "https://riorundown.substack.com/p/ai-news-dec-26-2026-ai-products-security",
+    "outlet": "Rio Rundown (FourWeekMBA)",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 1,
+    "note": "23% missed on legal opinions"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=pangram+ai+detector",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "7 <14d max 6.5k"
+   },
+   {
+    "url": "suggestqueries.google.com (ds=yt) seed=ai detector",
+    "outlet": "YouTube autocomplete",
+    "type": "youtube_autocomplete",
+    "reliability": "medium",
+    "age_days": 0,
+    "note": "false positive / bypass / don't work"
+   }
+  ],
+  "risks": {
+   "saturation": 35,
+   "declining_interest": 35,
+   "factual_uncertainty": 60,
+   "production_complexity": 35,
+   "asset_availability": 35,
+   "copyright": 5,
+   "misleading": 55,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 35,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "medium-high",
+  "unmet_demand_evidence": "autocomplete + 30k",
+  "competitor_performance": "7 videos max 6.5k"
+ },
+ {
+  "topic": "Spotify plans AI remix/cover feature as $4-5 add-on (early 2027, unconfirmed); remixes can't be exported to TikTok/Reels",
+  "audience": "18-23",
+  "bucket": "experimental",
+  "trend_direction": "report 16 Dec",
+  "scores": {
+   "audienceDemand": 70,
+   "contentGap": 60,
+   "trendMomentum": 45,
+   "retentionPotential": 60,
+   "commentPotential": 70,
+   "sharePotential": 60,
+   "visualPotential": 60,
+   "timingAdvantage": 40
+  },
+  "score_reasons": "Price and date unconfirmed (Digital Trends says rumored); single detailed source.",
+  "sources": [
+   {
+    "url": "https://www.digitaltrends.com/home-theater/spotify-announced-ai-remix-feature-without-knowing-how-to-make-it-work/",
+    "outlet": "Digital Trends",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 11,
+    "note": ""
+   },
+   {
+    "url": "https://heise.de/-11303780",
+    "outlet": "heise",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 30,
+    "note": "AI remixes announced"
+   }
+  ],
+  "risks": {
+   "saturation": 40,
+   "declining_interest": 40,
+   "factual_uncertainty": 75,
+   "production_complexity": 40,
+   "asset_availability": 40,
+   "copyright": 30,
+   "misleading": 50,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "medium",
+  "unmet_demand_evidence": "autocomplete 'spotify ai cover'",
+  "competitor_performance": "-"
+ },
+ {
+  "topic": "OpenAI GPT-Ada (Voyager preview): AI builds editable 3D animations/worlds; only selected studios",
+  "audience": "18-23",
+  "bucket": "experimental",
+  "trend_direction": "previewed ~20-24 Dec",
+  "scores": {
+   "audienceDemand": 62,
+   "contentGap": 40,
+   "trendMomentum": 55,
+   "retentionPotential": 55,
+   "commentPotential": 50,
+   "sharePotential": 50,
+   "visualPotential": 80,
+   "timingAdvantage": 40
+  },
+  "score_reasons": "Not available to viewers; 'openai 3d animation' dominated by OpenAI's own 3.5M launch video and Higgsfield 860k.",
+  "sources": [
+   {
+    "url": "https://openai.com/index/animating-worlds/",
+    "outlet": "OpenAI",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 5,
+    "note": ""
+   },
+   {
+    "url": "https://www.technobezz.com/news/openai-previews-gpt-ada-editable-animation",
+    "outlet": "Technobezz",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 4,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=openai+3d+animation",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "12 <14d, 6 >100k"
+   }
+  ],
+  "risks": {
+   "saturation": 65,
+   "declining_interest": 40,
+   "factual_uncertainty": 30,
+   "production_complexity": 60,
+   "asset_availability": 40,
+   "copyright": 10,
+   "misleading": 30,
+   "short_lifespan": 50,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 60,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "low",
+  "unmet_demand_evidence": "high but saturated",
+  "competitor_performance": "-"
+ },
+ {
+  "topic": "Meta Muse Network (21 Dec): your Muse agent coordinates with friends' Muses; shareable Muse spaces",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "new",
+  "scores": {
+   "audienceDemand": 65,
+   "contentGap": 40,
+   "trendMomentum": 55,
+   "retentionPotential": 55,
+   "commentPotential": 60,
+   "sharePotential": 55,
+   "visualPotential": 60,
+   "timingAdvantage": 45
+  },
+  "score_reasons": "Unbox Therapy 'How much can Meta Muse do' 1.09M (12 d); 15 Muse videos <14 d. We covered Muse Interests (21 Dec) and Muse Video 2 (18 Dec) - Muse fatigue.",
+  "sources": [
+   {
+    "url": "https://campaignme.com/ai-platform-updates-you-need-to-know-from-december-2026/",
+    "outlet": "Campaign ME",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 3,
+    "note": ""
+   },
+   {
+    "url": "https://momenticmarketing.com/ai-updates?month=2026-12",
+    "outlet": "Momentic",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 6,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=meta+muse+network",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "15 <14d"
+   }
+  ],
+  "risks": {
+   "saturation": 55,
+   "declining_interest": 35,
+   "factual_uncertainty": 45,
+   "production_complexity": 45,
+   "asset_availability": 40,
+   "copyright": 10,
+   "misleading": 30,
+   "short_lifespan": 45,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 45,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "medium",
+  "unmet_demand_evidence": "1.09M",
+  "competitor_performance": "15 videos"
+ },
+ {
+  "topic": "ChatGPT merges Chat and Work into one thread with shared limits (Pro first)",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "rolling out ~Dec 20-26",
+  "scores": {
+   "audienceDemand": 48,
+   "contentGap": 55,
+   "trendMomentum": 50,
+   "retentionPotential": 45,
+   "commentPotential": 40,
+   "sharePotential": 35,
+   "visualPotential": 40,
+   "timingAdvantage": 45
+  },
+  "score_reasons": "Mostly paid Pro users at first; abstract UI change; low youth relevance.",
+  "sources": [
+   {
+    "url": "https://neowin.net/news/openai-merges-chat-and-work-into-a-single-chatgpt-experience",
+    "outlet": "Neowin",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 3,
+    "note": ""
+   },
+   {
+    "url": "https://cryptobriefing.com/openai-merges-chat-work-chatgpt-pro/",
+    "outlet": "Crypto Briefing",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 3,
+    "note": ""
+   }
+  ],
+  "risks": {
+   "saturation": 40,
+   "declining_interest": 40,
+   "factual_uncertainty": 40,
+   "production_complexity": 30,
+   "asset_availability": 30,
+   "copyright": 5,
+   "misleading": 30,
+   "short_lifespan": 50,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 30,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "medium",
+  "unmet_demand_evidence": "low",
+  "competitor_performance": "-"
+ },
+ {
+  "topic": "OpenAI explains how ChatGPT search ranks results using your memory/personal context",
+  "audience": "18-23",
+  "bucket": "experimental",
+  "trend_direction": "help article ~25 Dec",
+  "scores": {
+   "audienceDemand": 45,
+   "contentGap": 65,
+   "trendMomentum": 40,
+   "retentionPotential": 50,
+   "commentPotential": 55,
+   "sharePotential": 50,
+   "visualPotential": 45,
+   "timingAdvantage": 40
+  },
+  "score_reasons": "Low demand ('chatgpt search personalized' 7.3k SEO video); overlaps our 18 Dec ChatGPT memory video.",
+  "sources": [
+   {
+    "url": "https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization",
+    "outlet": "OpenAI Help",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 2,
+    "note": ""
+   },
+   {
+    "url": "https://seroundtable.com/openai-chatgpt-search-ranks-web-results-42844.html",
+    "outlet": "SE Roundtable",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 2,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=chatgpt+search+personalized",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "1 <14d 7.3k"
+   }
+  ],
+  "risks": {
+   "saturation": 30,
+   "declining_interest": 40,
+   "factual_uncertainty": 35,
+   "production_complexity": 35,
+   "asset_availability": 40,
+   "copyright": 5,
+   "misleading": 30,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 35,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "medium",
+  "unmet_demand_evidence": "low",
+  "competitor_performance": "-"
+ },
+ {
+  "topic": "AI job interviews: 42% of applicants did one in 12 months, 81% rejected without talking to a human (Greenhouse, UK/IE)",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "evergreen, report Nov",
+  "scores": {
+   "audienceDemand": 88,
+   "contentGap": 25,
+   "trendMomentum": 45,
+   "retentionPotential": 70,
+   "commentPotential": 80,
+   "sharePotential": 72,
+   "visualPotential": 55,
+   "timingAdvantage": 40
+  },
+  "score_reasons": "Huge demand (Graham Raabe 7.8M, Tyler vs AI 3.3M) but saturated; numbers are UK/Ireland and from Nov (single report).",
+  "sources": [
+   {
+    "url": "https://techradar.com/pro/neither-side-thinks-hiring-is-working-gen-z-job-seekers-are-rewriting-their-cvs-as-theyre-worried-about-sounding-like-ai-and-they-arent-alone",
+    "outlet": "TechRadar Pro",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 56,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=ai+job+interview",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "5 <14d, 7.8M top"
+   }
+  ],
+  "risks": {
+   "saturation": 85,
+   "declining_interest": 40,
+   "factual_uncertainty": 45,
+   "production_complexity": 40,
+   "asset_availability": 40,
+   "copyright": 5,
+   "misleading": 30,
+   "short_lifespan": 30,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "low",
+  "unmet_demand_evidence": "7.8M",
+  "competitor_performance": "saturated"
+ },
+ {
+  "topic": "Roblox Build: make a Roblox game by typing a prompt (US rollout, global planned) + backlash",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "Nov-Dec",
+  "scores": {
+   "audienceDemand": 85,
+   "contentGap": 30,
+   "trendMomentum": 50,
+   "retentionPotential": 70,
+   "commentPotential": 75,
+   "sharePotential": 65,
+   "visualPotential": 75,
+   "timingAdvantage": 45
+  },
+  "score_reasons": "Demand huge (SSundee 569k, FoltynPlays 403k <14 d) but saturated by Roblox creators; audience skews younger than 18-23.",
+  "sources": [
+   {
+    "url": "https://beebom.com/roblox-build-ai-tool-launches-in-the-us/",
+    "outlet": "Beebom",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 20,
+    "note": ""
+   },
+   {
+    "url": "https://www.dexerto.com/roblox/roblox-faces-backlash-over-ai-tool-that-lets-players-create-games-with-text-prompts-3435204/",
+    "outlet": "Dexerto",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 18,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=roblox+build+ai",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "18 <14d, 6 >100k (26 Dec)"
+   }
+  ],
+  "risks": {
+   "saturation": 85,
+   "declining_interest": 45,
+   "factual_uncertainty": 40,
+   "production_complexity": 50,
+   "asset_availability": 40,
+   "copyright": 20,
+   "misleading": 30,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 50,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "low",
+  "unmet_demand_evidence": "569k",
+  "competitor_performance": "saturated"
+ },
+ {
+  "topic": "Nearly 50% of new Steam games in 2026 openly disclosed AI use",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "report 3 Dec",
+  "scores": {
+   "audienceDemand": 62,
+   "contentGap": 40,
+   "trendMomentum": 35,
+   "retentionPotential": 55,
+   "commentPotential": 65,
+   "sharePotential": 55,
+   "visualPotential": 50,
+   "timingAdvantage": 35
+  },
+  "score_reasons": "24 days old; single-dataset stat; overlaps Defilade story.",
+  "sources": [
+   {
+    "url": "https://www.techpowerup.com/355452/nearly-50-of-all-new-steam-games-released-in-2026-openly-used-ai",
+    "outlet": "TechPowerUp",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 24,
+    "note": ""
+   },
+   {
+    "url": "https://dexerto.com/gaming/almost-half-of-all-new-steam-games-use-ai-now-3423933",
+    "outlet": "Dexerto",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 23,
+    "note": ""
+   }
+  ],
+  "risks": {
+   "saturation": 60,
+   "declining_interest": 55,
+   "factual_uncertainty": 40,
+   "production_complexity": 35,
+   "asset_availability": 35,
+   "copyright": 5,
+   "misleading": 30,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 35,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "medium",
+  "unmet_demand_evidence": "medium",
+  "competitor_performance": "-"
+ },
+ {
+  "topic": "Nvidia Nano Code2Video: open-source agents build editable 3D films in Blender",
+  "audience": "18-23",
+  "bucket": "experimental",
+  "trend_direction": "new 25-26 Dec",
+  "scores": {
+   "audienceDemand": 25,
+   "contentGap": 70,
+   "trendMomentum": 40,
+   "retentionPotential": 45,
+   "commentPotential": 35,
+   "sharePotential": 35,
+   "visualPotential": 75,
+   "timingAdvantage": 40
+  },
+  "score_reasons": "Developer tool; 'nvidia code2video' max 349 views - no demand from 18-23.",
+  "sources": [
+   {
+    "url": "https://ai.info/news/nvidia-nano-code2video-editable-3d-films",
+    "outlet": "ai.info",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 2,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=nvidia+code2video",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "9 <14d max 349"
+   }
+  ],
+  "risks": {
+   "saturation": 20,
+   "declining_interest": 40,
+   "factual_uncertainty": 40,
+   "production_complexity": 50,
+   "asset_availability": 40,
+   "copyright": 5,
+   "misleading": 30,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 50,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "high",
+  "unmet_demand_evidence": "none",
+  "competitor_performance": "-"
+ },
+ {
+  "topic": "ChatGPT dots on Apple Watch",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "17 Dec",
+  "scores": {
+   "audienceDemand": 60,
+   "contentGap": 30,
+   "trendMomentum": 40,
+   "retentionPotential": 45,
+   "commentPotential": 40,
+   "sharePotential": 40,
+   "visualPotential": 60,
+   "timingAdvantage": 35
+  },
+  "score_reasons": "OpenAI's own video 677k; dots covered twice by us (6 Dec); Apple Watch niche for 18-23.",
+  "sources": [
+   {
+    "url": "https://momenticmarketing.com/ai-updates?month=2026-12",
+    "outlet": "Momentic",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 10,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=chatgpt+apple+watch",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "OpenAI 677k"
+   }
+  ],
+  "risks": {
+   "saturation": 60,
+   "declining_interest": 50,
+   "factual_uncertainty": 30,
+   "production_complexity": 40,
+   "asset_availability": 40,
+   "copyright": 5,
+   "misleading": 30,
+   "short_lifespan": 45,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "low",
+  "unmet_demand_evidence": "677k",
+  "competitor_performance": "-"
+ },
+ {
+  "topic": "Claude saved logins (beta) - Claude signs in to sites during browser tasks",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "18 Dec",
+  "scores": {
+   "audienceDemand": 35,
+   "contentGap": 60,
+   "trendMomentum": 35,
+   "retentionPotential": 45,
+   "commentPotential": 50,
+   "sharePotential": 45,
+   "visualPotential": 45,
+   "timingAdvantage": 40
+  },
+  "score_reasons": "Low demand (max 65 views <14 d, 26 Dec cycle); already ranked #3 yesterday and passed.",
+  "sources": [
+   {
+    "url": "https://momenticmarketing.com/ai-updates?month=2026-12",
+    "outlet": "Momentic",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 9,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=claude+saved+logins",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "26 Dec: max 65"
+   }
+  ],
+  "risks": {
+   "saturation": 30,
+   "declining_interest": 40,
+   "factual_uncertainty": 35,
+   "production_complexity": 40,
+   "asset_availability": 40,
+   "copyright": 5,
+   "misleading": 30,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "high",
+  "unmet_demand_evidence": "low",
+  "competitor_performance": "-"
+ },
+ {
+  "topic": "Anghami x Gemini: 'Discover more with Gemini' after your end-of-year music recap",
+  "audience": "18-23",
+  "bucket": "experimental",
+  "trend_direction": "Dec",
+  "scores": {
+   "audienceDemand": 30,
+   "contentGap": 60,
+   "trendMomentum": 35,
+   "retentionPotential": 45,
+   "commentPotential": 40,
+   "sharePotential": 45,
+   "visualPotential": 55,
+   "timingAdvantage": 40
+  },
+  "score_reasons": "MENA-only music app; single source.",
+  "sources": [
+   {
+    "url": "https://campaignme.com/ai-platform-updates-you-need-to-know-from-december-2026/",
+    "outlet": "Campaign ME",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 3,
+    "note": ""
+   }
+  ],
+  "risks": {
+   "saturation": 20,
+   "declining_interest": 40,
+   "factual_uncertainty": 60,
+   "production_complexity": 40,
+   "asset_availability": 40,
+   "copyright": 10,
+   "misleading": 30,
+   "short_lifespan": 50,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "high",
+  "unmet_demand_evidence": "none",
+  "competitor_performance": "-"
+ },
+ {
+  "topic": "ChatGPT ads now sold in 44 countries via Aleph reseller (ads in free/Go ChatGPT)",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "Dec reseller deal; ads in 89 markets since Oct",
+  "scores": {
+   "audienceDemand": 55,
+   "contentGap": 40,
+   "trendMomentum": 35,
+   "retentionPotential": 50,
+   "commentPotential": 60,
+   "sharePotential": 50,
+   "visualPotential": 45,
+   "timingAdvantage": 35
+  },
+  "score_reasons": "Not new for users (ads live since Oct in 89 markets); 'chatgpt ads' videos are advertiser how-tos.",
+  "sources": [
+   {
+    "url": "https://campaignme.com/ai-platform-updates-you-need-to-know-from-december-2026/",
+    "outlet": "Campaign ME",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 3,
+    "note": ""
+   },
+   {
+    "url": "https://www.ghacks.net/2026/10/22/openai-expands-chatgpt-ads-to-26-more-countries-bringing-availability-to-89-markets/",
+    "outlet": "gHacks",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 66,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=chatgpt+ads",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "2 <14d max 9k"
+   }
+  ],
+  "risks": {
+   "saturation": 40,
+   "declining_interest": 50,
+   "factual_uncertainty": 40,
+   "production_complexity": 30,
+   "asset_availability": 40,
+   "copyright": 5,
+   "misleading": 40,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 30,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "medium",
+  "unmet_demand_evidence": "autocomplete 'chatgpt ads'",
+  "competitor_performance": "-"
+ },
+ {
+  "topic": "Microsoft 365 Personal holiday deal + AI credits: is the subscription worth it for students",
+  "audience": "18-23",
+  "bucket": "experimental",
+  "trend_direction": "holiday",
+  "scores": {
+   "audienceDemand": 40,
+   "contentGap": 50,
+   "trendMomentum": 30,
+   "retentionPotential": 40,
+   "commentPotential": 45,
+   "sharePotential": 40,
+   "visualPotential": 40,
+   "timingAdvantage": 40
+  },
+  "score_reasons": "Promo-like; prices vary by region; overlaps Paint/Notepad candidate.",
+  "sources": [
+   {
+    "url": "https://www.windowslatest.com/2026/12/22/paint-and-notepad-have-been-account-free-since-windows-1-0-but-windows-11-now-wants-a-microsoft-account-before-you-can-use-their-ai-tools/",
+    "outlet": "Windows Latest",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 5,
+    "note": "$99.99 -> $69.99 first year offer"
+   }
+  ],
+  "risks": {
+   "saturation": 40,
+   "declining_interest": 50,
+   "factual_uncertainty": 60,
+   "production_complexity": 30,
+   "asset_availability": 40,
+   "copyright": 5,
+   "misleading": 50,
+   "short_lifespan": 70,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 30,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "-",
+  "unmet_demand_evidence": "low",
+  "competitor_performance": "-"
+ },
+ {
+  "topic": "AI-made lawyer citations: FTX lawyer filed 5 wrong AI citations (Dec 18)",
+  "audience": "18-23",
+  "bucket": "experimental",
+  "trend_direction": "Dec 18-26",
+  "scores": {
+   "audienceDemand": 45,
+   "contentGap": 50,
+   "trendMomentum": 40,
+   "retentionPotential": 55,
+   "commentPotential": 55,
+   "sharePotential": 50,
+   "visualPotential": 40,
+   "timingAdvantage": 40
+  },
+  "score_reasons": "Classic 'check your AI sources' lesson for students, but story is about a lawyer; repeats earlier hallucination angles.",
+  "sources": [
+   {
+    "url": "https://riorundown.substack.com/p/ai-news-dec-26-2026-ai-products-security",
+    "outlet": "Rio Rundown (ETLegalWorld)",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 1,
+    "note": ""
+   }
+  ],
+  "risks": {
+   "saturation": 50,
+   "declining_interest": 40,
+   "factual_uncertainty": 50,
+   "production_complexity": 30,
+   "asset_availability": 40,
+   "copyright": 5,
+   "misleading": 30,
+   "short_lifespan": 40,
+   "celebrity_dependence": 20
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 30,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "-",
+  "unmet_demand_evidence": "-",
+  "competitor_performance": "-"
+ },
+ {
+  "topic": "New York data-center renewable law",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: policy/infrastructure",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "InclusionAI Ling-3.3-flash",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: developer model",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "India AI law consultation",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: policy",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "PaperCut AI-generated attacks",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: IT admin security",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Quesma backdoored Qwen model",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: developer security research",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "vLLM 0.36.0",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: developer infra",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "GMO PSYONIC hand Japan",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: robotics B2B",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Sakana AI NEDO pact",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: research/industry",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Muse Video 2 ad demo recirculates (404 Media)",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: overlaps 18 Dec Muse Video 2 video; single source",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Japan forum: AI agent shopping errors",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: policy white paper",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "BAAI BrainToken",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: research",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Actively AI ACT-1 sales model",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: enterprise",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Vercel adds GLM 5.4",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: developer",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Intel Open Image Denoise 3",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: developer",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Medical Tribune AI drug info",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: doctors only",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "China AI cloud market +123%",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: industry stat",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Trump AI chip bill / China rare earths",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: geopolitics",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "AMD vs Nvidia stock",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: stocks - excluded by audience rule",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "AMD Q3 results",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: finance",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Ampixa TTS in a QR code",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: curiosity, single source",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Amazon lets AI shopping assistants in (FT)",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: paywalled, unverifiable",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Nurses vs Palantir AI scheduling",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: workplace, not 18-23 tool",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "South Korea customs AI-assisted breach",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: breach, AI link unverified",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Debian Anacron backdoor",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: not AI",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Ukraine AI drafts traffic rulings",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: policy pilot, no start date",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "China national AI law review 28-31 Dec",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: policy, drafts undisclosed",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "UK tribunal AI guidance",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: legal niche",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "RSIBench",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: research benchmark",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Claude Code YouTube Shorts agent (TDS)",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: developer story",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "OpenAI agents virtual wedding / EIM-1",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: screened 26 Dec: saturated",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "RSI-Galaxy (KlingAI)",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: research",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "AI pace-quitting researchers",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: industry",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "China data rules for AI training",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: policy, Q1 2027",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "3DGameAgentBench",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: research",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Google AI Mode restaurant booking UAE",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: UAE only",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "ArabyAds ChatGPT ads partner",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: advertiser B2B",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Snap Winter Village AR shopping",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: luxury brand promo, not AI news",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "ChatGPT for Marketing / Financial Services plugins",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: business",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Claude file transfers to apps",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: minor",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "ChatGPT Wrapped 2026",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: autocomplete only - no verified official feature found",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Science study: chatbots drop safe answers",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: used 26 Dec slot 1",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Meta glasses banned in Netherlands",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: used 26 Dec slot 2",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Discord messages on Google",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: used 25 Dec",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Snapchat Camera Roll understanding",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: used 25 Dec",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Gemini Agent free",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: used 15 Dec",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "ChatGPT Skydive",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: used 16 Dec",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Google Lyria 4",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: used 17 Dec - also sound topic; different product",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Instagram AI label rule",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: used 22 Dec",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ }
+]

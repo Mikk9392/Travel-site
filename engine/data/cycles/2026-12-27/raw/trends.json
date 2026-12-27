@@ -1,0 +1,58 @@
+{
+ "source": "google_trends_rss",
+ "geo": "US",
+ "fetched_at": "2026-12-27T01:23:00+00:00",
+ "reliability": "high for relative daily interest; general audience, not niche",
+ "items": [
+  {
+   "query": "pacers vs utah jazz",
+   "traffic": "5000+",
+   "date": "Sat, 26 Dec 2026 17:10:00 -0800"
+  },
+  {
+   "query": "tj hockenson",
+   "traffic": "1000+",
+   "date": "Sat, 26 Dec 2026 17:10:00 -0800"
+  },
+  {
+   "query": "david bailey",
+   "traffic": "2000+",
+   "date": "Sat, 26 Dec 2026 17:10:00 -0800"
+  },
+  {
+   "query": "dan quinn",
+   "traffic": "500+",
+   "date": "Sat, 26 Dec 2026 17:10:00 -0800"
+  },
+  {
+   "query": "jalen green",
+   "traffic": "500+",
+   "date": "Sat, 26 Dec 2026 17:10:00 -0800"
+  },
+  {
+   "query": "amy poehler",
+   "traffic": "200+",
+   "date": "Sat, 26 Dec 2026 17:10:00 -0800"
+  },
+  {
+   "query": "justin jefferson",
+   "traffic": "2000+",
+   "date": "Sat, 26 Dec 2026 17:00:00 -0800"
+  },
+  {
+   "query": "jason kelce",
+   "traffic": "1000+",
+   "date": "Sat, 26 Dec 2026 17:00:00 -0800"
+  },
+  {
+   "query": "tina fey",
+   "traffic": "500+",
+   "date": "Sat, 26 Dec 2026 17:00:00 -0800"
+  },
+  {
+   "query": "kyler murray",
+   "traffic": "500+",
+   "date": "Sat, 26 Dec 2026 17:00:00 -0800"
+  }
+ ]
+}
