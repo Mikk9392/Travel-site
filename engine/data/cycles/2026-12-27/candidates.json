@@ -127,7 +127,7 @@
   "publishing_window": "today-3 days",
   "production_complexity": 40,
   "facts_verified_2plus": true,
-  "used_before": false,
+  "used_before": true,
   "content_gap": "no Short explains plan/limits/refusals; top results long-form",
   "unmet_demand_evidence": "168.7k in 2 d; xQc 189.7k; free-sound autocomplete",
   "competitor_performance": "12 videos <14d, median 131"
@@ -180,6 +180,30 @@
     "reliability": "high",
     "age_days": 0,
     "note": "debloat 56k"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=windows+paint+ai+subscription",
+    "outlet": "YouTube search (comp.py, slot 2 refresh)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "6 <14d, max 811, none explain the paywall"
+   },
+   {
+    "url": "https://chipdispatch.com/articles/9-99-a-month-microsoft-puts-notepad-and-paint-ai-behind-microsoft-365",
+    "outlet": "Chip Dispatch (Windows Latest + Tom's Hardware)",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 2,
+    "note": "Personal $9.99/mo, Family $12.99, 60 credits/mo no rollover, 1 credit per image"
+   },
+   {
+    "url": "https://windowsforum.com/news/windows-11-paint-and-notepad-ai-free-tools-credits-and-subscription-limits.458031/",
+    "outlet": "WindowsForum (Windows Latest test)",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 1,
+    "note": "Image Creator 'Subscription required'; Erase/Remove bg free; 60 credits Personal/Family; AI can be turned off"
    }
   ],
   "risks": {
