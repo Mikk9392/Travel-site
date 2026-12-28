@@ -1,0 +1,23 @@
+# Brief – 2026-12-28 (slot 1, 15:00 Vietnam)
+Cycle: 68 discovered (48 screened out with reasons in candidates.json), 20 scored, 7 eligible. Ranking in report.md / ranked.json.
+Sources unavailable today: TikTok/Instagram search (vidIQ credits), Reddit (blocked), Google Trends Explore (no API). Google Trends RSS (US) had no AI items. No search volumes are invented – demand evidence = YouTube search (comp.py) + YouTube autocomplete.
+Portfolio last 10 videos: 7 validated / 3 emerging / 0 experimental → a validated pick keeps ~70 %.
+
+## Top 3 concepts
+1. **AI-written CVs push hiring back to the pre-internet era** (78.9 / conf 90 / validated) – MIT "Adversarial Hiring" working paper (Bloomberg 17 Dec): 40 % of new LinkedIn text AI-written, online applications 72 % → 59 % of hires, employers lean on referrals + credentials; twist Greenhouse: 9 in 10 US employers think they rejected real candidates. Gap: 'ai resume hiring' only 1 video in 14 d (Damon Cassidy 2.33M in 11 d), 'linkedin ai written' / 'ai cover letter employers' near empty. **PICK.**
+2. **Over half of new Steam games disclose AI** (67.3 / conf 60) – Asmongold AI-game videos 2.17M/1.24M; but the stat is 4 weeks old and the 53 % (Nov, SteamDB via Notebookcheck) vs "nearly 50 % of 2026" (TechPowerUp) numbers differ → needs a SteamDB check before use.
+3. **Paradox makes gen-AI mandatory for staff** (64.9 / conf 82 / emerging) – JumboPixel 67.8k in 17 h; studio-workplace story, strategy fans skew older. Good slot-2 option (does not overlap the pick).
+(Claude widgets 62.1 eligible but saturated: Claude's own ad 2.23M + 20 videos in 14 d, and 3rd Claude topic this week.)
+
+## Full brief – pick
+- **Title:** Your AI-written CV might be why nobody calls back #shorts
+- **3 true hooks:** (a) "Your AI-written CV might be the reason nobody calls you back." (b) "AI was supposed to make job hunting easier. It's doing the opposite." (c) "Forty percent of new LinkedIn text is now written by AI. Employers noticed."
+- **Core audience question:** Is using AI on my CV hurting my chances of getting a first job?
+- **Voice-over:** Your AI-written CV might be the reason nobody calls you back. / A new MIT paper looked at almost ten thousand companies. / One: about forty percent of new LinkedIn profile text is now written by AI. / Two: online applications went from seventy-two percent of hires, to fifty-nine. / Three: employers trust referrals and credentials instead. Hiring like before the internet. / The twist? Nine in ten US employers think they rejected real people, because the application looked like AI. / My take? Let AI check your CV. Just make sure it still sounds like you. / Which surprised you most? Comment one, two, or three.
+- **Connecting element:** ONE printed CV sheet: multiplies into identical copies → its lines get amber "AI-written" highlights (laptop profile in sync) → copies fall into a walnut "HIRED VIA ONLINE APPLICATION" tray whose stack sinks 72 → 59 → a cream "Referred by Sam" card slides from the phone and is clipped onto it → a rubber stamp presses "LOOKS AI · REJECTED" on the real CV → hero shot CV + referral card.
+- **Storyboard / camera:** A macro on the CV, copies fan out (0-3.4 s) → B pull back, room + wall lettering "Hired?" (3.4-6.6) → C laptop + CV highlights + glass card "40 % · AI-written" → D tray macro, stack sinks, brass plate 72 % → 59 % → E phone chat + referral card + diploma-style "credentials" → F stamp drops on CV + glass card "9 in 10 US employers" → My take wide shot → hero CV + card, CTA, fade @ainewsyoumissed. One continuous camera, 2-4 s moves.
+- **Sound:** warm piano/pad; paper rustle on copies, soft thud as stack sinks, ticks on plate numbers, message pop, clip click, stamp thump, whooshes on camera moves.
+- **Retention:** number every 4-5 s, twist hits the viewer's own CV, CTA loops to the 3 numbers.
+- **Discussion prompt:** "Which surprised you most? Comment 1, 2 or 3." (caption also asks: do you use AI on your CV?)
+- **Caption:** hook, 1-3 with numbers + sources, twist, my take, CTA, "Sources: MIT working paper 'Adversarial Hiring' (Ramani & Zhang) via Bloomberg/MIT News, Crypto Briefing, Stealth Agents; Greenhouse 2026 Future of Hiring report. Working paper, not yet peer reviewed. Not sponsored." + "Visuals: 3D animation. Voice: AI-generated."
+- **Risks:** working paper (say so in caption); 72 → 59 % comes from Glassdoor data cited in the paper (2 sources: Crypto Briefing, Stealth Agents); Greenhouse 90 % is "believe", US employers (n=568) – say "think"; the CV/profile/chat on screen are examples (fictional name), no LinkedIn logo – generic "Career profile" in blue tones; dropped: Google/L'Oréal in-person interviews (only Bloomberg), "17.5 % wage-prediction" (1 source).

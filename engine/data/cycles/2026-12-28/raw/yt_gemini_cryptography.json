@@ -1,0 +1,209 @@
+{
+ "source": "youtube_search",
+ "query": "gemini cryptography",
+ "url": "https://www.youtube.com/results?search_query=gemini%20cryptography",
+ "fetched_at": "2026-12-28T01:26:22+00:00",
+ "reliability": "high (platform data, public counts)",
+ "results": [
+  {
+   "title": "Gemini Titanium - When Malware Warns You",
+   "channel": "Security Now",
+   "views": 21590,
+   "published": "4d ago",
+   "age_days": 4,
+   "length": "2:38:55",
+   "id": "xgL2Djphk3M",
+   "views_per_day": 5398
+  },
+  {
+   "title": "Google Gemini Blocks AI Cryptography Hacks",
+   "channel": "TechSnack Daily",
+   "views": null,
+   "published": "3h ago",
+   "age_days": 0.12,
+   "length": "5:10",
+   "id": "fubDWKh0_gY",
+   "views_per_day": null
+  },
+  {
+   "title": "Google Just Banned Gemini From Breaking the Internet's Encryption",
+   "channel": "The AI Signal",
+   "views": null,
+   "published": "1h ago",
+   "age_days": 0.04,
+   "length": "7:04",
+   "id": "fEx_m5Ayznk",
+   "views_per_day": null
+  },
+  {
+   "title": "How to Use Gemini for Automated Crypto Trading (Full Guide)",
+   "channel": "Fred Opus",
+   "views": 6228,
+   "published": "4w ago",
+   "age_days": 28,
+   "length": "4:29",
+   "id": "WNLh6Apm_f8",
+   "views_per_day": 222
+  },
+  {
+   "title": "How to Trade Crypto with Gemini AI \u2013 Full Setup",
+   "channel": "Josh Web3",
+   "views": 6780,
+   "published": "2mo ago",
+   "age_days": 60.8,
+   "length": "4:30",
+   "id": "Aia0mTnNKkQ",
+   "views_per_day": 112
+  },
+  {
+   "title": "Small LLMs Beat Big Ones? Gemini 4 Neon and LLMs Go Encrypted",
+   "channel": "Tublian",
+   "views": 85,
+   "published": "Streamed 3w ago",
+   "age_days": 21,
+   "length": "52:12",
+   "id": "lowuaEG5lh4",
+   "views_per_day": 4
+  },
+  {
+   "title": "Introducing Gemini Titanium, a new cybersecurity model for defenders",
+   "channel": "Google for Developers",
+   "views": 13339,
+   "published": "6d ago",
+   "age_days": 6,
+   "length": "32:24",
+   "id": "OPCnNlEWd3o",
+   "views_per_day": 2223
+  },
+  {
+   "title": "Google Adds Gemini Encryption Safeguards \u2014 What It Means for Your Online Security",
+   "channel": "US Gazette",
+   "views": null,
+   "published": "1h ago",
+   "age_days": 0.04,
+   "length": "2:50",
+   "id": "WFyh-ESgMZs",
+   "views_per_day": null
+  },
+  {
+   "title": "Gemini Review (2026) Is Gemini Crypto Exchange REALLY Worth Your Money",
+   "channel": "Tutorly",
+   "views": 647,
+   "published": "5mo ago",
+   "age_days": 152.0,
+   "length": "4:17",
+   "id": "HlWaBbjyDJ8",
+   "views_per_day": 4
+  },
+  {
+   "title": "How to Run Gemini AI for Crypto Trading (From Activation to Withdrawal)",
+   "channel": "Fred Opus",
+   "views": 782,
+   "published": "3mo ago",
+   "age_days": 91.2,
+   "length": "4:01",
+   "id": "wULtuvGESWU",
+   "views_per_day": 9
+  },
+  {
+   "title": "How to Use Gemini for Crypto Trading Without Keeping a PC Running",
+   "channel": "Adrian Shaw",
+   "views": 2084,
+   "published": "11d ago",
+   "age_days": 11,
+   "length": "4:27",
+   "id": "3Ze8p07zcDw",
+   "views_per_day": 189
+  },
+  {
+   "title": "How to Set Up Gemini AI and Trade Crypto",
+   "channel": "Josh Web3",
+   "views": 10974,
+   "published": "3w ago",
+   "age_days": 21,
+   "length": "5:10",
+   "id": "NBUdEyVUC7k",
+   "views_per_day": 523
+  },
+  {
+   "title": "Google adds Gemini cryptography safeguards: What changed? #Shorts",
+   "channel": null,
+   "views": null,
+   "published": null,
+   "age_days": null,
+   "length": "short",
+   "id": "hg2LzXYjTpg",
+   "views_per_day": null
+  },
+  {
+   "title": "Google Blocks Gemini From Breaking Cryptography #Shorts",
+   "channel": null,
+   "views": null,
+   "published": null,
+   "age_days": null,
+   "length": "short",
+   "id": "gT469vcpVjQ",
+   "views_per_day": null
+  },
+  {
+   "title": "Gemini now refuses to help break encryption. 3 labs in 19 days",
+   "channel": null,
+   "views": null,
+   "published": null,
+   "age_days": null,
+   "length": "short",
+   "id": "EhjJPLrH3nA",
+   "views_per_day": null
+  },
+  {
+   "title": "Google Just Blocked Gemini From Breaking Encryption",
+   "channel": null,
+   "views": 6,
+   "published": null,
+   "age_days": null,
+   "length": "short",
+   "id": "67fI0eaOtis",
+   "views_per_day": null
+  },
+  {
+   "title": "Google Adds Safeguards to Stop Gemini Breaking Cryptography",
+   "channel": null,
+   "views": 23,
+   "published": null,
+   "age_days": null,
+   "length": "short",
+   "id": "NmbODP-QdxM",
+   "views_per_day": null
+  },
+  {
+   "title": "Google Gemini Encryption Block",
+   "channel": null,
+   "views": null,
+   "published": null,
+   "age_days": null,
+   "length": "short",
+   "id": "qay6W5t7aiI",
+   "views_per_day": null
+  },
+  {
+   "title": "Google Gemini cryptography guardrails explained | Dec 27 #Shorts",
+   "channel": null,
+   "views": null,
+   "published": null,
+   "age_days": null,
+   "length": "short",
+   "id": "xuWOqDzuTL8",
+   "views_per_day": null
+  },
+  {
+   "title": "Google Blocks Gemini From Breaking Encryption?! #Shorts",
+   "channel": null,
+   "views": 4,
+   "published": null,
+   "age_days": null,
+   "length": "short",
+   "id": "vZDI5wX06Nk",
+   "views_per_day": null
+  }
+ ]
+}

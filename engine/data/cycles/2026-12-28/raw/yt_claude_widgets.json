@@ -1,0 +1,209 @@
+{
+ "source": "youtube_search",
+ "query": "claude widgets",
+ "url": "https://www.youtube.com/results?search_query=claude%20widgets",
+ "fetched_at": "2026-12-28T01:25:57+00:00",
+ "reliability": "high (platform data, public counts)",
+ "results": [
+  {
+   "title": "Introducing widgets on iOS",
+   "channel": "Claude",
+   "views": 2234121,
+   "published": "13d ago",
+   "age_days": 13,
+   "length": "0:45",
+   "id": "Vyf_xvsn4Os",
+   "views_per_day": 171855
+  },
+  {
+   "title": "I Let Claude Build 6 iPhone Widgets. (Steal These Now)",
+   "channel": "Techsterio",
+   "views": 7415,
+   "published": "9d ago",
+   "age_days": 9,
+   "length": "6:45",
+   "id": "rmzx1hBXnoo",
+   "views_per_day": 824
+  },
+  {
+   "title": "People Are Using Claude Widgets For Wild Things Now",
+   "channel": "Create With AI",
+   "views": 7129,
+   "published": "7d ago",
+   "age_days": 7,
+   "length": "10:57",
+   "id": "SPuPYJ-NQDI",
+   "views_per_day": 1018
+  },
+  {
+   "title": "This Changes iPhone Widgets Forever",
+   "channel": "Stephen Robles",
+   "views": 49328,
+   "published": "8d ago",
+   "age_days": 8,
+   "length": "13:46",
+   "id": "mTAfq5VSvmM",
+   "views_per_day": 6166
+  },
+  {
+   "title": "New Claude Update is ABSURD!",
+   "channel": "Julian Goldie SEO",
+   "views": 7996,
+   "published": "1d ago",
+   "age_days": 1,
+   "length": "9:25",
+   "id": "3v6iogr3PZw",
+   "views_per_day": 7996
+  },
+  {
+   "title": "Claude Can Now Build Custom iPhone Widgets!",
+   "channel": "Jacob's QuickTips",
+   "views": 92710,
+   "published": "12d ago",
+   "age_days": 12,
+   "length": "3:33",
+   "id": "72TDOOnfHP0",
+   "views_per_day": 7726
+  },
+  {
+   "title": "Anthropic Just Dropped Claude Widgets (MASSIVE UPDATE)",
+   "channel": "Brock Mesarich | AI for Non Techies",
+   "views": 161078,
+   "published": "13d ago",
+   "age_days": 13,
+   "length": "6:52",
+   "id": "osHnBdnlpXY",
+   "views_per_day": 12391
+  },
+  {
+   "title": "Don't Try Claude Widgets Before Watching This",
+   "channel": "Zero To Mastery",
+   "views": 9232,
+   "published": "12d ago",
+   "age_days": 12,
+   "length": "7:38",
+   "id": "0wizZNsVAb8",
+   "views_per_day": 769
+  },
+  {
+   "title": "Claude Widgets Tutorial: 5 REAL iPhone Widgets I Built (10-Minute Guide)",
+   "channel": "Vika Taylor",
+   "views": 1100,
+   "published": "6d ago",
+   "age_days": 6,
+   "length": "10:08",
+   "id": "aL1v7ODSF-8",
+   "views_per_day": 183
+  },
+  {
+   "title": "Claude Widgets Are Here \u2014 Read The Fine Print First",
+   "channel": "Dan Kuda AI",
+   "views": 1137,
+   "published": "9d ago",
+   "age_days": 9,
+   "length": "3:47",
+   "id": "IOrkIHzvHoY",
+   "views_per_day": 126
+  },
+  {
+   "title": "Claude Opus 5.5 is INSANE for iOS Widget Design",
+   "channel": "Viktor Oddy",
+   "views": 15843,
+   "published": "12d ago",
+   "age_days": 12,
+   "length": "7:28",
+   "id": "laZymc5JT_I",
+   "views_per_day": 1320
+  },
+  {
+   "title": "I Tested the NEW Claude Widgets on My iPhone (and they're incredible)",
+   "channel": "Lorena Bordonaba - Inteligencia Artificial",
+   "views": 97111,
+   "published": "10d ago",
+   "age_days": 10,
+   "length": "10:08",
+   "id": "uxGV9e1RCJM",
+   "views_per_day": 9711
+  },
+  {
+   "title": "16 GENIUS Apps People Built With Claude",
+   "channel": "Shaz Mathew",
+   "views": 15861,
+   "published": "13d ago",
+   "age_days": 13,
+   "length": "20:41",
+   "id": "hraVyySxvzE",
+   "views_per_day": 1220
+  },
+  {
+   "title": "How to Build Custom Widgets With Claude for iOS and Android",
+   "channel": "Shrey - AI & Tech",
+   "views": 1462,
+   "published": "12d ago",
+   "age_days": 12,
+   "length": "9:26",
+   "id": "nsfeh-jeVOY",
+   "views_per_day": 122
+  },
+  {
+   "title": "Make ANY iPhone Widget You Want in Seconds",
+   "channel": "Olies Tech",
+   "views": 2492,
+   "published": "8d ago",
+   "age_days": 8,
+   "length": "3:29",
+   "id": "udJs8YdTmZ8",
+   "views_per_day": 312
+  },
+  {
+   "title": "Claude Now Builds Your Phone Widgets. Here's the Catch",
+   "channel": "JaySym_AI",
+   "views": 824,
+   "published": "11d ago",
+   "age_days": 11,
+   "length": "5:25",
+   "id": "ZXZ213fw4Bs",
+   "views_per_day": 75
+  },
+  {
+   "title": "Claude Widgets Just Dropped. Here's How I'm Using Them (Phone Widgets + Desktop Mini Apps)",
+   "channel": "Gen & Adri",
+   "views": 78,
+   "published": "10d ago",
+   "age_days": 10,
+   "length": "9:57",
+   "id": "kODfhVSw390",
+   "views_per_day": 8
+  },
+  {
+   "title": "Anthropic Just Dropped Claude Jarvis Mode! (Full Tutorial)",
+   "channel": "Samin Yasar",
+   "views": 66453,
+   "published": "11d ago",
+   "age_days": 11,
+   "length": "11:57",
+   "id": "khVE9QG67L4",
+   "views_per_day": 6041
+  },
+  {
+   "title": "Claude Widgets: Make Your Own iPhone Widget",
+   "channel": "AI, Unboxed with Oleh",
+   "views": 5649,
+   "published": "12d ago",
+   "age_days": 12,
+   "length": "5:41",
+   "id": "8qUv8n5Z96A",
+   "views_per_day": 471
+  },
+  {
+   "title": "Everything new in Claude this month",
+   "channel": "Claude",
+   "views": 304907,
+   "published": "8d ago",
+   "age_days": 8,
+   "length": "3:58",
+   "id": "KM40iaIkzPY",
+   "views_per_day": 38113
+  }
+ ]
+}

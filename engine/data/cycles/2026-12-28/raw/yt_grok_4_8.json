@@ -1,0 +1,209 @@
+{
+ "source": "youtube_search",
+ "query": "grok 4.8",
+ "url": "https://www.youtube.com/results?search_query=grok%204.8",
+ "fetched_at": "2026-12-28T01:26:06+00:00",
+ "reliability": "high (platform data, public counts)",
+ "results": [
+  {
+   "title": "Grok 4.8 Scores Are Out: Claude's Cheapest Setting Still Wins",
+   "channel": "AI ECO",
+   "views": 88,
+   "published": "9h ago",
+   "age_days": 0.38,
+   "length": "10:38",
+   "id": "su32BpxHaRk",
+   "views_per_day": 176
+  },
+  {
+   "title": "Grok 4.8 Is Coming \u2014 Elon Musk's Plan to Dominate AI",
+   "channel": "BitBiasedAI",
+   "views": 29352,
+   "published": "4d ago",
+   "age_days": 4,
+   "length": "15:09",
+   "id": "y8xWNdQ5Rss",
+   "views_per_day": 7338
+  },
+  {
+   "title": "Elon Musk Just Changed the Grok 4.8 Game - Here's Why",
+   "channel": "Max  creations ",
+   "views": 1287,
+   "published": "7d ago",
+   "age_days": 7,
+   "length": "16:04",
+   "id": "PhTyTnI5r3w",
+   "views_per_day": 184
+  },
+  {
+   "title": "Grok 4.8 Is Coming and It's NOT a Normal AI Model!",
+   "channel": "AI and Coffee",
+   "views": 383,
+   "published": "4h ago",
+   "age_days": 0.17,
+   "length": "13:40",
+   "id": "pccM0b1E5-8",
+   "views_per_day": 766
+  },
+  {
+   "title": "Why xAI Didn't Release Grok 4.8 Today: Dec 9 Leak & 2.5T Catch!",
+   "channel": "AI ECO",
+   "views": 376,
+   "published": "2w ago",
+   "age_days": 14,
+   "length": "11:30",
+   "id": "cXPZAR3f59s",
+   "views_per_day": 27
+  },
+  {
+   "title": "Wait\u2026 Elon's Next Grok Is Learning HOW Fast?",
+   "channel": "Brighter with Herbert",
+   "views": 150748,
+   "published": "7d ago",
+   "age_days": 7,
+   "length": "20:03",
+   "id": "yhd0Up8ntns",
+   "views_per_day": 21535
+  },
+  {
+   "title": "Musk Puts Grok 4.8 General Release One to Two Weeks Out as Grok Bot Adds Per-Tool Permissions",
+   "channel": "ZennTech",
+   "views": 132,
+   "published": "3w ago",
+   "age_days": 21,
+   "length": "0:11",
+   "id": "xnlJLZtFfxI",
+   "views_per_day": 6
+  },
+  {
+   "title": "Elon Musk's Grok 4.8 Changes Everything - Here's Why!",
+   "channel": "Evolving AI",
+   "views": 45929,
+   "published": "1mo ago",
+   "age_days": 30.4,
+   "length": "10:50",
+   "id": "JSkF1scZFHo",
+   "views_per_day": 1511
+  },
+  {
+   "title": "Elon Admitted Grok 4.8 Is NOT The Best AI (Then Revealed 3 Giant Models)",
+   "channel": "Launchpad Logic",
+   "views": 668,
+   "published": "4d ago",
+   "age_days": 4,
+   "length": "14:38",
+   "id": "eJwUCYnt_R4",
+   "views_per_day": 167
+  },
+  {
+   "title": "Elon Says Grok 4.8 Can't Beat Claude, But He's Playing Dead",
+   "channel": "StanForce Labs",
+   "views": 35758,
+   "published": "3w ago",
+   "age_days": 21,
+   "length": "10:52",
+   "id": "oSjxcE69O5k",
+   "views_per_day": 1703
+  },
+  {
+   "title": "NEW Grok Build Update Changes Everything!",
+   "channel": "Julian Goldie SEO",
+   "views": 9788,
+   "published": "4d ago",
+   "age_days": 4,
+   "length": "9:43",
+   "id": "tMzs7rgSi_U",
+   "views_per_day": 2447
+  },
+  {
+   "title": "Grok 4.8 Concept Launch Video",
+   "channel": "Editor Tron",
+   "views": 491,
+   "published": "3w ago",
+   "age_days": 21,
+   "length": "0:20",
+   "id": "nDVZ0gtbCUc",
+   "views_per_day": 23
+  },
+  {
+   "title": "Why Grok 4.8 Is Months Late (The Real Reason)",
+   "channel": "Tech Talk Made Easy",
+   "views": 166,
+   "published": "9d ago",
+   "age_days": 9,
+   "length": "6:28",
+   "id": "WUhoovRoLh4",
+   "views_per_day": 18
+  },
+  {
+   "title": "Grok 4.8, Looped 4.9 & 3.6T: Why Smaller AI Just Won",
+   "channel": "ApexTechRevolution",
+   "views": 199,
+   "published": "9d ago",
+   "age_days": 9,
+   "length": "11:01",
+   "id": "YpDF9v3Dzsk",
+   "views_per_day": 22
+  },
+  {
+   "title": "Grok 4.8 in 4 DAYS?! GPT-6.3 Spotted, MiniMax M4.1 & MORE! AI NEWS",
+   "channel": "Early Access AI",
+   "views": 1867,
+   "published": "3w ago",
+   "age_days": 21,
+   "length": "12:00",
+   "id": "ZPY1mo8Nu6o",
+   "views_per_day": 89
+  },
+  {
+   "title": "Elon Rebuilt Grok From Scratch in C and 4.8 Lands This Week",
+   "channel": "JaySym_AI",
+   "views": 763,
+   "published": "1mo ago",
+   "age_days": 30.4,
+   "length": "4:34",
+   "id": "R0-kqrkHTd4",
+   "views_per_day": 25
+  },
+  {
+   "title": "Elon Musk's Grok 4 8 Changes Everything   Here's Why!",
+   "channel": "Max  creations ",
+   "views": 6496,
+   "published": "13d ago",
+   "age_days": 13,
+   "length": "23:16",
+   "id": "XQ2ndmYmJjw",
+   "views_per_day": 500
+  },
+  {
+   "title": "Grok Build New Update is CRAZY GOOD!",
+   "channel": "Julian Goldie SEO",
+   "views": 7684,
+   "published": "5d ago",
+   "age_days": 5,
+   "length": "8:43",
+   "id": "PkH-4jkln2U",
+   "views_per_day": 1537
+  },
+  {
+   "title": "Grok 4.8 Is Coming \u2014 Elon Musk's Real Plan to Dominate AI",
+   "channel": "English Quiz Online",
+   "views": 7268,
+   "published": "2d ago",
+   "age_days": 2,
+   "length": "41:20",
+   "id": "eDqwJ6iMnXI",
+   "views_per_day": 3634
+  },
+  {
+   "title": "Gemini's NEW SOTA Model Will Be INSANE! Claude Found H-Bomb?! GPT-6.3 Luna & Grok 4.8! AI NEWS",
+   "channel": "WorldofAI",
+   "views": 91963,
+   "published": "18h ago",
+   "age_days": 0.75,
+   "length": "30:26",
+   "id": "kDTLv_aeJ-Y",
+   "views_per_day": 122617
+  }
+ ]
+}
