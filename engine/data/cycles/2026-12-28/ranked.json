@@ -1,5 +1,517 @@
 [
  {
+  "topic": "About half of new Steam games now disclose AI (49.9% of October 2026 releases, 1.7% in Jan 2024; 47% of games with <10 reviews vs 14% with 1,000+) and a Northeastern study of 508,192 Steam reviews finds AI-disclosed games recommended 68.4% vs 86.3% for procedural-generation games; twist: free-to-play AI games only 50.1%",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "Oct stats (2 Nov) + Satvat scorecard 18 Dec + Northeastern study coverage 24-26 Dec; Asmongold AI-game videos 10 d / 6 d; JumboPixel 22 h",
+  "scores": {
+   "audienceDemand": 82,
+   "contentGap": 72,
+   "trendMomentum": 66,
+   "retentionPotential": 74,
+   "commentPotential": 84,
+   "sharePotential": 72,
+   "visualPotential": 76,
+   "timingAdvantage": 62
+  },
+  "score_reasons": "Demand: comp 'ai games steam reviews' -> Asmongold 'An AI game just blew up on Steam' 2.18M (10 d) + 'How is this AI game so good??' 1.25M (6 d), 3 videos >100k in 14 d; 'steam games ai disclosure' Nick 685k / imAnnaMolly 503k (1 mo). Gap: 'half of steam games ai' recent max 861 views; no video in 14 d explains the Northeastern 508k-review numbers (only JumboPixel opinion piece 74.7k). Momentum: study covered 24-26 Dec (TalkEsport, GameRiv, IndieTooling, Yomimono), GamesBeat scorecard 18 Dec. Retention: 3 numbers + free-game twist that hits players. Comments: 'would you play an AI game?'. Share: gamer friends. Visual: game cases on a shelf getting AI labels, a controller, thumbs-up meter. Timing: winter sale season.",
+  "sources": [
+   {
+    "url": "https://www.gadgetreview.com/49-9-of-all-new-games-released-on-steam-in-october-disclosed-using-ai-content-up-from-1-7-of-games-in-january-2024",
+    "outlet": "Gadget Review",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 56,
+    "note": "49.9% Oct 2026; 1.7% Jan 2024; 47% <10 reviews vs 14% 1,000+; artwork 63%; one disclosure can cover a single image"
+   },
+   {
+    "url": "https://dexerto.com/gaming/almost-half-of-all-new-steam-games-use-ai-now-3423933",
+    "outlet": "Dexerto",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 56,
+    "note": "49.9% Oct; 1.7% Jan 2024; 47% vs 14%; artwork 63%; covers content players see or hear since Jan 2026"
+   },
+   {
+    "url": "https://gamesbeat.com/a-scorecard-on-ai-disclosures-on-steam-for-gen-ai-disclosed-usage-vs-no-ai-amir-satvat/",
+    "outlet": "GamesBeat (Amir Satvat)",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 10,
+    "note": "~1 in 2 new releases in 2H 2026; 12% vs 25% reach 85%+ rating"
+   },
+   {
+    "url": "https://www.talkesport.com/news/steam-generative-ai-study-player-reviews/",
+    "outlet": "TalkEsport",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 4,
+    "note": "Northeastern (Bazzaz & Cooper) 508,192 reviews; 68.4% vs 86.3%; F2P AI 50.1%"
+   },
+   {
+    "url": "https://gameriv.com/steam-players-reject-generative-ai-games-study/",
+    "outlet": "GameRiv",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 3,
+    "note": "508,192 reviews; 68.4% vs 86.3%; 'lazy', 'soulless'"
+   },
+   {
+    "url": "https://indietooling.com/posts/steam-ai-disclosure-review-study",
+    "outlet": "IndieTooling",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 2,
+    "note": "68.4 vs 86.3; F2P 50.1 vs 83.1; arXiv Aug 2026; association not cause"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=ai+games+steam+reviews",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "7 <14d, 3 >100k, Asmongold 2.18M / 1.25M"
+   }
+  ],
+  "risks": {
+   "saturation": 40,
+   "declining_interest": 25,
+   "factual_uncertainty": 25,
+   "production_complexity": 40,
+   "asset_availability": 30,
+   "copyright": 10,
+   "misleading": 30,
+   "short_lifespan": 35,
+   "celebrity_dependence": 10
+  },
+  "psychology": {
+   "stop": "half of new Steam games say AI?",
+   "watch": "do players actually like them?",
+   "comment": "would you play one? 1,2,3",
+   "save": "check the AI label before downloading",
+   "share": "gamer friends / group chat"
+  },
+  "visual_concept": "a shelf of game cases where half get an AI label; a thumbs-up meter drops",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": true,
+  "used_before": false,
+  "content_gap": "medium",
+  "unmet_demand_evidence": "Asmongold 2.17M",
+  "competitor_performance": "-",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 74.2,
+  "confidence": 100,
+  "max_risk": 40,
+  "eligible": true,
+  "rank": 1
+ },
+ {
+  "topic": "Claude builds custom phone home-screen widgets from a prompt (beta 14 Dec; Lock Screen/Control Center/Action button on iPhone ~23 Dec); paid only (Pro/Max/Ultra), refresh 15-60 min, counts against usage, max 30 Claude calls/day per widget",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "launched 14 Dec, Wired review 27 Dec",
+  "scores": {
+   "audienceDemand": 82,
+   "contentGap": 40,
+   "trendMomentum": 55,
+   "retentionPotential": 70,
+   "commentPotential": 62,
+   "sharePotential": 60,
+   "visualPotential": 88,
+   "timingAdvantage": 45
+  },
+  "score_reasons": "Demand: Claude's own 'Introducing widgets on iOS' 2.23M in 13 d, Android 307k, Brock Mesarich 161k. Gap: weak - 20 videos <14 d, 3 >100k, Claude's own ad dominates. Momentum: TestingCatalog 14 Dec, Android Headlines 15 Dec, Digital Trends 23 Dec, Wired 27 Dec. Visual: phone home screen = perfect, but 3rd Claude topic in a week (3D Builds 22 Dec, math 24 Dec).",
+  "sources": [
+   {
+    "url": "https://www.testingcatalog.com/claude-builds-custom-home-screen-widgets-on-ios-and-android/",
+    "outlet": "TestingCatalog",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 14,
+    "note": "Pro/Max/Ultra; iOS 26.4/Android 12; 30 calls/day; 15-60 min"
+   },
+   {
+    "url": "https://www.androidheadlines.com/2026/12/claude-custom-home-screen-widgets-ios-android.html",
+    "outlet": "Android Headlines",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 13,
+    "note": "paid; beta; 7-day pause"
+   },
+   {
+    "url": "https://digitaltrends.com/computing/claude-ai-can-now-make-any-widget-on-your-phone-with-new-update",
+    "outlet": "Digital Trends",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 5,
+    "note": "Lock Screen/Control Center/Action button"
+   },
+   {
+    "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+    "outlet": "Wired",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 1,
+    "note": "review"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=claude+widgets",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "20 <14d, 3 >100k, max 2.23M (Claude official)"
+   }
+  ],
+  "risks": {
+   "saturation": 70,
+   "declining_interest": 20,
+   "factual_uncertainty": 15,
+   "production_complexity": 40,
+   "asset_availability": 30,
+   "copyright": 10,
+   "misleading": 20,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "home screen made by typing",
+   "watch": "see the widgets",
+   "comment": "which widget would you make",
+   "save": "examples",
+   "share": "to iPhone friends"
+  },
+  "visual_concept": "phone home screen where widgets assemble",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": true,
+  "used_before": false,
+  "content_gap": "low - official ad + 20 videos",
+  "unmet_demand_evidence": "2.23M official",
+  "competitor_performance": "saturated",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 62.2,
+  "confidence": 95,
+  "max_risk": 70,
+  "eligible": true,
+  "rank": 2
+ },
+ {
+  "topic": "Paradox Interactive (EU5, Stellaris) tells staff generative AI use is mandatory; devs speak out",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "18-27 Dec",
+  "scores": {
+   "audienceDemand": 60,
+   "contentGap": 68,
+   "trendMomentum": 72,
+   "retentionPotential": 58,
+   "commentPotential": 80,
+   "sharePotential": 58,
+   "visualPotential": 50,
+   "timingAdvantage": 70
+  },
+  "score_reasons": "Demand: 'Paradox's AI Controversy just got... Awkward?' 67.8k in 17 h. Gap: few videos. Gaming audience but studio-workplace story; strategy-game fans skew older.",
+  "sources": [
+   {
+    "url": "https://techpowerup.com/355932/paradox-interactive-leans-into-generative-ai-and-refusing-has-consequences",
+    "outlet": "TechPowerUp",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 10,
+    "note": ""
+   },
+   {
+    "url": "https://notebookcheck.net/Paradox-wanted-to-save-jobs-with-AI-now-employees-are-speaking-out.1482610.0.html",
+    "outlet": "Notebookcheck",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 2,
+    "note": ""
+   },
+   {
+    "url": "https://godisageek.com/2026/12/paradox-studios-ai-use/",
+    "outlet": "GodisaGeek",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 3,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=steam+ai+games",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "JumboPixel 67.8k in 17 h"
+   }
+  ],
+  "risks": {
+   "saturation": 30,
+   "declining_interest": 30,
+   "factual_uncertainty": 40,
+   "production_complexity": 50,
+   "asset_availability": 40,
+   "copyright": 10,
+   "misleading": 30,
+   "short_lifespan": 50,
+   "celebrity_dependence": 10
+  },
+  "psychology": {
+   "stop": "'refusing has consequences'",
+   "watch": "what devs say",
+   "comment": "boycott or not?",
+   "save": "-",
+   "share": "gamer friends"
+  },
+  "visual_concept": "game box + memo",
+  "publishing_window": "today-3 days",
+  "production_complexity": 50,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "medium-high",
+  "unmet_demand_evidence": "67.8k/17h",
+  "competitor_performance": "few",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 64.9,
+  "confidence": 82,
+  "max_risk": 50,
+  "eligible": true,
+  "rank": 3
+ },
+ {
+  "topic": "YouTube ambient/lo-fi creators now advertise 'NO AI' as a selling point",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "Fast Company 27 Dec",
+  "scores": {
+   "audienceDemand": 64,
+   "contentGap": 55,
+   "trendMomentum": 50,
+   "retentionPotential": 58,
+   "commentPotential": 66,
+   "sharePotential": 58,
+   "visualPotential": 70,
+   "timingAdvantage": 50
+  },
+  "score_reasons": "Demand: '[NO AI]' playlists 354k-2.4M. Gap: no explainer <14 d. Overlaps 24 Dec 'Gen Z refuses AI content' angle.",
+  "sources": [
+   {
+    "url": "https://www.fastcompany.com/91661827/youtube-ambient-music-scene-ai-pushback",
+    "outlet": "Fast Company",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 1,
+    "note": ""
+   },
+   {
+    "url": "https://futurism.com/youtube-playlists-no-ai",
+    "outlet": "Futurism",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 30,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=no+ai+music+youtube",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "1 <14d; [NO AI] playlists 354k-2.4M"
+   }
+  ],
+  "risks": {
+   "saturation": 40,
+   "declining_interest": 20,
+   "factual_uncertainty": 30,
+   "production_complexity": 30,
+   "asset_availability": 30,
+   "copyright": 20,
+   "misleading": 20,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 30,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "medium",
+  "unmet_demand_evidence": "playlists",
+  "competitor_performance": "-",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 58.4,
+  "confidence": 65,
+  "max_risk": 40,
+  "eligible": true,
+  "rank": 4
+ },
+ {
+  "topic": "'Slop Sans' font flags AI-style cliches as you type (free font, no app)",
+  "audience": "18-23",
+  "bucket": "experimental",
+  "trend_direction": "viral ~8-27 Dec",
+  "scores": {
+   "audienceDemand": 55,
+   "contentGap": 58,
+   "trendMomentum": 55,
+   "retentionPotential": 55,
+   "commentPotential": 55,
+   "sharePotential": 62,
+   "visualPotential": 72,
+   "timingAdvantage": 50
+  },
+  "score_reasons": "Demand: 'Why This Font Is Everywhere' 277k (8 d) - may be a different font; 'slop sans' otherwise tiny. Sources disagree what Slop Sans is (Digital Trends: cliche-flagging font; Design Compass: font made from misaligned AI-image text).",
+  "sources": [
+   {
+    "url": "https://www.digitaltrends.com/computing/spellcheck-for-ai-slop-is-here-and-its-just-a-font/",
+    "outlet": "Digital Trends",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 1,
+    "note": "flags cliches"
+   },
+   {
+    "url": "https://designcompass.org/en/2026/12/11/mixfont-slop-sans-ai-typeface/",
+    "outlet": "Design Compass",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 17,
+    "note": "typeface from AI image text - conflicting description"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=slop+sans+font",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "3 <14d"
+   }
+  ],
+  "risks": {
+   "saturation": 40,
+   "declining_interest": 30,
+   "factual_uncertainty": 60,
+   "production_complexity": 30,
+   "asset_availability": 40,
+   "copyright": 10,
+   "misleading": 30,
+   "short_lifespan": 50,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 30,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "?",
+  "unmet_demand_evidence": "weak",
+  "competitor_performance": "-",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 56.9,
+  "confidence": 62,
+  "max_risk": 60,
+  "eligible": true,
+  "rank": 5
+ },
+ {
+  "topic": "Actress behind viral AI avatar 'Emma' says she licensed her face/voice, not sold it",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "TNW 27 Dec; viral early Dec",
+  "scores": {
+   "audienceDemand": 70,
+   "contentGap": 50,
+   "trendMomentum": 35,
+   "retentionPotential": 62,
+   "commentPotential": 70,
+   "sharePotential": 60,
+   "visualPotential": 50,
+   "timingAdvantage": 35
+  },
+  "score_reasons": "Demand: Kai Cenat 1.9M (3 wk), Fox 464k. Story peaked 3-4 weeks ago; 0 videos <14 d for 'emma ai avatar'. Person-centred.",
+  "sources": [
+   {
+    "url": "https://thenextweb.com/news/emma-ai-avatar-actress-courtney-goffney-licence",
+    "outlet": "TNW",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 1,
+    "note": ""
+   },
+   {
+    "url": "https://newsweek.com/ai-emma-courtney-goffney-viral-nuance-labs-nora-12788135",
+    "outlet": "Newsweek",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 20,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=emma+ai+avatar",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "0 <14d"
+   }
+  ],
+  "risks": {
+   "saturation": 40,
+   "declining_interest": 60,
+   "factual_uncertainty": 30,
+   "production_complexity": 40,
+   "asset_availability": 40,
+   "copyright": 30,
+   "misleading": 30,
+   "short_lifespan": 50,
+   "celebrity_dependence": 60
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "-",
+  "unmet_demand_evidence": "old peak",
+  "competitor_performance": "-",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 55.6,
+  "confidence": 65,
+  "max_risk": 60,
+  "eligible": true,
+  "rank": 6
+ },
+ {
   "topic": "AI-written CVs are pushing hiring back to the pre-internet era (MIT 'Adversarial Hiring' paper, Bloomberg 17 Dec): ~40% of new LinkedIn profile text is AI-written; online applications fell from 72% of hires (2023) to 59% (2026); employers lean on referrals + credentials - about one-fifth of the entry-level hiring drop vs experienced; twist: 9 in 10 US employers think they turned away REAL candidates whose applications seemed AI (Greenhouse)",
   "audience": "18-23",
   "bucket": "validated",
@@ -143,496 +655,17 @@
   "publishing_window": "today-3 days",
   "production_complexity": 40,
   "facts_verified_2plus": true,
-  "used_before": false,
+  "used_before": true,
   "content_gap": "no Short explains the MIT numbers; 'linkedin ai written' / 'ai cover letter employers' near-empty in 14 d",
   "unmet_demand_evidence": "2.33M in 11 d (AI hiring backfired), job-interview AI median 337k",
   "competitor_performance": "1 recent video in 'ai resume hiring'",
+  "status_note": "used by slot 1 (15:00) 2026-12-28",
   "status": "scored",
   "missing": [],
   "opportunity": 78.9,
   "confidence": 90,
   "max_risk": 40,
-  "eligible": true,
-  "rank": 1
- },
- {
-  "topic": "Claude builds custom phone home-screen widgets from a prompt (beta 14 Dec; Lock Screen/Control Center/Action button on iPhone ~23 Dec); paid only (Pro/Max/Ultra), refresh 15-60 min, counts against usage, max 30 Claude calls/day per widget",
-  "audience": "18-23",
-  "bucket": "validated",
-  "trend_direction": "launched 14 Dec, Wired review 27 Dec",
-  "scores": {
-   "audienceDemand": 82,
-   "contentGap": 40,
-   "trendMomentum": 55,
-   "retentionPotential": 70,
-   "commentPotential": 62,
-   "sharePotential": 60,
-   "visualPotential": 88,
-   "timingAdvantage": 45
-  },
-  "score_reasons": "Demand: Claude's own 'Introducing widgets on iOS' 2.23M in 13 d, Android 307k, Brock Mesarich 161k. Gap: weak - 20 videos <14 d, 3 >100k, Claude's own ad dominates. Momentum: TestingCatalog 14 Dec, Android Headlines 15 Dec, Digital Trends 23 Dec, Wired 27 Dec. Visual: phone home screen = perfect, but 3rd Claude topic in a week (3D Builds 22 Dec, math 24 Dec).",
-  "sources": [
-   {
-    "url": "https://www.testingcatalog.com/claude-builds-custom-home-screen-widgets-on-ios-and-android/",
-    "outlet": "TestingCatalog",
-    "type": "news",
-    "reliability": "medium",
-    "age_days": 14,
-    "note": "Pro/Max/Ultra; iOS 26.4/Android 12; 30 calls/day; 15-60 min"
-   },
-   {
-    "url": "https://www.androidheadlines.com/2026/12/claude-custom-home-screen-widgets-ios-android.html",
-    "outlet": "Android Headlines",
-    "type": "news",
-    "reliability": "high",
-    "age_days": 13,
-    "note": "paid; beta; 7-day pause"
-   },
-   {
-    "url": "https://digitaltrends.com/computing/claude-ai-can-now-make-any-widget-on-your-phone-with-new-update",
-    "outlet": "Digital Trends",
-    "type": "news",
-    "reliability": "high",
-    "age_days": 5,
-    "note": "Lock Screen/Control Center/Action button"
-   },
-   {
-    "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
-    "outlet": "Wired",
-    "type": "news",
-    "reliability": "high",
-    "age_days": 1,
-    "note": "review"
-   },
-   {
-    "url": "https://www.youtube.com/results?search_query=claude+widgets",
-    "outlet": "YouTube search (comp.py)",
-    "type": "youtube_search",
-    "reliability": "high",
-    "age_days": 0,
-    "note": "20 <14d, 3 >100k, max 2.23M (Claude official)"
-   }
-  ],
-  "risks": {
-   "saturation": 70,
-   "declining_interest": 20,
-   "factual_uncertainty": 15,
-   "production_complexity": 40,
-   "asset_availability": 30,
-   "copyright": 10,
-   "misleading": 20,
-   "short_lifespan": 40,
-   "celebrity_dependence": 0
-  },
-  "psychology": {
-   "stop": "home screen made by typing",
-   "watch": "see the widgets",
-   "comment": "which widget would you make",
-   "save": "examples",
-   "share": "to iPhone friends"
-  },
-  "visual_concept": "phone home screen where widgets assemble",
-  "publishing_window": "today-3 days",
-  "production_complexity": 40,
-  "facts_verified_2plus": true,
-  "used_before": false,
-  "content_gap": "low - official ad + 20 videos",
-  "unmet_demand_evidence": "2.23M official",
-  "competitor_performance": "saturated",
-  "status": "scored",
-  "missing": [],
-  "opportunity": 62.1,
-  "confidence": 95,
-  "max_risk": 70,
-  "eligible": true,
-  "rank": 2
- },
- {
-  "topic": "Paradox Interactive (EU5, Stellaris) tells staff generative AI use is mandatory; devs speak out",
-  "audience": "18-23",
-  "bucket": "emerging",
-  "trend_direction": "18-27 Dec",
-  "scores": {
-   "audienceDemand": 60,
-   "contentGap": 68,
-   "trendMomentum": 72,
-   "retentionPotential": 58,
-   "commentPotential": 80,
-   "sharePotential": 58,
-   "visualPotential": 50,
-   "timingAdvantage": 70
-  },
-  "score_reasons": "Demand: 'Paradox's AI Controversy just got... Awkward?' 67.8k in 17 h. Gap: few videos. Gaming audience but studio-workplace story; strategy-game fans skew older.",
-  "sources": [
-   {
-    "url": "https://techpowerup.com/355932/paradox-interactive-leans-into-generative-ai-and-refusing-has-consequences",
-    "outlet": "TechPowerUp",
-    "type": "news",
-    "reliability": "high",
-    "age_days": 10,
-    "note": ""
-   },
-   {
-    "url": "https://notebookcheck.net/Paradox-wanted-to-save-jobs-with-AI-now-employees-are-speaking-out.1482610.0.html",
-    "outlet": "Notebookcheck",
-    "type": "news",
-    "reliability": "high",
-    "age_days": 2,
-    "note": ""
-   },
-   {
-    "url": "https://godisageek.com/2026/12/paradox-studios-ai-use/",
-    "outlet": "GodisaGeek",
-    "type": "news",
-    "reliability": "medium",
-    "age_days": 3,
-    "note": ""
-   },
-   {
-    "url": "https://www.youtube.com/results?search_query=steam+ai+games",
-    "outlet": "YouTube search (comp.py)",
-    "type": "youtube_search",
-    "reliability": "high",
-    "age_days": 0,
-    "note": "JumboPixel 67.8k in 17 h"
-   }
-  ],
-  "risks": {
-   "saturation": 30,
-   "declining_interest": 30,
-   "factual_uncertainty": 40,
-   "production_complexity": 50,
-   "asset_availability": 40,
-   "copyright": 10,
-   "misleading": 30,
-   "short_lifespan": 50,
-   "celebrity_dependence": 10
-  },
-  "psychology": {
-   "stop": "'refusing has consequences'",
-   "watch": "what devs say",
-   "comment": "boycott or not?",
-   "save": "-",
-   "share": "gamer friends"
-  },
-  "visual_concept": "game box + memo",
-  "publishing_window": "today-3 days",
-  "production_complexity": 50,
-  "facts_verified_2plus": false,
-  "used_before": false,
-  "content_gap": "medium-high",
-  "unmet_demand_evidence": "67.8k/17h",
-  "competitor_performance": "few",
-  "status": "scored",
-  "missing": [],
-  "opportunity": 64.9,
-  "confidence": 82,
-  "max_risk": 50,
-  "eligible": true,
-  "rank": 3
- },
- {
-  "topic": "Over half of new Steam games now disclose generative AI: 5,253 releases in Nov 2026, 2,790 (~53%) with an AI disclosure (SteamDB); AI-assisted games topping charts (Asmongold 'An AI game just blew up on Steam' 2.17M)",
-  "audience": "18-23",
-  "bucket": "validated",
-  "trend_direction": "Dec 1-3 stats, chart hits Dec 15-22",
-  "scores": {
-   "audienceDemand": 80,
-   "contentGap": 62,
-   "trendMomentum": 50,
-   "retentionPotential": 70,
-   "commentPotential": 82,
-   "sharePotential": 70,
-   "visualPotential": 70,
-   "timingAdvantage": 45
-  },
-  "score_reasons": "Demand: 'steam ai games' Asmongold 2.17M (10 d) + 1.24M (6 d). Gap: stat videos few ('half of steam games ai' 0 results). Momentum: stat is 4 weeks old. Facts: 53% only via Notebookcheck (SteamDB) + TechPowerUp headline ('nearly 50% of 2026 releases') - two different numbers, would need SteamDB check.",
-  "sources": [
-   {
-    "url": "https://www.notebookcheck.net/Steam-saw-over-5000-new-game-releases-in-November-more-than-in-any-previous-month-and-over-half-disclosed-AI-usage.1464611.0.html",
-    "outlet": "Notebookcheck",
-    "type": "news",
-    "reliability": "high",
-    "age_days": 27,
-    "note": "5,253 / 2,790 / 53% (SteamDB)"
-   },
-   {
-    "url": "https://www.techpowerup.com/355452/nearly-50-of-all-new-steam-games-released-in-2026-openly-used-ai",
-    "outlet": "TechPowerUp",
-    "type": "news",
-    "reliability": "high",
-    "age_days": 25,
-    "note": "nearly 50% of 2026 releases (headline)"
-   },
-   {
-    "url": "https://www.youtube.com/results?search_query=steam+ai+games",
-    "outlet": "YouTube search (comp.py)",
-    "type": "youtube_search",
-    "reliability": "high",
-    "age_days": 0,
-    "note": "6 <14d, Asmongold 2.17M"
-   }
-  ],
-  "risks": {
-   "saturation": 40,
-   "declining_interest": 30,
-   "factual_uncertainty": 55,
-   "production_complexity": 40,
-   "asset_availability": 30,
-   "copyright": 10,
-   "misleading": 30,
-   "short_lifespan": 40,
-   "celebrity_dependence": 30
-  },
-  "psychology": {
-   "stop": "half of Steam is AI?",
-   "watch": "gamer identity",
-   "comment": "AI games: play or skip?",
-   "save": "-",
-   "share": "gamer friends"
-  },
-  "visual_concept": "a shelf of game boxes where half get an AI sticker",
-  "publishing_window": "today-3 days",
-  "production_complexity": 40,
-  "facts_verified_2plus": false,
-  "used_before": false,
-  "content_gap": "medium",
-  "unmet_demand_evidence": "Asmongold 2.17M",
-  "competitor_performance": "-",
-  "status": "scored",
-  "missing": [],
-  "opportunity": 67.3,
-  "confidence": 60,
-  "max_risk": 55,
-  "eligible": true,
-  "rank": 4
- },
- {
-  "topic": "YouTube ambient/lo-fi creators now advertise 'NO AI' as a selling point",
-  "audience": "18-23",
-  "bucket": "validated",
-  "trend_direction": "Fast Company 27 Dec",
-  "scores": {
-   "audienceDemand": 64,
-   "contentGap": 55,
-   "trendMomentum": 50,
-   "retentionPotential": 58,
-   "commentPotential": 66,
-   "sharePotential": 58,
-   "visualPotential": 70,
-   "timingAdvantage": 50
-  },
-  "score_reasons": "Demand: '[NO AI]' playlists 354k-2.4M. Gap: no explainer <14 d. Overlaps 24 Dec 'Gen Z refuses AI content' angle.",
-  "sources": [
-   {
-    "url": "https://www.fastcompany.com/91661827/youtube-ambient-music-scene-ai-pushback",
-    "outlet": "Fast Company",
-    "type": "news",
-    "reliability": "high",
-    "age_days": 1,
-    "note": ""
-   },
-   {
-    "url": "https://futurism.com/youtube-playlists-no-ai",
-    "outlet": "Futurism",
-    "type": "news",
-    "reliability": "high",
-    "age_days": 30,
-    "note": ""
-   },
-   {
-    "url": "https://www.youtube.com/results?search_query=no+ai+music+youtube",
-    "outlet": "YouTube search (comp.py)",
-    "type": "youtube_search",
-    "reliability": "high",
-    "age_days": 0,
-    "note": "1 <14d; [NO AI] playlists 354k-2.4M"
-   }
-  ],
-  "risks": {
-   "saturation": 40,
-   "declining_interest": 20,
-   "factual_uncertainty": 30,
-   "production_complexity": 30,
-   "asset_availability": 30,
-   "copyright": 20,
-   "misleading": 20,
-   "short_lifespan": 40,
-   "celebrity_dependence": 0
-  },
-  "psychology": {
-   "stop": "-",
-   "watch": "-",
-   "comment": "-",
-   "save": "-",
-   "share": "-"
-  },
-  "visual_concept": "-",
-  "publishing_window": "today-3 days",
-  "production_complexity": 30,
-  "facts_verified_2plus": false,
-  "used_before": false,
-  "content_gap": "medium",
-  "unmet_demand_evidence": "playlists",
-  "competitor_performance": "-",
-  "status": "scored",
-  "missing": [],
-  "opportunity": 58.4,
-  "confidence": 65,
-  "max_risk": 40,
-  "eligible": true,
-  "rank": 5
- },
- {
-  "topic": "'Slop Sans' font flags AI-style cliches as you type (free font, no app)",
-  "audience": "18-23",
-  "bucket": "experimental",
-  "trend_direction": "viral ~8-27 Dec",
-  "scores": {
-   "audienceDemand": 55,
-   "contentGap": 58,
-   "trendMomentum": 55,
-   "retentionPotential": 55,
-   "commentPotential": 55,
-   "sharePotential": 62,
-   "visualPotential": 72,
-   "timingAdvantage": 50
-  },
-  "score_reasons": "Demand: 'Why This Font Is Everywhere' 277k (8 d) - may be a different font; 'slop sans' otherwise tiny. Sources disagree what Slop Sans is (Digital Trends: cliche-flagging font; Design Compass: font made from misaligned AI-image text).",
-  "sources": [
-   {
-    "url": "https://www.digitaltrends.com/computing/spellcheck-for-ai-slop-is-here-and-its-just-a-font/",
-    "outlet": "Digital Trends",
-    "type": "news",
-    "reliability": "high",
-    "age_days": 1,
-    "note": "flags cliches"
-   },
-   {
-    "url": "https://designcompass.org/en/2026/12/11/mixfont-slop-sans-ai-typeface/",
-    "outlet": "Design Compass",
-    "type": "news",
-    "reliability": "medium",
-    "age_days": 17,
-    "note": "typeface from AI image text - conflicting description"
-   },
-   {
-    "url": "https://www.youtube.com/results?search_query=slop+sans+font",
-    "outlet": "YouTube search (comp.py)",
-    "type": "youtube_search",
-    "reliability": "high",
-    "age_days": 0,
-    "note": "3 <14d"
-   }
-  ],
-  "risks": {
-   "saturation": 40,
-   "declining_interest": 30,
-   "factual_uncertainty": 60,
-   "production_complexity": 30,
-   "asset_availability": 40,
-   "copyright": 10,
-   "misleading": 30,
-   "short_lifespan": 50,
-   "celebrity_dependence": 0
-  },
-  "psychology": {
-   "stop": "-",
-   "watch": "-",
-   "comment": "-",
-   "save": "-",
-   "share": "-"
-  },
-  "visual_concept": "-",
-  "publishing_window": "today-3 days",
-  "production_complexity": 30,
-  "facts_verified_2plus": false,
-  "used_before": false,
-  "content_gap": "?",
-  "unmet_demand_evidence": "weak",
-  "competitor_performance": "-",
-  "status": "scored",
-  "missing": [],
-  "opportunity": 56.9,
-  "confidence": 62,
-  "max_risk": 60,
-  "eligible": true,
-  "rank": 6
- },
- {
-  "topic": "Actress behind viral AI avatar 'Emma' says she licensed her face/voice, not sold it",
-  "audience": "18-23",
-  "bucket": "validated",
-  "trend_direction": "TNW 27 Dec; viral early Dec",
-  "scores": {
-   "audienceDemand": 70,
-   "contentGap": 50,
-   "trendMomentum": 35,
-   "retentionPotential": 62,
-   "commentPotential": 70,
-   "sharePotential": 60,
-   "visualPotential": 50,
-   "timingAdvantage": 35
-  },
-  "score_reasons": "Demand: Kai Cenat 1.9M (3 wk), Fox 464k. Story peaked 3-4 weeks ago; 0 videos <14 d for 'emma ai avatar'. Person-centred.",
-  "sources": [
-   {
-    "url": "https://thenextweb.com/news/emma-ai-avatar-actress-courtney-goffney-licence",
-    "outlet": "TNW",
-    "type": "news",
-    "reliability": "high",
-    "age_days": 1,
-    "note": ""
-   },
-   {
-    "url": "https://newsweek.com/ai-emma-courtney-goffney-viral-nuance-labs-nora-12788135",
-    "outlet": "Newsweek",
-    "type": "news",
-    "reliability": "high",
-    "age_days": 20,
-    "note": ""
-   },
-   {
-    "url": "https://www.youtube.com/results?search_query=emma+ai+avatar",
-    "outlet": "YouTube search (comp.py)",
-    "type": "youtube_search",
-    "reliability": "high",
-    "age_days": 0,
-    "note": "0 <14d"
-   }
-  ],
-  "risks": {
-   "saturation": 40,
-   "declining_interest": 60,
-   "factual_uncertainty": 30,
-   "production_complexity": 40,
-   "asset_availability": 40,
-   "copyright": 30,
-   "misleading": 30,
-   "short_lifespan": 50,
-   "celebrity_dependence": 60
-  },
-  "psychology": {
-   "stop": "-",
-   "watch": "-",
-   "comment": "-",
-   "save": "-",
-   "share": "-"
-  },
-  "visual_concept": "-",
-  "publishing_window": "today-3 days",
-  "production_complexity": 40,
-  "facts_verified_2plus": false,
-  "used_before": false,
-  "content_gap": "-",
-  "unmet_demand_evidence": "old peak",
-  "competitor_performance": "-",
-  "status": "scored",
-  "missing": [],
-  "opportunity": 55.7,
-  "confidence": 65,
-  "max_risk": 60,
-  "eligible": true,
+  "eligible": false,
   "rank": 7
  },
  {
@@ -781,7 +814,7 @@
   "competitor_performance": "-",
   "status": "scored",
   "missing": [],
-  "opportunity": 53.3,
+  "opportunity": 53.2,
   "confidence": 65,
   "max_risk": 40,
   "eligible": false,
@@ -857,7 +890,7 @@
   "competitor_performance": "14 videos",
   "status": "scored",
   "missing": [],
-  "opportunity": 53.1,
+  "opportunity": 53.2,
   "confidence": 64,
   "max_risk": 70,
   "eligible": false,
@@ -925,7 +958,7 @@
   "competitor_performance": "-",
   "status": "scored",
   "missing": [],
-  "opportunity": 58.1,
+  "opportunity": 57.9,
   "confidence": 44,
   "max_risk": 80,
   "eligible": false,
@@ -1077,7 +1110,7 @@
   "competitor_performance": "-",
   "status": "scored",
   "missing": [],
-  "opportunity": 48.5,
+  "opportunity": 48.4,
   "confidence": 67,
   "max_risk": 40,
   "eligible": false,
@@ -1145,7 +1178,7 @@
   "competitor_performance": "-",
   "status": "scored",
   "missing": [],
-  "opportunity": 49.7,
+  "opportunity": 49.5,
   "confidence": 50,
   "max_risk": 40,
   "eligible": false,
@@ -1213,7 +1246,7 @@
   "competitor_performance": "13",
   "status": "scored",
   "missing": [],
-  "opportunity": 49.8,
+  "opportunity": 49.9,
   "confidence": 47,
   "max_risk": 55,
   "eligible": false,
@@ -1417,7 +1450,7 @@
   "competitor_performance": "-",
   "status": "scored",
   "missing": [],
-  "opportunity": 51.9,
+  "opportunity": 51.8,
   "confidence": 17,
   "max_risk": 60,
   "eligible": false,
@@ -1537,7 +1570,7 @@
   "competitor_performance": "-",
   "status": "scored",
   "missing": [],
-  "opportunity": 44.2,
+  "opportunity": 44.1,
   "confidence": 14,
   "max_risk": 60,
   "eligible": false,

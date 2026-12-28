@@ -143,10 +143,11 @@
   "publishing_window": "today-3 days",
   "production_complexity": 40,
   "facts_verified_2plus": true,
-  "used_before": false,
+  "used_before": true,
   "content_gap": "no Short explains the MIT numbers; 'linkedin ai written' / 'ai cover letter employers' near-empty in 14 d",
   "unmet_demand_evidence": "2.33M in 11 d (AI hiring backfired), job-interview AI median 337k",
-  "competitor_performance": "1 recent video in 'ai resume hiring'"
+  "competitor_performance": "1 recent video in 'ai resume hiring'",
+  "status_note": "used by slot 1 (15:00) 2026-12-28"
  },
  {
   "topic": "Claude builds custom phone home-screen widgets from a prompt (beta 14 Dec; Lock Screen/Control Center/Action button on iPhone ~23 Dec); paid only (Pro/Max/Ultra), refresh 15-60 min, counts against usage, max 30 Claude calls/day per widget",
@@ -234,69 +235,101 @@
   "competitor_performance": "saturated"
  },
  {
-  "topic": "Over half of new Steam games now disclose generative AI: 5,253 releases in Nov 2026, 2,790 (~53%) with an AI disclosure (SteamDB); AI-assisted games topping charts (Asmongold 'An AI game just blew up on Steam' 2.17M)",
+  "topic": "About half of new Steam games now disclose AI (49.9% of October 2026 releases, 1.7% in Jan 2024; 47% of games with <10 reviews vs 14% with 1,000+) and a Northeastern study of 508,192 Steam reviews finds AI-disclosed games recommended 68.4% vs 86.3% for procedural-generation games; twist: free-to-play AI games only 50.1%",
   "audience": "18-23",
   "bucket": "validated",
-  "trend_direction": "Dec 1-3 stats, chart hits Dec 15-22",
+  "trend_direction": "Oct stats (2 Nov) + Satvat scorecard 18 Dec + Northeastern study coverage 24-26 Dec; Asmongold AI-game videos 10 d / 6 d; JumboPixel 22 h",
   "scores": {
-   "audienceDemand": 80,
-   "contentGap": 62,
-   "trendMomentum": 50,
-   "retentionPotential": 70,
-   "commentPotential": 82,
-   "sharePotential": 70,
-   "visualPotential": 70,
-   "timingAdvantage": 45
+   "audienceDemand": 82,
+   "contentGap": 72,
+   "trendMomentum": 66,
+   "retentionPotential": 74,
+   "commentPotential": 84,
+   "sharePotential": 72,
+   "visualPotential": 76,
+   "timingAdvantage": 62
   },
-  "score_reasons": "Demand: 'steam ai games' Asmongold 2.17M (10 d) + 1.24M (6 d). Gap: stat videos few ('half of steam games ai' 0 results). Momentum: stat is 4 weeks old. Facts: 53% only via Notebookcheck (SteamDB) + TechPowerUp headline ('nearly 50% of 2026 releases') - two different numbers, would need SteamDB check.",
+  "score_reasons": "Demand: comp 'ai games steam reviews' -> Asmongold 'An AI game just blew up on Steam' 2.18M (10 d) + 'How is this AI game so good??' 1.25M (6 d), 3 videos >100k in 14 d; 'steam games ai disclosure' Nick 685k / imAnnaMolly 503k (1 mo). Gap: 'half of steam games ai' recent max 861 views; no video in 14 d explains the Northeastern 508k-review numbers (only JumboPixel opinion piece 74.7k). Momentum: study covered 24-26 Dec (TalkEsport, GameRiv, IndieTooling, Yomimono), GamesBeat scorecard 18 Dec. Retention: 3 numbers + free-game twist that hits players. Comments: 'would you play an AI game?'. Share: gamer friends. Visual: game cases on a shelf getting AI labels, a controller, thumbs-up meter. Timing: winter sale season.",
   "sources": [
    {
-    "url": "https://www.notebookcheck.net/Steam-saw-over-5000-new-game-releases-in-November-more-than-in-any-previous-month-and-over-half-disclosed-AI-usage.1464611.0.html",
-    "outlet": "Notebookcheck",
+    "url": "https://www.gadgetreview.com/49-9-of-all-new-games-released-on-steam-in-october-disclosed-using-ai-content-up-from-1-7-of-games-in-january-2024",
+    "outlet": "Gadget Review",
     "type": "news",
-    "reliability": "high",
-    "age_days": 27,
-    "note": "5,253 / 2,790 / 53% (SteamDB)"
+    "reliability": "medium",
+    "age_days": 56,
+    "note": "49.9% Oct 2026; 1.7% Jan 2024; 47% <10 reviews vs 14% 1,000+; artwork 63%; one disclosure can cover a single image"
    },
    {
-    "url": "https://www.techpowerup.com/355452/nearly-50-of-all-new-steam-games-released-in-2026-openly-used-ai",
-    "outlet": "TechPowerUp",
+    "url": "https://dexerto.com/gaming/almost-half-of-all-new-steam-games-use-ai-now-3423933",
+    "outlet": "Dexerto",
     "type": "news",
     "reliability": "high",
-    "age_days": 25,
-    "note": "nearly 50% of 2026 releases (headline)"
+    "age_days": 56,
+    "note": "49.9% Oct; 1.7% Jan 2024; 47% vs 14%; artwork 63%; covers content players see or hear since Jan 2026"
    },
    {
-    "url": "https://www.youtube.com/results?search_query=steam+ai+games",
+    "url": "https://gamesbeat.com/a-scorecard-on-ai-disclosures-on-steam-for-gen-ai-disclosed-usage-vs-no-ai-amir-satvat/",
+    "outlet": "GamesBeat (Amir Satvat)",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 10,
+    "note": "~1 in 2 new releases in 2H 2026; 12% vs 25% reach 85%+ rating"
+   },
+   {
+    "url": "https://www.talkesport.com/news/steam-generative-ai-study-player-reviews/",
+    "outlet": "TalkEsport",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 4,
+    "note": "Northeastern (Bazzaz & Cooper) 508,192 reviews; 68.4% vs 86.3%; F2P AI 50.1%"
+   },
+   {
+    "url": "https://gameriv.com/steam-players-reject-generative-ai-games-study/",
+    "outlet": "GameRiv",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 3,
+    "note": "508,192 reviews; 68.4% vs 86.3%; 'lazy', 'soulless'"
+   },
+   {
+    "url": "https://indietooling.com/posts/steam-ai-disclosure-review-study",
+    "outlet": "IndieTooling",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 2,
+    "note": "68.4 vs 86.3; F2P 50.1 vs 83.1; arXiv Aug 2026; association not cause"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=ai+games+steam+reviews",
     "outlet": "YouTube search (comp.py)",
     "type": "youtube_search",
     "reliability": "high",
     "age_days": 0,
-    "note": "6 <14d, Asmongold 2.17M"
+    "note": "7 <14d, 3 >100k, Asmongold 2.18M / 1.25M"
    }
   ],
   "risks": {
    "saturation": 40,
-   "declining_interest": 30,
-   "factual_uncertainty": 55,
+   "declining_interest": 25,
+   "factual_uncertainty": 25,
    "production_complexity": 40,
    "asset_availability": 30,
    "copyright": 10,
    "misleading": 30,
-   "short_lifespan": 40,
-   "celebrity_dependence": 30
+   "short_lifespan": 35,
+   "celebrity_dependence": 10
   },
   "psychology": {
-   "stop": "half of Steam is AI?",
-   "watch": "gamer identity",
-   "comment": "AI games: play or skip?",
-   "save": "-",
-   "share": "gamer friends"
+   "stop": "half of new Steam games say AI?",
+   "watch": "do players actually like them?",
+   "comment": "would you play one? 1,2,3",
+   "save": "check the AI label before downloading",
+   "share": "gamer friends / group chat"
   },
-  "visual_concept": "a shelf of game boxes where half get an AI sticker",
+  "visual_concept": "a shelf of game cases where half get an AI label; a thumbs-up meter drops",
   "publishing_window": "today-3 days",
   "production_complexity": 40,
-  "facts_verified_2plus": false,
+  "facts_verified_2plus": true,
   "used_before": false,
   "content_gap": "medium",
   "unmet_demand_evidence": "Asmongold 2.17M",
