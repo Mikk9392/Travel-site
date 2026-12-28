@@ -138,5 +138,40 @@
    "timingAdvantage": 0.0515
   },
   "applied": false
+ },
+ {
+  "at": "2026-12-28T03:47:15",
+  "n": 13,
+  "correlations": {
+   "audienceDemand": 0.417,
+   "contentGap": 0.041,
+   "trendMomentum": 0.606,
+   "retentionPotential": 0.444,
+   "commentPotential": 0.097,
+   "sharePotential": 0.08,
+   "visualPotential": 0.47,
+   "timingAdvantage": 0.502
+  },
+  "old": {
+   "audienceDemand": 0.2013,
+   "contentGap": 0.1971,
+   "trendMomentum": 0.1536,
+   "retentionPotential": 0.1512,
+   "commentPotential": 0.0981,
+   "sharePotential": 0.0978,
+   "visualPotential": 0.0504,
+   "timingAdvantage": 0.0506
+  },
+  "new": {
+   "audienceDemand": 0.2032,
+   "contentGap": 0.1919,
+   "trendMomentum": 0.1578,
+   "retentionPotential": 0.153,
+   "commentPotential": 0.096,
+   "sharePotential": 0.0956,
+   "visualPotential": 0.0511,
+   "timingAdvantage": 0.0515
+  },
+  "applied": true
  }
 ]
