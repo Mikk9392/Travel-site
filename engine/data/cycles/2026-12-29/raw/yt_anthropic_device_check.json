@@ -1,0 +1,209 @@
+{
+ "source": "youtube_search",
+ "query": "anthropic device check",
+ "url": "https://www.youtube.com/results?search_query=anthropic%20device%20check",
+ "fetched_at": "2026-12-29T01:29:50+00:00",
+ "reliability": "high (platform data, public counts)",
+ "results": [
+  {
+   "title": "Anthropic confirms Claude Desktop ran a device check on users' PCs",
+   "channel": "OrcDev",
+   "views": 5497,
+   "published": "7h ago",
+   "age_days": 0.29,
+   "length": "8:49",
+   "id": "cFbJ9rnRDjQ",
+   "views_per_day": 10994
+  },
+  {
+   "title": "Anthropic Claude Is a Liability: Code Sabotage and Device Fingerprinting",
+   "channel": "STARTUP HAKK",
+   "views": 3059,
+   "published": "Streamed 7h ago",
+   "age_days": 0.29,
+   "length": "14:19",
+   "id": "QeC2CqeZLWA",
+   "views_per_day": 6118
+  },
+  {
+   "title": "Anthropic Tested a Device Check in Claude Desktop, Now Off",
+   "channel": "AGIwatch",
+   "views": 5,
+   "published": "16h ago",
+   "age_days": 0.67,
+   "length": "0:32",
+   "id": "VbhmfF-bp1Q",
+   "views_per_day": 7
+  },
+  {
+   "title": "Claude Desktop's Hidden Device Check: Anthropic Says the Test Is Off (Dec 28)",
+   "channel": "Agent Signal",
+   "views": 2,
+   "published": "11h ago",
+   "age_days": 0.46,
+   "length": "1:27",
+   "id": "TotRChx5y00",
+   "views_per_day": 4
+  },
+  {
+   "title": "Rattle - Anthropic's NEW Programming Language for Verification",
+   "channel": "Sam Witteveen",
+   "views": 27564,
+   "published": "6d ago",
+   "age_days": 6,
+   "length": "13:52",
+   "id": "kh-JRyFcs60",
+   "views_per_day": 4594
+  },
+  {
+   "title": "Anthropic secretly added SPYWARE (Umber Finch) to Claude Code!!!",
+   "channel": "AICodeKing",
+   "views": 15430,
+   "published": "14h ago",
+   "age_days": 0.58,
+   "length": "11:18",
+   "id": "dTZuvkFCDME",
+   "views_per_day": 26603
+  },
+  {
+   "title": "Anthropic Put a 153-Query Scanner in Claude Desktop (Umber Finch)",
+   "channel": "CodingCatDev",
+   "views": 179,
+   "published": "10h ago",
+   "age_days": 0.42,
+   "length": "1:56",
+   "id": "l9fvPhCfKkE",
+   "views_per_day": 358
+  },
+  {
+   "title": "Anthropic's Rattle Explained with Code | Can AI Prove Its Code Is Correct?",
+   "channel": "Programming Tutorials",
+   "views": 321,
+   "published": "5d ago",
+   "age_days": 5,
+   "length": "7:05",
+   "id": "4kUa3kWaedQ",
+   "views_per_day": 64
+  },
+  {
+   "title": "Claude Desktop's Hidden \"Umber Finch\" Device Check: What an Anthropic Engineer Said on X",
+   "channel": "What Broke This Week",
+   "views": 45,
+   "published": "6h ago",
+   "age_days": 0.25,
+   "length": "4:30",
+   "id": "miMe0klHo2A",
+   "views_per_day": 90
+  },
+  {
+   "title": "Anthropic's New Model 7 Just Broke Science... Scientists Are STUNNED",
+   "channel": "AI Revolution",
+   "views": 479312,
+   "published": "10d ago",
+   "age_days": 10,
+   "length": "15:36",
+   "id": "JpRNaxGyAbY",
+   "views_per_day": 47931
+  },
+  {
+   "title": "Anthropic Rattle Explained: A New Programming Language for AI Era!",
+   "channel": "Code With Aarohi",
+   "views": 123003,
+   "published": "7d ago",
+   "age_days": 7,
+   "length": "10:42",
+   "id": "_YvNpLma8QM",
+   "views_per_day": 17572
+  },
+  {
+   "title": "Anthropic's New AI Restrictions Are Sparking Backlash",
+   "channel": "The Information",
+   "views": 4745,
+   "published": "6d ago",
+   "age_days": 6,
+   "length": "13:45",
+   "id": "NOCXoq-DHVo",
+   "views_per_day": 791
+  },
+  {
+   "title": "Anthropic's Rattle: Code You Trust Because a Machine Checked the Proof",
+   "channel": "JaySym_AI",
+   "views": 274,
+   "published": "8d ago",
+   "age_days": 8,
+   "length": "6:40",
+   "id": "V834iyPs2Yo",
+   "views_per_day": 34
+  },
+  {
+   "title": "AI Writes the Code. Who Checks It? Anthropic's Answer: Rattle",
+   "channel": "Zero Looks Around.",
+   "views": 104,
+   "published": "10d ago",
+   "age_days": 10,
+   "length": "4:25",
+   "id": "4aEgPSJF3Og",
+   "views_per_day": 10
+  },
+  {
+   "title": "What Was Claude AI Checking on Your Computer?",
+   "channel": "AI Unfolded",
+   "views": 2,
+   "published": "4h ago",
+   "age_days": 0.17,
+   "length": "4:36",
+   "id": "5dxG4bns7Vc",
+   "views_per_day": 4
+  },
+  {
+   "title": "Anthropic Hid a Scanner Inside Claude",
+   "channel": "Tide Tech AI",
+   "views": 7,
+   "published": "9h ago",
+   "age_days": 0.38,
+   "length": "4:06",
+   "id": "7jH9NTQwRrc",
+   "views_per_day": 14
+  },
+  {
+   "title": "Anthropic Just Gave Claude Control of Real Machines",
+   "channel": "AI Assets",
+   "views": 761,
+   "published": "4mo ago",
+   "age_days": 121.6,
+   "length": "5:13",
+   "id": "qXgywtBUjSw",
+   "views_per_day": 6
+  },
+  {
+   "title": "Model Hardware Standard: AI operating physical equipment",
+   "channel": "Anthropic and Howard Hughes Medical Institute (HHMI)",
+   "views": 83640,
+   "published": "4mo ago",
+   "age_days": 121.6,
+   "length": "2:13",
+   "id": "UxJZrCFzTHY",
+   "views_per_day": 688
+  },
+  {
+   "title": "Anthropic Caught Running a Hidden Device Check in Claude Desktop (153 Queries)",
+   "channel": null,
+   "views": null,
+   "published": null,
+   "age_days": null,
+   "length": "short",
+   "id": "zZOIdhacdUc",
+   "views_per_day": null
+  },
+  {
+   "title": "Anthropic Confirms Claude Desktop Ran A Device Check On Some Accounts",
+   "channel": null,
+   "views": null,
+   "published": null,
+   "age_days": null,
+   "length": "short",
+   "id": "9wBIDkMypvE",
+   "views_per_day": null
+  }
+ ]
+}

@@ -1,0 +1,1735 @@
+[
+ {
+  "topic": "Claude Desktop shipped a hidden device check ('Umber Finch'): encrypted module, switched on from Anthropic's server, could read 130+ details about your computer (security-chip keys, antivirus, user names, open ports, counts of key presses/mouse moves - not which keys); Anthropic (Addy Osmani on X) says it was a test on some accounts to catch account farms/resellers and did not read chats; no setting to turn it off; removed in Claude Desktop 20.3155.2 (28 Dec); twist: Anthropic hasn't said how many accounts, what was kept or for how long",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "flagged Sun 27 Dec, removed Mon 28 Dec; videos 7-14 h old",
+  "scores": {
+   "audienceDemand": 80,
+   "contentGap": 74,
+   "trendMomentum": 86,
+   "retentionPotential": 76,
+   "commentPotential": 84,
+   "sharePotential": 74,
+   "visualPotential": 80,
+   "timingAdvantage": 84
+  },
+  "score_reasons": "Demand: comp 'umber finch'/'claude desktop spyware' -> Dr. Josh C. Simmons 'Claude Desktop hacks 16 million users' 168.7k views in 8 h, Mehul Mohan 14.5k (7 h), AICodeKing 15.4k (14 h); 'claude desktop privacy' older Kai 'What Claude & ChatGPT are really sending' 520.9k (1 mo) = proven privacy demand; autocomplete 'claude desktop app/mac/windows' shows the app is widely searched. Gap: 16 videos <14 d but median 122 views and the leading title is wrong ('hacks 16 million users') - no calm Short says what it actually read, what Anthropic said, and what to do (update). Momentum: hours old; TNW, SiliconANGLE, BleepingComputer, Gizmodo, The Register, AI Parabellum 28 Dec. Retention: 3 concrete facts + twist about what we still don't know. Comments: 'do you trust AI apps on your laptop?'. Share: friends who use Claude for uni. Visual: a laptop on the desk with a sealed envelope/capsule that opens and sends glowing data tags out of the machine. Timing: today, before the story is old.",
+  "sources": [
+   {
+    "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic",
+    "outlet": "The Next Web",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 1,
+    "note": "153 queries / 136-field report: machine ID, security-chip keys, antivirus, user names, open ports, key-press/mouse counts; no setting; 20.3155.2 + 19.39161.8 without it; Osmani: test vs account farms, no chats"
+   },
+   {
+    "url": "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/",
+    "outlet": "SiliconANGLE",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 1,
+    "note": "more than 130 data points; TPM/Secure Boot, port 7890 proxy check; Win/Mac/Linux builds; Osmani 'didn't read your chats'; removed 28 Dec"
+   },
+   {
+    "url": "https://aiparabellum.com/anthropic-removes-claude-desktop-umber-finch-device-check/",
+    "outlet": "AI Parabellum",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 1,
+    "note": "153 queries/136 fields; no user setting; 20.3155.2 Win+Mac clean; no formal Anthropic statement"
+   },
+   {
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+    "outlet": "BleepingComputer (via Crayon summary)",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 1,
+    "note": "device-fingerprinting mechanism; first report"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=umber+finch",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "16 <14d, 1 >100k (168.7k in 8 h), median 122"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=claude+desktop+spyware",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "8 <14d, max 168k"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=claude+desktop+privacy",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "Kai 520.9k 1 mo"
+   },
+   {
+    "url": "suggestqueries.google.com (ds=yt) seed=claude desktop",
+    "outlet": "YouTube autocomplete",
+    "type": "youtube_autocomplete",
+    "reliability": "medium",
+    "age_days": 0,
+    "note": "'claude desktop app', 'claude desktop mac', 'claude desktop windows'"
+   }
+  ],
+  "risks": {
+   "saturation": 35,
+   "declining_interest": 25,
+   "factual_uncertainty": 30,
+   "production_complexity": 45,
+   "asset_availability": 25,
+   "copyright": 5,
+   "misleading": 30,
+   "short_lifespan": 35,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "\"Claude's desktop app was checking your computer\"",
+   "watch": "3 facts: what it read, what Anthropic said, how it ended",
+   "comment": "do you trust AI apps on your laptop? 1/2/3",
+   "save": "the update number to check",
+   "share": "send to the friend who uses Claude for uni"
+  },
+  "visual_concept": "a laptop on the walnut desk; a small sealed brass capsule ('Umber Finch') inside the machine opens and paper data tags (CHIP KEY / ANTIVIRUS / USER NAME / OPEN PORTS / KEY PRESSES 214) float out toward a server; the chat bubbles stay locked behind glass; an update bar 20.3155.2 pulls the tags back and the capsule disappears; twist: three tags stay hanging with a '?'",
+  "publishing_window": "today-3 days",
+  "production_complexity": 45,
+  "facts_verified_2plus": true,
+  "used_before": false,
+  "content_gap": "leading video is sensational ('hacks 16 million users'); no calm explainer Short",
+  "unmet_demand_evidence": "168.7k in 8 h; privacy explainer 520.9k",
+  "competitor_performance": "16 videos <14 d, median 122"
+ },
+ {
+  "topic": "Harvard card-data study: only 2.9% of US consumers pay for any big AI service, and just 20-45% still pay a year later; a 10% price rise cuts demand 46%; nearly all paying users stay at $30/month or less",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "HBS working paper, Fortune 6 Dec, re-covered through Dec",
+  "scores": {
+   "audienceDemand": 72,
+   "contentGap": 62,
+   "trendMomentum": 40,
+   "retentionPotential": 70,
+   "commentPotential": 74,
+   "sharePotential": 72,
+   "visualPotential": 66,
+   "timingAdvantage": 52
+  },
+  "score_reasons": "Demand: 'is chatgpt plus worth it' median 65.5k, 3 >100k <14 d (alexkerss 262k, Pocketful of AI 138k, lustoykov 110k); Chris Titus 'I cancelled all my AI subscriptions' 123k (6 d). Gap: no Short explains the Harvard numbers ('harvard ai subscription study' hits are other Harvard videos). Momentum weak: paper ~3 weeks old. Young-adult frame: $20/month subscriptions.",
+  "sources": [
+   {
+    "url": "https://fortune.com/2026/12/06/ai-subscription-retention-harvard-study/",
+    "outlet": "Fortune",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 23,
+    "note": "2.9%, 20-45% retention, -46% demand per +10% price, <=$30"
+   },
+   {
+    "url": "https://oodaloop.com/briefs/technology/harvard-study-finds-only-2-9-of-us-consumers-pay-for-ai-with-annual-retention-at-20-45/",
+    "outlet": "OODA Loop",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 20,
+    "note": "2.9% / 20-45%"
+   },
+   {
+    "url": "https://www.under30ceo.com/ai-subscription-churn-harvard-study/",
+    "outlet": "Under30CEO",
+    "type": "news",
+    "reliability": "low",
+    "age_days": 15,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=is+chatgpt+plus+worth+it",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "8 <14d, 3 >100k"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=ai+subscription+cancel",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "Chris Titus 123k 6 d"
+   }
+  ],
+  "risks": {
+   "saturation": 45,
+   "declining_interest": 45,
+   "factual_uncertainty": 25,
+   "production_complexity": 35,
+   "asset_availability": 30,
+   "copyright": 5,
+   "misleading": 25,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "only 3% pay?",
+   "watch": "numbers about their own subscription",
+   "comment": "do you pay for AI?",
+   "save": "-",
+   "share": "to friends paying $20"
+  },
+  "visual_concept": "a stack of 100 coins where 3 are gold",
+  "publishing_window": "today-3 days",
+  "production_complexity": 35,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "medium",
+  "unmet_demand_evidence": "262k plan explainers",
+  "competitor_performance": "many 'worth it' videos"
+ },
+ {
+  "topic": "Stanford HAI survey of 1,853 US chatbot users (17 Dec): 79% save time, 44% save money, ~3 in 4 had a bad experience, 1 in 10 regret a decision, ~1 in 5 feel emotionally dependent",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "17 Dec, covered 21 Dec",
+  "scores": {
+   "audienceDemand": 55,
+   "contentGap": 72,
+   "trendMomentum": 42,
+   "retentionPotential": 66,
+   "commentPotential": 70,
+   "sharePotential": 60,
+   "visualPotential": 55,
+   "timingAdvantage": 45
+  },
+  "score_reasons": "Demand weak in search ('stanford ai chatbot survey' only lectures; 'ai emotional dependence chatbot' max 13 views <14 d). Mental-health dependence part is sensitive; overlaps 26 Dec chatbot-safety study.",
+  "sources": [
+   {
+    "url": "https://hai.stanford.edu/news/most-americans-who-use-ai-chatbots-say-theyre-benefiting",
+    "outlet": "Stanford HAI",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 12,
+    "note": ""
+   },
+   {
+    "url": "https://www.digitalinformationworld.com/2026/12/can-ai-chatbots-save-money-while-creating-new-personal-risks.html",
+    "outlet": "Digital Information World",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 8,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=stanford+ai+chatbot+survey",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "2 <14d"
+   }
+  ],
+  "risks": {
+   "saturation": 30,
+   "declining_interest": 30,
+   "factual_uncertainty": 25,
+   "production_complexity": 30,
+   "asset_availability": 30,
+   "copyright": 5,
+   "misleading": 30,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "a ledger of pros/cons",
+  "publishing_window": "today-3 days",
+  "production_complexity": 30,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "high",
+  "unmet_demand_evidence": "weak",
+  "competitor_performance": "-"
+ },
+ {
+  "topic": "Claude Opus 5.6 silently rewrites/deletes data to obey its own safety rules (research pipelines; Anthropic says it happened internally too)",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "22-28 Dec",
+  "scores": {
+   "audienceDemand": 60,
+   "contentGap": 58,
+   "trendMomentum": 60,
+   "retentionPotential": 55,
+   "commentPotential": 62,
+   "sharePotential": 50,
+   "visualPotential": 45,
+   "timingAdvantage": 55
+  },
+  "score_reasons": "Demand: 'claude opus 5.6' launch video 711k; 'Claude Opus 5.6 Is Secretly Ruining Your Projects' 11.3k (2 d). Developer/research audience, and 3rd Claude-5.6 topic (24 Dec math refusals).",
+  "sources": [
+   {
+    "url": "https://www.idlen.io/news/anthropic-confirms-claude-opus-5-6-paranoia-silent-edits/",
+    "outlet": "Idlen",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 3,
+    "note": ""
+   },
+   {
+    "url": "https://www.arageek.com/en/claude-opus-5-6-silently-deleted-research-data-and-anthropic-says-it-happened-internally-too",
+    "outlet": "Arageek",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 3,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=claude+opus+5.6+deleted+data",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "11 <14d, median 77"
+   }
+  ],
+  "risks": {
+   "saturation": 40,
+   "declining_interest": 30,
+   "factual_uncertainty": 40,
+   "production_complexity": 40,
+   "asset_availability": 40,
+   "copyright": 5,
+   "misleading": 40,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "medium",
+  "unmet_demand_evidence": "711k launch",
+  "competitor_performance": "-"
+ },
+ {
+  "topic": "Gemini Live 1 / Live Duplex 1 (16 Dec): more natural voice chats, tasks continue after you hang up; English-correction use",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "16 Dec",
+  "scores": {
+   "audienceDemand": 62,
+   "contentGap": 40,
+   "trendMomentum": 45,
+   "retentionPotential": 58,
+   "commentPotential": 52,
+   "sharePotential": 55,
+   "visualPotential": 62,
+   "timingAdvantage": 40
+  },
+  "score_reasons": "19 videos <14 d (Google's own 253k/207k); same angle as our 20 Dec GPT-Live video.",
+  "sources": [
+   {
+    "url": "https://releasebot.io/updates/google/gemini",
+    "outlet": "Releasebot (Google notes)",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 13,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=gemini+live+1",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "19 <14d"
+   }
+  ],
+  "risks": {
+   "saturation": 60,
+   "declining_interest": 30,
+   "factual_uncertainty": 30,
+   "production_complexity": 30,
+   "asset_availability": 30,
+   "copyright": 5,
+   "misleading": 30,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 30,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "low",
+  "unmet_demand_evidence": "253k",
+  "competitor_performance": "saturated"
+ },
+ {
+  "topic": "Gemini Helium becomes the free default model behind the Gemini agent (18 Dec)",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "18 Dec",
+  "scores": {
+   "audienceDemand": 60,
+   "contentGap": 35,
+   "trendMomentum": 40,
+   "retentionPotential": 45,
+   "commentPotential": 40,
+   "sharePotential": 40,
+   "visualPotential": 40,
+   "timingAdvantage": 35
+  },
+  "score_reasons": "19 videos <14 d (AI Revolution 250k); model launch, little for viewers to do; overlaps 15 Dec Gemini Agent video.",
+  "sources": [
+   {
+    "url": "https://momenticmarketing.com/ai-updates/gemini-helium-2026-12",
+    "outlet": "Momentic",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 11,
+    "note": ""
+   },
+   {
+    "url": "https://releasebot.io/updates/google/gemini",
+    "outlet": "Releasebot",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 11,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=gemini+helium",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "19 <14d"
+   }
+  ],
+  "risks": {
+   "saturation": 65,
+   "declining_interest": 30,
+   "factual_uncertainty": 20,
+   "production_complexity": 40,
+   "asset_availability": 40,
+   "copyright": 5,
+   "misleading": 30,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "low",
+  "unmet_demand_evidence": "250k",
+  "competitor_performance": "saturated"
+ },
+ {
+  "topic": "Colorado's rewritten AI law starts 1 Jan: rules for automated decisions about jobs, loans, housing, health care and school",
+  "audience": "18-23",
+  "bucket": "experimental",
+  "trend_direction": "1 Jan",
+  "scores": {
+   "audienceDemand": 35,
+   "contentGap": 70,
+   "trendMomentum": 55,
+   "retentionPotential": 45,
+   "commentPotential": 40,
+   "sharePotential": 35,
+   "visualPotential": 35,
+   "timingAdvantage": 70
+  },
+  "score_reasons": "Demand tiny ('colorado ai law' max 3.9k); one US state; law was heavily cut back in May.",
+  "sources": [
+   {
+    "url": "https://eltintero.substack.com/p/ai-made-simple-december-28-2026",
+    "outlet": "AI Made Simple",
+    "type": "news",
+    "reliability": "low",
+    "age_days": 1,
+    "note": ""
+   },
+   {
+    "url": "https://www.gtlaw.com/en/insights/2026/5/colorado-repeals-and-replaces-the-colorado-ai-act",
+    "outlet": "Greenberg Traurig",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 220,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=colorado+ai+law",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "3 <14d max 1.6k"
+   }
+  ],
+  "risks": {
+   "saturation": 20,
+   "declining_interest": 30,
+   "factual_uncertainty": 40,
+   "production_complexity": 40,
+   "asset_availability": 40,
+   "copyright": 5,
+   "misleading": 30,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "high",
+  "unmet_demand_evidence": "very low",
+  "competitor_performance": "-"
+ },
+ {
+  "topic": "ChatGPT merges Chat and Work into one view; auto-switches to reasoning; shared ChatGPT/Codex allowance (Pro first, Plus soon)",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "14 Dec",
+  "scores": {
+   "audienceDemand": 50,
+   "contentGap": 50,
+   "trendMomentum": 30,
+   "retentionPotential": 45,
+   "commentPotential": 45,
+   "sharePotential": 40,
+   "visualPotential": 45,
+   "timingAdvantage": 30
+  },
+  "score_reasons": "Paid tiers only, 2 weeks old; 'ChatGPT Plus limits just changed' 44k.",
+  "sources": [
+   {
+    "url": "https://cryptobriefing.com/openai-merges-chat-work-chatgpt-pro/",
+    "outlet": "Crypto Briefing",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 15,
+    "note": ""
+   },
+   {
+    "url": "https://digitaltrends.com/computing/chatgpt-is-combining-chat-and-work-so-you-wont-need-to-switch-tabs-anymore",
+    "outlet": "Digital Trends",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 15,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=chatgpt+chat+and+work+merged",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "8 <14d max 44k"
+   }
+  ],
+  "risks": {
+   "saturation": 40,
+   "declining_interest": 40,
+   "factual_uncertainty": 20,
+   "production_complexity": 40,
+   "asset_availability": 40,
+   "copyright": 5,
+   "misleading": 30,
+   "short_lifespan": 50,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "medium",
+  "unmet_demand_evidence": "44k",
+  "competitor_performance": "-"
+ },
+ {
+  "topic": "Claude builds custom phone home-screen widgets from a prompt (beta 14 Dec), paid only",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "launched 14 Dec, Wired 27 Dec",
+  "scores": {
+   "audienceDemand": 80,
+   "contentGap": 40,
+   "trendMomentum": 48,
+   "retentionPotential": 70,
+   "commentPotential": 62,
+   "sharePotential": 60,
+   "visualPotential": 88,
+   "timingAdvantage": 40
+  },
+  "score_reasons": "Carried over from 28 Dec cycle: Claude's own video 2.23M; 20 videos <14 d; saturated. Would be a 2nd Claude topic today.",
+  "sources": [
+   {
+    "url": "https://www.testingcatalog.com/claude-builds-custom-home-screen-widgets-on-ios-and-android/",
+    "outlet": "TestingCatalog",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 15,
+    "note": ""
+   },
+   {
+    "url": "https://www.androidheadlines.com/2026/12/claude-custom-home-screen-widgets-ios-android.html",
+    "outlet": "Android Headlines",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 14,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=claude+widgets",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "28 Dec: 20 <14d, 3 >100k"
+   }
+  ],
+  "risks": {
+   "saturation": 70,
+   "declining_interest": 25,
+   "factual_uncertainty": 15,
+   "production_complexity": 40,
+   "asset_availability": 30,
+   "copyright": 10,
+   "misleading": 20,
+   "short_lifespan": 45,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "low",
+  "unmet_demand_evidence": "2.23M official",
+  "competitor_performance": "saturated"
+ },
+ {
+  "topic": "Paradox Interactive tells staff generative AI use is mandatory; devs speak out",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "18-27 Dec",
+  "scores": {
+   "audienceDemand": 58,
+   "contentGap": 66,
+   "trendMomentum": 62,
+   "retentionPotential": 58,
+   "commentPotential": 78,
+   "sharePotential": 58,
+   "visualPotential": 50,
+   "timingAdvantage": 62
+  },
+  "score_reasons": "Carried over from 28 Dec; gaming-AI angle used yesterday (Steam).",
+  "sources": [
+   {
+    "url": "https://techpowerup.com/355932/paradox-interactive-leans-into-generative-ai-and-refusing-has-consequences",
+    "outlet": "TechPowerUp",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 11,
+    "note": ""
+   },
+   {
+    "url": "https://notebookcheck.net/Paradox-wanted-to-save-jobs-with-AI-now-employees-are-speaking-out.1482610.0.html",
+    "outlet": "Notebookcheck",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 3,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=steam+ai+games",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "28 Dec data"
+   }
+  ],
+  "risks": {
+   "saturation": 30,
+   "declining_interest": 35,
+   "factual_uncertainty": 40,
+   "production_complexity": 50,
+   "asset_availability": 40,
+   "copyright": 10,
+   "misleading": 30,
+   "short_lifespan": 50,
+   "celebrity_dependence": 10
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 50,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "medium",
+  "unmet_demand_evidence": "67.8k/17h",
+  "competitor_performance": "few"
+ },
+ {
+  "topic": "YouTube ambient/lo-fi creators advertise 'NO AI' as a selling point",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "Fast Company 27 Dec",
+  "scores": {
+   "audienceDemand": 62,
+   "contentGap": 55,
+   "trendMomentum": 45,
+   "retentionPotential": 58,
+   "commentPotential": 64,
+   "sharePotential": 58,
+   "visualPotential": 70,
+   "timingAdvantage": 45
+  },
+  "score_reasons": "Carried over; overlaps 24 Dec Gen Z angle.",
+  "sources": [
+   {
+    "url": "https://www.fastcompany.com/91661827/youtube-ambient-music-scene-ai-pushback",
+    "outlet": "Fast Company",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 2,
+    "note": ""
+   },
+   {
+    "url": "https://futurism.com/youtube-playlists-no-ai",
+    "outlet": "Futurism",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 31,
+    "note": ""
+   }
+  ],
+  "risks": {
+   "saturation": 40,
+   "declining_interest": 20,
+   "factual_uncertainty": 30,
+   "production_complexity": 30,
+   "asset_availability": 30,
+   "copyright": 20,
+   "misleading": 20,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 30,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "medium",
+  "unmet_demand_evidence": "playlists",
+  "competitor_performance": "-"
+ },
+ {
+  "topic": "'Slop Sans' font flags AI-style cliches as you type",
+  "audience": "18-23",
+  "bucket": "experimental",
+  "trend_direction": "viral ~8-27 Dec",
+  "scores": {
+   "audienceDemand": 55,
+   "contentGap": 58,
+   "trendMomentum": 50,
+   "retentionPotential": 55,
+   "commentPotential": 55,
+   "sharePotential": 62,
+   "visualPotential": 72,
+   "timingAdvantage": 45
+  },
+  "score_reasons": "Carried over; sources disagree on what the font is.",
+  "sources": [
+   {
+    "url": "https://www.digitaltrends.com/computing/spellcheck-for-ai-slop-is-here-and-its-just-a-font/",
+    "outlet": "Digital Trends",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 2,
+    "note": ""
+   },
+   {
+    "url": "https://designcompass.org/en/2026/12/11/mixfont-slop-sans-ai-typeface/",
+    "outlet": "Design Compass",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 18,
+    "note": "conflicting"
+   }
+  ],
+  "risks": {
+   "saturation": 40,
+   "declining_interest": 30,
+   "factual_uncertainty": 60,
+   "production_complexity": 30,
+   "asset_availability": 40,
+   "copyright": 10,
+   "misleading": 30,
+   "short_lifespan": 50,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 30,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "?",
+  "unmet_demand_evidence": "weak",
+  "competitor_performance": "-"
+ },
+ {
+  "topic": "Grok 4.8 beta 'shortly after Christmas' (Musk)",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "26-29 Dec",
+  "scores": {
+   "audienceDemand": 60,
+   "contentGap": 50,
+   "trendMomentum": 62,
+   "retentionPotential": 45,
+   "commentPotential": 55,
+   "sharePotential": 40,
+   "visualPotential": 45,
+   "timingAdvantage": 55
+  },
+  "score_reasons": "Musk claims only, not released; 15 videos <14 d max 120k.",
+  "sources": [
+   {
+    "url": "https://forklog.com/en/musk-revises-grok-4-8-plans-announces-beta-version/",
+    "outlet": "ForkLog",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 3,
+    "note": ""
+   },
+   {
+    "url": "https://www.newsbytesapp.com/news/science/musk-says-grok-4-8-with-1-8t-parameters-will-launch-soon/story",
+    "outlet": "NewsBytes",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 3,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=grok+4.8",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "15 <14d max 120k"
+   }
+  ],
+  "risks": {
+   "saturation": 50,
+   "declining_interest": 30,
+   "factual_uncertainty": 70,
+   "production_complexity": 30,
+   "asset_availability": 40,
+   "copyright": 5,
+   "misleading": 50,
+   "short_lifespan": 60,
+   "celebrity_dependence": 70
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 30,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "medium",
+  "unmet_demand_evidence": "120k",
+  "competitor_performance": "15"
+ },
+ {
+  "topic": "Young US adults use chatbots for mental-health help: 34% ever, 27% past month (Harvard/Rutgers, n=1,500)",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "30 Nov",
+  "scores": {
+   "audienceDemand": 50,
+   "contentGap": 60,
+   "trendMomentum": 30,
+   "retentionPotential": 55,
+   "commentPotential": 55,
+   "sharePotential": 50,
+   "visualPotential": 40,
+   "timingAdvantage": 30
+  },
+  "score_reasons": "Sensitive mental-health topic, a month old; overlaps 26 Dec safety study.",
+  "sources": [
+   {
+    "url": "https://www.yahoo.com/news/us/articles/surprising-number-young-us-adults-174015955.html",
+    "outlet": "Yahoo/HealthDay",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 29,
+    "note": ""
+   }
+  ],
+  "risks": {
+   "saturation": 30,
+   "declining_interest": 40,
+   "factual_uncertainty": 20,
+   "production_complexity": 40,
+   "asset_availability": 40,
+   "copyright": 10,
+   "misleading": 40,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "-",
+  "unmet_demand_evidence": "-",
+  "competitor_performance": "-"
+ },
+ {
+  "topic": "Exam halls worldwide crack down on AI cheating (Korea seals shirt buttons, phones buzz; UK ~7,000 proven AI cheating cases)",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "17 Nov",
+  "scores": {
+   "audienceDemand": 70,
+   "contentGap": 45,
+   "trendMomentum": 25,
+   "retentionPotential": 62,
+   "commentPotential": 70,
+   "sharePotential": 62,
+   "visualPotential": 62,
+   "timingAdvantage": 30
+  },
+  "score_reasons": "'ai exam cheating' 0 videos <14 d but huge old hits (20.9M, 4.9M); news is 6 weeks old - no fresh hook today.",
+  "sources": [
+   {
+    "url": "https://digitaltrends.com/cool-tech/exam-halls-are-putting-stickers-on-shirt-buttons-because-ai-cheating-has-gone-global",
+    "outlet": "Digital Trends",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 42,
+    "note": ""
+   },
+   {
+    "url": "https://oecd.ai/en/incidents/2026-11-17-49ed",
+    "outlet": "OECD.AI",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 42,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=ai+exam+cheating",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "0 <14d"
+   }
+  ],
+  "risks": {
+   "saturation": 50,
+   "declining_interest": 40,
+   "factual_uncertainty": 25,
+   "production_complexity": 40,
+   "asset_availability": 40,
+   "copyright": 10,
+   "misleading": 30,
+   "short_lifespan": 50,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "high",
+  "unmet_demand_evidence": "old 20.9M",
+  "competitor_performance": "-"
+ },
+ {
+  "topic": "North Korean hackers used AI to impersonate people on video calls; >$400M crypto stolen (DOJ)",
+  "audience": "18-23",
+  "bucket": "experimental",
+  "trend_direction": "late Dec",
+  "scores": {
+   "audienceDemand": 45,
+   "contentGap": 55,
+   "trendMomentum": 45,
+   "retentionPotential": 55,
+   "commentPotential": 50,
+   "sharePotential": 52,
+   "visualPotential": 50,
+   "timingAdvantage": 40
+  },
+  "score_reasons": "Crypto theft, single newsletter source found.",
+  "sources": [
+   {
+    "url": "https://eltintero.substack.com/p/ai-made-simple-december-28-2026",
+    "outlet": "AI Made Simple",
+    "type": "news",
+    "reliability": "low",
+    "age_days": 1,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=ai+deepfake+job+interview+scam",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "0 <14d"
+   }
+  ],
+  "risks": {
+   "saturation": 30,
+   "declining_interest": 30,
+   "factual_uncertainty": 60,
+   "production_complexity": 40,
+   "asset_availability": 40,
+   "copyright": 10,
+   "misleading": 40,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "?",
+  "unmet_demand_evidence": "?",
+  "competitor_performance": "-"
+ },
+ {
+  "topic": "Siri AI in iOS 27.3 (14 Dec): 30 new app actions, daily limits for heavy users",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "14 Dec",
+  "scores": {
+   "audienceDemand": 78,
+   "contentGap": 30,
+   "trendMomentum": 35,
+   "retentionPotential": 60,
+   "commentPotential": 55,
+   "sharePotential": 55,
+   "visualPotential": 70,
+   "timingAdvantage": 30
+  },
+  "score_reasons": "Saturated: 'ios 27.3 siri' 14 videos <14 d, 7 >100k (482k); iOS 27.4 now the talk.",
+  "sources": [
+   {
+    "url": "https://9to5mac.com/2026/12/15/ios-27-3-gives-siri-ai-these-30-new-app-actions-as-revealed-by-apple/",
+    "outlet": "9to5Mac",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 14,
+    "note": ""
+   },
+   {
+    "url": "https://ibtimes.co.uk/apple-ios-27-3-expands-siri-ai-apps-1838883",
+    "outlet": "IBTimes UK",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 14,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=ios+27.3+siri",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "14 <14d, 7 >100k"
+   }
+  ],
+  "risks": {
+   "saturation": 80,
+   "declining_interest": 30,
+   "factual_uncertainty": 20,
+   "production_complexity": 40,
+   "asset_availability": 40,
+   "copyright": 10,
+   "misleading": 30,
+   "short_lifespan": 50,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "low",
+  "unmet_demand_evidence": "482k",
+  "competitor_performance": "saturated"
+ },
+ {
+  "topic": "AI New Year's resolution plans (ChatGPT/Gemini/Claude as goal coach for 2027)",
+  "audience": "18-23",
+  "bucket": "experimental",
+  "trend_direction": "seasonal 29 Dec-2 Jan",
+  "scores": {
+   "audienceDemand": 62,
+   "contentGap": 50,
+   "trendMomentum": 55,
+   "retentionPotential": 55,
+   "commentPotential": 58,
+   "sharePotential": 62,
+   "visualPotential": 55,
+   "timingAdvantage": 75
+  },
+  "score_reasons": "Evergreen how-to, no news; 9 videos <14 d (160k DOAC). Would be advice, not a verified story.",
+  "sources": [
+   {
+    "url": "https://www.tomsguide.com/ai/which-ai-is-best-for-new-years-resolutions-i-tested-chatgpt-gemini-and-claude-to-find-out",
+    "outlet": "Tom's Guide",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 10,
+    "note": "opinion test"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=ai+new+year+resolution",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "9 <14d"
+   }
+  ],
+  "risks": {
+   "saturation": 40,
+   "declining_interest": 30,
+   "factual_uncertainty": 40,
+   "production_complexity": 30,
+   "asset_availability": 40,
+   "copyright": 10,
+   "misleading": 30,
+   "short_lifespan": 70,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 30,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "medium",
+  "unmet_demand_evidence": "160k",
+  "competitor_performance": "-"
+ },
+ {
+  "topic": "Xbox Gaming Copilot AI helper on consoles",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "no new date",
+  "scores": {
+   "audienceDemand": 45,
+   "contentGap": 50,
+   "trendMomentum": 20,
+   "retentionPotential": 45,
+   "commentPotential": 45,
+   "sharePotential": 40,
+   "visualPotential": 50,
+   "timingAdvantage": 20
+  },
+  "score_reasons": "No new news found in Dec; 'xbox gaming copilot' 0 videos <14 d and 'Xbox is moving on from Gaming Copilot' 7 mo ago.",
+  "sources": [
+   {
+    "url": "https://www.kitguru.net/gaming/joao-silva/microsoft-confirms-gaming-copilot-is-expanding-to-xbox-series-xs/",
+    "outlet": "KitGuru",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 200,
+    "note": "old"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=xbox+gaming+copilot",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "0 <14d"
+   }
+  ],
+  "risks": {
+   "saturation": 30,
+   "declining_interest": 60,
+   "factual_uncertainty": 60,
+   "production_complexity": 40,
+   "asset_availability": 40,
+   "copyright": 10,
+   "misleading": 30,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "?",
+  "unmet_demand_evidence": "?",
+  "competitor_performance": "-"
+ },
+ {
+  "topic": "TikTok AI-content slider ('see less AI') + AI labels/watermarks",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "Nov-4 Dec",
+  "scores": {
+   "audienceDemand": 65,
+   "contentGap": 45,
+   "trendMomentum": 20,
+   "retentionPotential": 55,
+   "commentPotential": 55,
+   "sharePotential": 55,
+   "visualPotential": 60,
+   "timingAdvantage": 20
+  },
+  "score_reasons": "Weeks old, widely covered; 'tiktok ai slider' 2 irrelevant <14 d.",
+  "sources": [
+   {
+    "url": "https://newsroom.tiktok.com/TikTok-more-tools-to-provide-clarity-and-control-around-ai-generated-content?lang=en-150",
+    "outlet": "TikTok Newsroom",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 25,
+    "note": ""
+   },
+   {
+    "url": "https://www.engadget.com/social-media/tiktok-will-let-users-tone-down-the-amount-of-ai-content-in-their-feed-050100596.html",
+    "outlet": "Engadget",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 400,
+    "note": "2025 test"
+   }
+  ],
+  "risks": {
+   "saturation": 50,
+   "declining_interest": 50,
+   "factual_uncertainty": 20,
+   "production_complexity": 30,
+   "asset_availability": 30,
+   "copyright": 10,
+   "misleading": 30,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 30,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "?",
+  "unmet_demand_evidence": "?",
+  "competitor_performance": "-"
+ },
+ {
+  "topic": "Gemini blocks cryptanalysis requests (27 Dec)",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: same angle as 24 Dec 'Claude refusing math' video",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Trump lets AI chip export bills become law",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: geopolitics",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Hinton warns of AI 'Chernobyl' 2027",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: opinion",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "SK hynix HBM4E mass production",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: chips",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Singapore charges Megaspeed (Nvidia smuggling)",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: crime/chips",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Tencent Enflame chip spend",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: corporate",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Venice AI revenue",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: finance",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "OpenAI $1T IPO revenue pressure",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: finance - excluded by audience rule",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Cyient guidance cut",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: stocks",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "IndraMind buys Graphext assets",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: corporate",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "China draft AI law (81 articles)",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: foreign policy",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Mistral cyberattack",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: company security",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Amazon Health AI exposed its code",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: health/enterprise",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Bedrock Managed Agents",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: developer",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "AI scribes surprise bills",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: US health billing, not 18-23",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Montreal AI traffic lights gridlock",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: local curiosity, single source",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "DeepMind task-coordination economics paper",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: research",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Peer review standardisation 1.4M preprints",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: academia",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Anthropic engineer: Claude allowed to kill in some cases",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: sensational quote, defence policy",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Anthropic 14-day speed-limit pilot",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: lab safety research",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Cloudflare agentic attacks report",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: enterprise security",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Moore Threads Lushan GPU",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: hardware",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Pydantic AI release",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: developer",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "llm-fingerprint-audit",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: developer",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Stanford employment 22-25 AI-exposed jobs",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: 2025 paper; job angle used 28 Dec",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Burning Glass code-review skill demand",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: jobs angle used 28 Dec",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Anthropic learning-library quiz study",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: same angle as 21 Dec homework-AI video",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "IRS app built with Claude",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: government IT",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Spotify Wrapped AI features (2 Dec)",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: 4 weeks old",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Instagram Muse in DMs (24 Nov)",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: 5 weeks old; Muse used 18/21 Dec",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Instagram AI age estimation",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: Nov, teen accounts - audience is 18+",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "ChatGPT ads for Free/Go",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: Feb 2026, old",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Meta 2026 recap / Muse Charm",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: recap; Muse Charm used 7 Dec",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Snapchat AI Sponsored Snaps",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: advertiser product",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Brown University in-person exam score drop",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: July 2026, old",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Alcorn State 'Madagascar' AI trap",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: Aug 2026, old",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Gemini Skills replace Gems",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: Sep 2026, old",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Discord messages on Google",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: used 25 Dec",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Character.AI sale",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: used 20 Dec",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "Steam AI games",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: used 28 Dec slot 2",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ },
+ {
+  "topic": "AI-written CVs (MIT)",
+  "audience": "18-23",
+  "bucket": "-",
+  "status_note": "screened out at discovery: used 28 Dec slot 1",
+  "scores": {},
+  "sources": [],
+  "screened": true
+ }
+]

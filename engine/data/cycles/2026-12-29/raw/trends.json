@@ -1,0 +1,58 @@
+{
+ "source": "google_trends_rss",
+ "geo": "US",
+ "fetched_at": "2026-12-29T01:30:35+00:00",
+ "reliability": "high for relative daily interest; general audience, not niche",
+ "items": [
+  {
+   "query": "actor sues rockstar games",
+   "traffic": "5000+",
+   "date": "Mon, 28 Dec 2026 17:10:00 -0800"
+  },
+  {
+   "query": "wa state vs lsu",
+   "traffic": "200+",
+   "date": "Mon, 28 Dec 2026 17:10:00 -0800"
+  },
+  {
+   "query": "jackson dart",
+   "traffic": "200+",
+   "date": "Mon, 28 Dec 2026 17:10:00 -0800"
+  },
+  {
+   "query": "tomi lahren",
+   "traffic": "200+",
+   "date": "Mon, 28 Dec 2026 17:10:00 -0800"
+  },
+  {
+   "query": "warriors vs suns",
+   "traffic": "5000+",
+   "date": "Mon, 28 Dec 2026 17:00:00 -0800"
+  },
+  {
+   "query": "jared goff",
+   "traffic": "2000+",
+   "date": "Mon, 28 Dec 2026 17:00:00 -0800"
+  },
+  {
+   "query": "laura rutledge",
+   "traffic": "2000+",
+   "date": "Mon, 28 Dec 2026 17:00:00 -0800"
+  },
+  {
+   "query": "matt nagy",
+   "traffic": "1000+",
+   "date": "Mon, 28 Dec 2026 17:00:00 -0800"
+  },
+  {
+   "query": "austin rivers",
+   "traffic": "1000+",
+   "date": "Mon, 28 Dec 2026 17:00:00 -0800"
+  },
+  {
+   "query": "troy aikman joe buck",
+   "traffic": "1000+",
+   "date": "Mon, 28 Dec 2026 17:00:00 -0800"
+  }
+ ]
+}

@@ -1,0 +1,209 @@
+{
+ "source": "youtube_search",
+ "query": "gemini live 1",
+ "url": "https://www.youtube.com/results?search_query=gemini%20live%201",
+ "fetched_at": "2026-12-29T01:31:27+00:00",
+ "reliability": "high (platform data, public counts)",
+ "results": [
+  {
+   "title": "Introducing Gemini Live Duplex 1",
+   "channel": "Google for Developers",
+   "views": 207075,
+   "published": "12d ago",
+   "age_days": 12,
+   "length": "2:23",
+   "id": "fUG4HaMqnek",
+   "views_per_day": 17256
+  },
+  {
+   "title": "Gemini 4 Live Is Already Old. Meet Gemini Live 1",
+   "channel": "LiveKit and codeSTACKr",
+   "views": 2264,
+   "published": "11d ago",
+   "age_days": 11,
+   "length": "1:29",
+   "id": "dfekZ0GMqFM",
+   "views_per_day": 206
+  },
+  {
+   "title": "Google's Full-Duplex Voice Model, Tested",
+   "channel": "LiveKit and codeSTACKr",
+   "views": 8387,
+   "published": "12d ago",
+   "age_days": 12,
+   "length": "3:41",
+   "id": "-xNH1Wv4mVg",
+   "views_per_day": 699
+  },
+  {
+   "title": "Google's NEW Gemini Live Duplex 1 Changes AI Receptionists (2027)",
+   "channel": "iampauljames",
+   "views": 20,
+   "published": "31\u00a0min ago",
+   "age_days": 0.02,
+   "length": "10:05",
+   "id": "l_HCTfhtnAg",
+   "views_per_day": 40
+  },
+  {
+   "title": "Google Gemini Transcribe 1 & Live 1 is NEXT LEVEL",
+   "channel": "AI with Surya",
+   "views": 14094,
+   "published": "2w ago",
+   "age_days": 14,
+   "length": "8:40",
+   "id": "2Qb-km4yklg",
+   "views_per_day": 1007
+  },
+  {
+   "title": "\"Stop Talking\" | Gemini Live Duplex 1 Corrects Your English While You Speak",
+   "channel": "Cloud English",
+   "views": 74281,
+   "published": "4d ago",
+   "age_days": 4,
+   "length": "16:41",
+   "id": "hqSc9qB7Ljk",
+   "views_per_day": 18570
+  },
+  {
+   "title": "Gemini Live 1 vs Duplex 1: Which Can You Try on Your Phone?",
+   "channel": "AI Beyond Borders",
+   "views": 210,
+   "published": "12d ago",
+   "age_days": 12,
+   "length": "8:31",
+   "id": "UrQJcXhsqrM",
+   "views_per_day": 18
+  },
+  {
+   "title": "Gemini Live now with full-duplex and WebRTC",
+   "channel": "thorwebdev",
+   "views": 331,
+   "published": "12d ago",
+   "age_days": 12,
+   "length": "1:10",
+   "id": "JSWY4rZbUrA",
+   "views_per_day": 28
+  },
+  {
+   "title": "Google's Gemini Live Duplex 1: Can It Change Its Answer Mid-Sentence?",
+   "channel": "Vaughan Ashe",
+   "views": 117,
+   "published": "11d ago",
+   "age_days": 11,
+   "length": "2:02",
+   "id": "-Nr-normYrs",
+   "views_per_day": 11
+  },
+  {
+   "title": "Gemini Live Duplex 1 Hits #1! Pi-1 7-Min Robot, Meta Muse & Claude Cover-Up Study! AI NEWS",
+   "channel": "Superposition",
+   "views": 1053,
+   "published": "12d ago",
+   "age_days": 12,
+   "length": "6:52",
+   "id": "Egqg4PQ0Gwk",
+   "views_per_day": 88
+  },
+  {
+   "title": "Google's New AI Voice Agent Is FREE \u2014 Gemini Live 1 Explained",
+   "channel": "Bot & Business",
+   "views": 58,
+   "published": "11d ago",
+   "age_days": 11,
+   "length": "4:03",
+   "id": "7OP4KK-r4kg",
+   "views_per_day": 5
+  },
+  {
+   "title": "Gemini Live Duplex 1 vs Live 1 vs GPT-Live: I Tested All Three",
+   "channel": "GoVenture ",
+   "views": 14189,
+   "published": "10d ago",
+   "age_days": 10,
+   "length": "15:20",
+   "id": "pZhGeZv5uNE",
+   "views_per_day": 1419
+  },
+  {
+   "title": "Gemini Live Duplex 1 & Gemini Live 1: Add Real-Time Audio-Visual Conversations To Any App",
+   "channel": "AI, SwiftUI Animation & Agentic Coding ",
+   "views": 338,
+   "published": "9d ago",
+   "age_days": 9,
+   "length": "10:02",
+   "id": "vfgXm-q8wEQ",
+   "views_per_day": 38
+  },
+  {
+   "title": "New Gemini Live Updates are CRAZY GOOD! \ud83e\udd2f",
+   "channel": "Julian Goldie SEO",
+   "views": 17924,
+   "published": "3d ago",
+   "age_days": 3,
+   "length": "9:04",
+   "id": "7diiRu9TR58",
+   "views_per_day": 5975
+  },
+  {
+   "title": "NEW Gemini Live Duplex 1 update is INSANE!",
+   "channel": "The AI Detective",
+   "views": 1,
+   "published": "1h ago",
+   "age_days": 0.04,
+   "length": "9:57",
+   "id": "XnvjReBIGzI",
+   "views_per_day": 2
+  },
+  {
+   "title": "Google's Gemini Live Duplex 1 + Telegent: Full-Duplex Voice AI on a Real Mobile Number",
+   "channel": "The Brown Cowboy \ud83e\udd20  - Taha Abbasi",
+   "views": 447,
+   "published": "11d ago",
+   "age_days": 11,
+   "length": "1:17",
+   "id": "9PdCxsolsjs",
+   "views_per_day": 41
+  },
+  {
+   "title": "Gemini Live Duplex 1: See, listen, and talk all at once",
+   "channel": "LLM Master",
+   "views": 3628,
+   "published": "11d ago",
+   "age_days": 11,
+   "length": "9:30",
+   "id": "qIDcv5SESE4",
+   "views_per_day": 330
+  },
+  {
+   "title": "What is Google Gemini LIVE, How does it work? How to set up?",
+   "channel": "Erin Lawrence",
+   "views": 59561,
+   "published": "2y ago",
+   "age_days": 730,
+   "length": "6:28",
+   "id": "fJ64TRcodfM",
+   "views_per_day": 82
+  },
+  {
+   "title": "Everything You Need to Know About the New Gemini Agent",
+   "channel": "Google Gemini",
+   "views": 252893,
+   "published": "2w ago",
+   "age_days": 14,
+   "length": "5:58",
+   "id": "8olBU_vS62c",
+   "views_per_day": 18064
+  },
+  {
+   "title": "Titanium + Live Duplex 1 -- Google\u2019s Biggest Gemini Upgrade Yet",
+   "channel": "Codedigipt",
+   "views": 2267,
+   "published": "11d ago",
+   "age_days": 11,
+   "length": "12:42",
+   "id": "eFqwgKs6cjk",
+   "views_per_day": 206
+  }
+ ]
+}
