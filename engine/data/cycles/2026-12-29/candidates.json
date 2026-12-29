@@ -103,7 +103,7 @@
   "publishing_window": "today-3 days",
   "production_complexity": 45,
   "facts_verified_2plus": true,
-  "used_before": false,
+  "used_before": true,
   "content_gap": "leading video is sensational ('hacks 16 million users'); no calm explainer Short",
   "unmet_demand_evidence": "168.7k in 8 h; privacy explainer 520.9k",
   "competitor_performance": "16 videos <14 d, median 122"
@@ -114,8 +114,8 @@
   "bucket": "validated",
   "trend_direction": "HBS working paper, Fortune 6 Dec, re-covered through Dec",
   "scores": {
-   "audienceDemand": 72,
-   "contentGap": 62,
+   "audienceDemand": 74,
+   "contentGap": 66,
    "trendMomentum": 40,
    "retentionPotential": 70,
    "commentPotential": 74,
@@ -123,7 +123,7 @@
    "visualPotential": 66,
    "timingAdvantage": 52
   },
-  "score_reasons": "Demand: 'is chatgpt plus worth it' median 65.5k, 3 >100k <14 d (alexkerss 262k, Pocketful of AI 138k, lustoykov 110k); Chris Titus 'I cancelled all my AI subscriptions' 123k (6 d). Gap: no Short explains the Harvard numbers ('harvard ai subscription study' hits are other Harvard videos). Momentum weak: paper ~3 weeks old. Young-adult frame: $20/month subscriptions.",
+  "score_reasons": "Demand: 'is chatgpt plus worth it' median 65.5k, 3 >100k <14 d (alexkerss 262k, Pocketful of AI 138k, lustoykov 110k); Chris Titus 'I cancelled all my AI subscriptions' 123k (6 d). Gap: no Short explains the Harvard numbers ('harvard ai subscription study' hits are other Harvard videos). Momentum weak: paper ~3 weeks old. Young-adult frame: $20/month subscriptions. Slot-2 refresh 29 Dec: all video facts confirmed in 2+ sources (Fortune, HBS WK, OODA, LDS); 'harvard study ai subscription' shows Harvard-AI framing pulls (276k in 5 d, 3.1M in 1 mo) but none explain this paper; 'ai subscription worth it' median 113.6k.",
   "sources": [
    {
     "url": "https://fortune.com/2026/12/06/ai-subscription-retention-harvard-study/",
@@ -164,6 +164,30 @@
     "reliability": "high",
     "age_days": 0,
     "note": "Chris Titus 123k 6 d"
+   },
+   {
+    "url": "https://library.hbs.edu/working-knowledge/gen-ai-has-many-fans-but-few-consumers-pay-for-it",
+    "outlet": "HBS Working Knowledge",
+    "type": "primary",
+    "reliability": "high",
+    "age_days": 46,
+    "note": "2.9%, 20-45% retention, +10% price -> -46% demand, 114B Fiserv transactions"
+   },
+   {
+    "url": "https://letsdatascience.com/news/nber-paper-finds-29-of-us-consumers-pay-for-ai-379c8f57",
+    "outlet": "Let's Data Science (NBER WP 35953)",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 22,
+    "note": "2.9%, 20-45%, basic plans <=$30, 174M consumers/114B transactions"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=harvard+study+ai+subscription",
+    "outlet": "YouTube search (comp.py 29 Dec slot 2)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "4 <14d; 'Harvard Just Discovered What AI Is Actually For' 276k 5d (different study); 'only 3% pay for ai' median 142"
    }
   ],
   "risks": {
@@ -187,7 +211,7 @@
   "visual_concept": "a stack of 100 coins where 3 are gold",
   "publishing_window": "today-3 days",
   "production_complexity": 35,
-  "facts_verified_2plus": false,
+  "facts_verified_2plus": true,
   "used_before": false,
   "content_gap": "medium",
   "unmet_demand_evidence": "262k plan explainers",

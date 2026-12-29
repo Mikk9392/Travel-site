@@ -2,7 +2,7 @@
  "source": "youtube_search",
  "query": "only 3% pay for ai",
  "url": "https://www.youtube.com/results?search_query=only%203%25%20pay%20for%20ai",
- "fetched_at": "2026-12-29T01:29:55+00:00",
+ "fetched_at": "2026-12-29T06:39:05+00:00",
  "reliability": "high (platform data, public counts)",
  "results": [
   {
@@ -36,16 +36,6 @@
    "views_per_day": null
   },
   {
-   "title": "Only 3 in 100 Americans Pay for AI \u2014 So Who Pays the $750 Billion Bill?",
-   "channel": "Global Explainer",
-   "views": 66,
-   "published": "2w ago",
-   "age_days": 14,
-   "length": "9:24",
-   "id": "GH_gj6vtZwE",
-   "views_per_day": 5
-  },
-  {
    "title": "How Much Do You Really Need to Pay for AI",
    "channel": "MulliLabs",
    "views": 195,
@@ -56,14 +46,24 @@
    "views_per_day": 39
   },
   {
+   "title": "Only 3 in 100 Americans Pay for AI \u2014 So Who Pays the $750 Billion Bill?",
+   "channel": "Global Explainer",
+   "views": 66,
+   "published": "2w ago",
+   "age_days": 14,
+   "length": "9:24",
+   "id": "GH_gj6vtZwE",
+   "views_per_day": 5
+  },
+  {
    "title": "3 Quadrillion Tokens Show Who Really Uses AI",
    "channel": "Better Stack",
-   "views": 59746,
+   "views": 59845,
    "published": "4d ago",
    "age_days": 4,
    "length": "7:10",
    "id": "sRmFppAi3VA",
-   "views_per_day": 14936
+   "views_per_day": 14961
   },
   {
    "title": "The $1.8 Trillion Rent Bill Behind AI",
@@ -78,41 +78,41 @@
   {
    "title": "How Will People Generate Wealth If AI Does Everything?",
    "channel": "Theo Von Clips",
-   "views": 913685,
+   "views": 914112,
    "published": "1y ago",
    "age_days": 365,
    "length": "5:10",
    "id": "DFnoQkYUqgU",
-   "views_per_day": 2503
+   "views_per_day": 2504
   },
   {
    "title": "I\u2019ve worked in AI for 3 months\u2026 here are my thoughts",
    "channel": "Jett Franzen",
-   "views": 126044,
+   "views": 126084,
    "published": "8d ago",
    "age_days": 8,
    "length": "14:23",
    "id": "ZfCDlplU4N4",
-   "views_per_day": 15756
+   "views_per_day": 15760
+  },
+  {
+   "title": "AI Jobs: Only 3% for Beginners?!",
+   "channel": null,
+   "views": 1,
+   "published": null,
+   "age_days": null,
+   "length": "short",
+   "id": "4wOjUG5fEHo",
+   "views_per_day": null
   },
   {
    "title": "Only 3% of Brands Made AI Core to Marketing",
    "channel": null,
-   "views": 186,
+   "views": 187,
    "published": null,
    "age_days": null,
    "length": "short",
    "id": "bzNML53zlSo",
-   "views_per_day": null
-  },
-  {
-   "title": "Only 3% of US households pay for AI (Bank of America card data). Feel behind? You're not.",
-   "channel": null,
-   "views": 55,
-   "published": null,
-   "age_days": null,
-   "length": "short",
-   "id": "N0NUGmtY_ag",
    "views_per_day": null
   },
   {
@@ -126,13 +126,23 @@
    "views_per_day": null
   },
   {
-   "title": "An AI Switched Off the Heat in Your Shelter",
+   "title": "This AI Uses Only 3% of Its Brain \ud83e\udd2f Mixture of Experts",
    "channel": null,
-   "views": 936,
+   "views": 180,
    "published": null,
    "age_days": null,
    "length": "short",
-   "id": "EywmeUrEF8Y",
+   "id": "aAwDau9wLEQ",
+   "views_per_day": null
+  },
+  {
+   "title": "How much more do AI skills pay? Using tools vs. building systems",
+   "channel": null,
+   "views": 3,
+   "published": null,
+   "age_days": null,
+   "length": "short",
+   "id": "QA6dgCtJAn4",
    "views_per_day": null
   },
   {
@@ -146,6 +156,16 @@
    "views_per_day": null
   },
   {
+   "title": "An AI Switched Off the Heat in Your Shelter",
+   "channel": null,
+   "views": 969,
+   "published": null,
+   "age_days": null,
+   "length": "short",
+   "id": "EywmeUrEF8Y",
+   "views_per_day": null
+  },
+  {
    "title": "Dan Ives says we're only 3% into the AI buildout",
    "channel": null,
    "views": 613,
@@ -156,43 +176,23 @@
    "views_per_day": null
   },
   {
-   "title": "Are AI job cuts real, or just 'AI washing'? Deloitte's 43% vs 20% gap",
+   "title": "Only 3% of US households pay for AI (Bank of America card data). Feel behind? You're not.",
    "channel": null,
-   "views": 35,
+   "views": 55,
    "published": null,
    "age_days": null,
    "length": "short",
-   "id": "to5BYBstWSI",
-   "views_per_day": null
-  },
-  {
-   "title": "What If Humans Give AI Agents Only 3% of Their Orders?",
-   "channel": null,
-   "views": null,
-   "published": null,
-   "age_days": null,
-   "length": "short",
-   "id": "u_wV3ONs1uI",
+   "id": "N0NUGmtY_ag",
    "views_per_day": null
   },
   {
    "title": "AI runs Anthropic now? Only 3% human directions",
    "channel": null,
-   "views": 65,
+   "views": 67,
    "published": null,
    "age_days": null,
    "length": "short",
    "id": "P99Ky9VGmwg",
-   "views_per_day": null
-  },
-  {
-   "title": "What a good AI engineer makes, from Mistral's CEO",
-   "channel": null,
-   "views": 990,
-   "published": null,
-   "age_days": null,
-   "length": "short",
-   "id": "ux3Y52Q0iXM",
    "views_per_day": null
   },
   {
