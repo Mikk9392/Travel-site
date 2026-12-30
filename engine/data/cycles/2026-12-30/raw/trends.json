@@ -1,0 +1,58 @@
+{
+ "source": "google_trends_rss",
+ "geo": "US",
+ "fetched_at": "2026-12-30T01:23:42+00:00",
+ "reliability": "high for relative daily interest; general audience, not niche",
+ "items": [
+  {
+   "query": "high potential",
+   "traffic": "2000+",
+   "date": "Tue, 29 Dec 2026 17:10:00 -0800"
+  },
+  {
+   "query": "blues vs avalanche",
+   "traffic": "1000+",
+   "date": "Tue, 29 Dec 2026 17:10:00 -0800"
+  },
+  {
+   "query": "deadpool and wolverine",
+   "traffic": "500+",
+   "date": "Tue, 29 Dec 2026 17:10:00 -0800"
+  },
+  {
+   "query": "villanova basketball",
+   "traffic": "1000+",
+   "date": "Tue, 29 Dec 2026 17:10:00 -0800"
+  },
+  {
+   "query": "new hampshire vs iowa state",
+   "traffic": "500+",
+   "date": "Tue, 29 Dec 2026 17:10:00 -0800"
+  },
+  {
+   "query": "devils vs mammoth",
+   "traffic": "500+",
+   "date": "Tue, 29 Dec 2026 17:10:00 -0800"
+  },
+  {
+   "query": "washington vs nebraska",
+   "traffic": "200+",
+   "date": "Tue, 29 Dec 2026 17:10:00 -0800"
+  },
+  {
+   "query": "utsa vs minnesota",
+   "traffic": "200+",
+   "date": "Tue, 29 Dec 2026 17:10:00 -0800"
+  },
+  {
+   "query": "nc state vs miami fl",
+   "traffic": "200+",
+   "date": "Tue, 29 Dec 2026 17:10:00 -0800"
+  },
+  {
+   "query": "penn vs mi state",
+   "traffic": "500+",
+   "date": "Tue, 29 Dec 2026 17:00:00 -0800"
+  }
+ ]
+}
