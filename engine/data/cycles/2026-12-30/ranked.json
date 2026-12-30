@@ -1,140 +1,108 @@
 [
  {
-  "topic": "PlayStation's new global privacy policy (Version 10, in effect since 29 Sep 2026) lets Sony use personal info for 'developing and training artificial intelligence and machine learning models'; players only got the email around Christmas ('No action is needed'); Sony collects voice/text chats, gameplay recordings, purchases - the policy doesn't say which feed AI; no AI opt-out among the privacy choices, continued use = acceptance; twist: kids' accounts get no AI exception, only UK/EEA/Swiss players can object via a form",
+  "topic": "AI music filter: bbno$ (Alex Gumuchian) Change.org petition (29 Dec) asks Spotify, Apple Music and YouTube Music for a setting to keep AI songs out of recommendations, playlists, radio, autoplay and search (9,000 signatures in <2 h, 16k+ by 30 Dec); Deezer switched on its own filter on 21 Dec (hides fully AI tracks/albums/artists from search); Deezer says ~90,000 fully AI tracks arrive per day, >50% of deliveries on peak days; twist: only 1-3% of streams; Spotify has AI Persona labels but no switch",
   "audience": "18-23",
-  "bucket": "validated",
-  "trend_direction": "emails 24-25 Dec, coverage 26-29 Dec; videos 7 h - 2 d old",
+  "bucket": "emerging",
+  "trend_direction": "petition 29 Dec (Billboard Canada same day), Deezer filter live 21 Dec; signatures rising (3.4k 'today' on 30 Dec)",
   "scores": {
-   "audienceDemand": 82,
-   "contentGap": 66,
-   "trendMomentum": 84,
-   "retentionPotential": 76,
-   "commentPotential": 86,
-   "sharePotential": 78,
-   "visualPotential": 84,
+   "audienceDemand": 68,
+   "contentGap": 84,
+   "trendMomentum": 74,
+   "retentionPotential": 74,
+   "commentPotential": 82,
+   "sharePotential": 72,
+   "visualPotential": 82,
    "timingAdvantage": 80
   },
-  "score_reasons": "Demand: comp 'playstation privacy policy ai' -> Louis Rossmann 400.0k in 2 d, Clownfish TV 51.5k in 20 h, RGT 85 38.3k in 1 d, Destin 10.2k in 7 h; autocomplete 'playstation ai' -> 'playstation ai policy'; 'ps5 privacy settings' heavily autocompleted = people look for the switch. Gap: 9 videos <14 d but median 1.2k; hits are angry long-form commentary; the only 'how to turn it off' Shorts have 17-40 views and there is no real AI switch to show - nobody calmly says what the policy says, what Sony collects and what you actually can do. Momentum: hours-old videos, PC Gamer/TNW/Escapist/GameRiv all 29 Dec. Retention: 3 concrete facts + kids/UK twist. Comments: gamers react strongly ('switching to Xbox/PC?'). Share: send to the friend with a PS5. Visual: a game console + controller on the desk, the controller's chat/voice becoming paper data slips flowing into the console. Timing: today, still rising.",
+  "score_reasons": "Demand: comp 'block ai music spotify' median 15.2k (mattyballz 326k 1y, Busy Works Beats 87.8k in 2 w, Wieduwilt 27.7k in 1 mo); 'ai music filter spotify' 87.8k in 2 w; 'bbno ai petition' older bbno$ AI videos 216k/103k; petition 16k+ signatures in ~1 day (Change.org). Gap: 'deezer ai filter' 4 videos <14 d max 96 views; 'bbno ai petition' no video on the petition (newest 3.2k is unrelated) - nobody explains the switch. Momentum: petition 1 day old, signatures still rising. Retention: 3 numbered facts + 1-3% twist. Comments: 'would you turn it on?' splits people. Share: Spotify users send to friends. Visual: vinyl records with amber AI labels pouring into a phone, a real toggle switch on the desk. Timing: today.",
   "sources": [
    {
-    "url": "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/",
-    "outlet": "PC Gamer",
+    "url": "https://ca.billboard.com/music/music-news/bbno-ai-petition-streaming",
+    "outlet": "Billboard Canada",
     "type": "news",
     "reliability": "high",
     "age_days": 1,
-    "note": "effective 29 Sep; email 'GLOBAL PRIVACY POLICY UPDATE' around Christmas; voice/text message content, support calls, gameplay recordings; no opt-out found"
+    "note": "petition, demands (recs/playlists/radio/autoplay/search), 9,000 in <2 h, platforms Apple Music/Spotify/YouTube Music, Deezer already filters"
    },
    {
-    "url": "https://thenextweb.com/news/playstation-privacy-policy-ai-training-no-opt-out",
-    "outlet": "The Next Web",
-    "type": "news",
+    "url": "https://www.change.org/p/demand-ai-music-filter-on-streaming-platforms",
+    "outlet": "Change.org (primary)",
+    "type": "primary",
     "reliability": "high",
-    "age_days": 1,
-    "note": "'including developing and training artificial intelligence and machine learning models'; 7 privacy choices, none for AI; continued use = acceptance; UK/EEA/Swiss can object via form; children's accounts no AI exception; 125M MAU (summer 2026); email 'No action is needed'"
+    "age_days": 0,
+    "note": "starter Alex Gumuchian; 16,103 signatures 30 Dec 00:10 UTC; demands"
    },
    {
-    "url": "https://www.escapistmagazine.com/playstations-version-10-privacy-policy-lets-sony-train-ai-on-player-data-with-no-opt-out/",
-    "outlet": "The Escapist",
-    "type": "news",
-    "reliability": "high",
-    "age_days": 1,
-    "note": "Version 10 (2026.08), effective 29 Sep; no opt-out; child accounts no exception; UK/EU objection rights only"
-   },
-   {
-    "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-    "outlet": "Notebookcheck",
-    "type": "news",
-    "reliability": "high",
-    "age_days": 3,
-    "note": "Version 10 (08.2026); data incl. voice and text messages, gameplay recordings, in-game actions; settings only limit ads/recs/device data/voice chat transcription; policy doesn't say which data is used"
-   },
-   {
-    "url": "https://www.makeuseof.com/playstations-new-privacy-policy-lets-sony-train-ai-on-your-data-with-no-way-to-opt-out/",
-    "outlet": "MakeUseOf",
+    "url": "https://mubert.com/blog/deezer-ai-music-filter-toggle-live",
+    "outlet": "Mubert blog",
     "type": "news",
     "reliability": "medium",
-    "age_days": 4,
-    "note": "exact clause quoted; no AI switch; email on Christmas Eve"
+    "age_days": 8,
+    "note": "filter on 21 Dec, search only; ~90,000 fully AI tracks/day, >50% of deliveries on peak days, 1-3% of streams; Spotify labels not removes (TechCrunch)"
    },
    {
-    "url": "https://gameriv.com/sony-playstation-privacy-policy-ai-training/",
-    "outlet": "GameRiv",
+    "url": "https://themusic.tech/news/deezer-ai-music-filter-exclude-ai-generated-tracks",
+    "outlet": "themusic.tech",
     "type": "news",
     "reliability": "medium",
-    "age_days": 1,
-    "note": "data types list; children's accounts covered, no AI exemption; UK right to object"
+    "age_days": 8,
+    "note": "21 Dec; search; 90,000/day; >50% peak; 1-3% of streams; menu path (1 source - dropped)"
    },
    {
-    "url": "https://www.youtube.com/results?search_query=playstation+privacy+policy+ai",
-    "outlet": "YouTube search (comp.py)",
-    "type": "youtube_search",
-    "reliability": "high",
-    "age_days": 0,
-    "note": "9 <14d, 2 >100k? (Rossmann 400k/2d), median 1.2k"
-   },
-   {
-    "url": "https://www.youtube.com/results?search_query=playstation+ai+training+data",
-    "outlet": "YouTube search (comp.py)",
-    "type": "youtube_search",
-    "reliability": "high",
-    "age_days": 0,
-    "note": "median 655"
-   },
-   {
-    "url": "https://www.youtube.com/results?search_query=sony+ai+training+no+opt+out",
-    "outlet": "YouTube search (comp.py)",
-    "type": "youtube_search",
-    "reliability": "high",
-    "age_days": 0,
-    "note": "opt-out how-tos 17-40 views"
-   },
-   {
-    "url": "suggestqueries.google.com (ds=yt) seed=playstation ai",
-    "outlet": "YouTube autocomplete",
-    "type": "youtube_autocomplete",
+    "url": "https://kompozy.io/news/deezer-ai-music-filter-toggle",
+    "outlet": "Kompozy",
+    "type": "news",
     "reliability": "medium",
-    "age_days": 0,
-    "note": "'playstation ai policy'"
+    "age_days": 77,
+    "note": "announced 13 Oct; search only; 90,000/day >50% peak; Spotify/YouTube Music tag but no switch"
    },
    {
-    "url": "suggestqueries.google.com (ds=yt) seed=ps5 privacy",
-    "outlet": "YouTube autocomplete",
-    "type": "youtube_autocomplete",
+    "url": "https://madrobot.blog/2026/12/06/how-to-block-ai-music-spotify-youtube/",
+    "outlet": "MadRobot",
+    "type": "news",
     "reliability": "medium",
-    "age_days": 0,
-    "note": "'ps5 privacy settings', 'ps5 adjust privacy settings'"
+    "age_days": 24,
+    "note": "Spotify no filter, AI Persona badge; YouTube Music label since 14 Oct, no filter; Apple Music no labels/filter"
+   },
+   {
+    "url": "https://www.jamwise.org/p/spotify-ai-music/",
+    "outlet": "Jamwise",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 24,
+    "note": "Spotify: no single switch; AI Persona label; AI credits beta"
    }
   ],
   "risks": {
-   "saturation": 45,
-   "declining_interest": 25,
+   "saturation": 25,
+   "declining_interest": 30,
    "factual_uncertainty": 30,
    "production_complexity": 45,
-   "asset_availability": 30,
+   "asset_availability": 25,
    "copyright": 15,
-   "misleading": 30,
-   "short_lifespan": 35,
-   "celebrity_dependence": 0
+   "misleading": 25,
+   "short_lifespan": 40,
+   "celebrity_dependence": 35
   },
   "psychology": {
-   "stop": "\"PlayStation can now train AI on your data\" + no off switch",
-   "watch": "3 facts: since September / what it collects / no opt-out",
-   "comment": "would you keep playing? switch to PC? 1/2/3",
-   "save": "what you can actually do (UK/EU form)",
-   "share": "send to the friend who plays every night"
+   "stop": "one switch to hide AI songs - Spotify doesn't have it",
+   "watch": "3 facts: petition / Deezer filter / 90k a day",
+   "comment": "would you turn it on? 1/2/3",
+   "save": "which apps have a filter",
+   "share": "send to the friend whose Discover Weekly is full of AI"
   },
-  "visual_concept": "a white/black game console standing on the walnut desk, a controller in front; the controller's voice-chat and text bubbles turn into small paper 'data slips' that float into the console's vent; a printed privacy policy unrolls from the console ('Version 10 · in effect 29 Sep'); a toggle plate on the desk with no AI switch; twist: a small kids' controller gets the same slips",
+  "visual_concept": "phone with a music app on a walnut stand; 7-inch vinyl singles with amber 'AI' labels pour out of a record crate into the phone's queue; a cream toggle switch on a walnut block flips and the AI records slide away; a tall stack of records (half amber) for 90k/day; twist: turntable plays - only a thin sliver amber",
   "publishing_window": "today-3 days",
   "production_complexity": 45,
-  "facts_verified_2plus": false,
+  "facts_verified_2plus": true,
   "used_before": false,
-  "content_gap": "angry long-form only; no calm Short; opt-out how-tos 17-40 views",
-  "unmet_demand_evidence": "Rossmann 400k/2d, Clownfish 51k/20h, RGT 38k/1d",
-  "competitor_performance": "9 videos <14 d, median 1.2k",
+  "content_gap": "no Short on the petition or Deezer's switch (deezer ai filter max 96 views in 14 d)",
+  "unmet_demand_evidence": "block ai music spotify median 15.2k; 87.8k in 2 w; 16k signatures in a day",
+  "competitor_performance": "recent14d: 1 relevant video max 87.8k (different angle)",
   "status": "scored",
   "missing": [],
-  "opportunity": 78.4,
-  "confidence": 90,
+  "opportunity": 75.9,
+  "confidence": 75,
   "max_risk": 45,
   "eligible": true,
   "rank": 1
@@ -369,7 +337,7 @@
   "competitor_performance": "few",
   "status": "scored",
   "missing": [],
-  "opportunity": 60.8,
+  "opportunity": 60.7,
   "confidence": 70,
   "max_risk": 50,
   "eligible": true,
@@ -529,7 +497,7 @@
   "competitor_performance": "saturated",
   "status": "scored",
   "missing": [],
-  "opportunity": 59.5,
+  "opportunity": 59.7,
   "confidence": 62,
   "max_risk": 70,
   "eligible": true,
@@ -605,7 +573,7 @@
   "competitor_performance": "-",
   "status": "scored",
   "missing": [],
-  "opportunity": 58.1,
+  "opportunity": 58.0,
   "confidence": 62,
   "max_risk": 40,
   "eligible": true,
@@ -804,6 +772,146 @@
   "rank": 9
  },
  {
+  "topic": "PlayStation's new global privacy policy (Version 10, in effect since 29 Sep 2026) lets Sony use personal info for 'developing and training artificial intelligence and machine learning models'; players only got the email around Christmas ('No action is needed'); Sony collects voice/text chats, gameplay recordings, purchases - the policy doesn't say which feed AI; no AI opt-out among the privacy choices, continued use = acceptance; twist: kids' accounts get no AI exception, only UK/EEA/Swiss players can object via a form",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "emails 24-25 Dec, coverage 26-29 Dec; videos 7 h - 2 d old",
+  "scores": {
+   "audienceDemand": 82,
+   "contentGap": 66,
+   "trendMomentum": 84,
+   "retentionPotential": 76,
+   "commentPotential": 86,
+   "sharePotential": 78,
+   "visualPotential": 84,
+   "timingAdvantage": 80
+  },
+  "score_reasons": "Demand: comp 'playstation privacy policy ai' -> Louis Rossmann 400.0k in 2 d, Clownfish TV 51.5k in 20 h, RGT 85 38.3k in 1 d, Destin 10.2k in 7 h; autocomplete 'playstation ai' -> 'playstation ai policy'; 'ps5 privacy settings' heavily autocompleted = people look for the switch. Gap: 9 videos <14 d but median 1.2k; hits are angry long-form commentary; the only 'how to turn it off' Shorts have 17-40 views and there is no real AI switch to show - nobody calmly says what the policy says, what Sony collects and what you actually can do. Momentum: hours-old videos, PC Gamer/TNW/Escapist/GameRiv all 29 Dec. Retention: 3 concrete facts + kids/UK twist. Comments: gamers react strongly ('switching to Xbox/PC?'). Share: send to the friend with a PS5. Visual: a game console + controller on the desk, the controller's chat/voice becoming paper data slips flowing into the console. Timing: today, still rising.",
+  "sources": [
+   {
+    "url": "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/",
+    "outlet": "PC Gamer",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 1,
+    "note": "effective 29 Sep; email 'GLOBAL PRIVACY POLICY UPDATE' around Christmas; voice/text message content, support calls, gameplay recordings; no opt-out found"
+   },
+   {
+    "url": "https://thenextweb.com/news/playstation-privacy-policy-ai-training-no-opt-out",
+    "outlet": "The Next Web",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 1,
+    "note": "'including developing and training artificial intelligence and machine learning models'; 7 privacy choices, none for AI; continued use = acceptance; UK/EEA/Swiss can object via form; children's accounts no AI exception; 125M MAU (summer 2026); email 'No action is needed'"
+   },
+   {
+    "url": "https://www.escapistmagazine.com/playstations-version-10-privacy-policy-lets-sony-train-ai-on-player-data-with-no-opt-out/",
+    "outlet": "The Escapist",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 1,
+    "note": "Version 10 (2026.08), effective 29 Sep; no opt-out; child accounts no exception; UK/EU objection rights only"
+   },
+   {
+    "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+    "outlet": "Notebookcheck",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 3,
+    "note": "Version 10 (08.2026); data incl. voice and text messages, gameplay recordings, in-game actions; settings only limit ads/recs/device data/voice chat transcription; policy doesn't say which data is used"
+   },
+   {
+    "url": "https://www.makeuseof.com/playstations-new-privacy-policy-lets-sony-train-ai-on-your-data-with-no-way-to-opt-out/",
+    "outlet": "MakeUseOf",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 4,
+    "note": "exact clause quoted; no AI switch; email on Christmas Eve"
+   },
+   {
+    "url": "https://gameriv.com/sony-playstation-privacy-policy-ai-training/",
+    "outlet": "GameRiv",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 1,
+    "note": "data types list; children's accounts covered, no AI exemption; UK right to object"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=playstation+privacy+policy+ai",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "9 <14d, 2 >100k? (Rossmann 400k/2d), median 1.2k"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=playstation+ai+training+data",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "median 655"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=sony+ai+training+no+opt+out",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "opt-out how-tos 17-40 views"
+   },
+   {
+    "url": "suggestqueries.google.com (ds=yt) seed=playstation ai",
+    "outlet": "YouTube autocomplete",
+    "type": "youtube_autocomplete",
+    "reliability": "medium",
+    "age_days": 0,
+    "note": "'playstation ai policy'"
+   },
+   {
+    "url": "suggestqueries.google.com (ds=yt) seed=ps5 privacy",
+    "outlet": "YouTube autocomplete",
+    "type": "youtube_autocomplete",
+    "reliability": "medium",
+    "age_days": 0,
+    "note": "'ps5 privacy settings', 'ps5 adjust privacy settings'"
+   }
+  ],
+  "risks": {
+   "saturation": 45,
+   "declining_interest": 25,
+   "factual_uncertainty": 30,
+   "production_complexity": 45,
+   "asset_availability": 30,
+   "copyright": 15,
+   "misleading": 30,
+   "short_lifespan": 35,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "\"PlayStation can now train AI on your data\" + no off switch",
+   "watch": "3 facts: since September / what it collects / no opt-out",
+   "comment": "would you keep playing? switch to PC? 1/2/3",
+   "save": "what you can actually do (UK/EU form)",
+   "share": "send to the friend who plays every night"
+  },
+  "visual_concept": "a white/black game console standing on the walnut desk, a controller in front; the controller's voice-chat and text bubbles turn into small paper 'data slips' that float into the console's vent; a printed privacy policy unrolls from the console ('Version 10 · in effect 29 Sep'); a toggle plate on the desk with no AI switch; twist: a small kids' controller gets the same slips",
+  "publishing_window": "today-3 days",
+  "production_complexity": 45,
+  "facts_verified_2plus": false,
+  "used_before": true,
+  "content_gap": "angry long-form only; no calm Short; opt-out how-tos 17-40 views",
+  "unmet_demand_evidence": "Rossmann 400k/2d, Clownfish 51k/20h, RGT 38k/1d",
+  "competitor_performance": "9 videos <14 d, median 1.2k",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 78.5,
+  "confidence": 90,
+  "max_risk": 45,
+  "eligible": false,
+  "rank": 10
+ },
+ {
   "topic": "Harvard card-data study: only 2.9% of US consumers pay for any big AI service, and just 20-45% still pay a year later; a 10% price rise cuts demand 46%; nearly all paying users stay at $30/month or less",
   "audience": "18-23",
   "bucket": "validated",
@@ -917,7 +1025,7 @@
   "confidence": 85,
   "max_risk": 45,
   "eligible": false,
-  "rank": 10
+  "rank": 11
  },
  {
   "topic": "Grok 4.8 beta 'shortly after Christmas' (Musk)",
@@ -993,7 +1101,7 @@
   "confidence": 69,
   "max_risk": 70,
   "eligible": false,
-  "rank": 11
+  "rank": 12
  },
  {
   "topic": "AI New Year's resolution plans (ChatGPT/Gemini/Claude as goal coach for 2027)",
@@ -1061,7 +1169,7 @@
   "confidence": 50,
   "max_risk": 70,
   "eligible": false,
-  "rank": 12
+  "rank": 13
  },
  {
   "topic": "Exam halls worldwide crack down on AI cheating (Korea seals shirt buttons, phones buzz; UK ~7,000 proven AI cheating cases)",
@@ -1133,11 +1241,11 @@
   "competitor_performance": "-",
   "status": "scored",
   "missing": [],
-  "opportunity": 52.5,
+  "opportunity": 52.6,
   "confidence": 65,
   "max_risk": 50,
   "eligible": false,
-  "rank": 13
+  "rank": 14
  },
  {
   "topic": "Siri AI in iOS 27.3 (14 Dec): 30 new app actions, daily limits for heavy users",
@@ -1209,11 +1317,11 @@
   "competitor_performance": "saturated",
   "status": "scored",
   "missing": [],
-  "opportunity": 51.0,
+  "opportunity": 51.2,
   "confidence": 62,
   "max_risk": 80,
   "eligible": false,
-  "rank": 14
+  "rank": 15
  },
  {
   "topic": "Rabbit R1 'rebirth' OS3: the R1 becomes a voice remote for AI agents on desktop/Telegram/iMessage, but AI features now draw metered credits",
@@ -1289,7 +1397,7 @@
   "confidence": 67,
   "max_risk": 50,
   "eligible": false,
-  "rank": 15
+  "rank": 16
  },
  {
   "topic": "YouTube ambient/lo-fi creators advertise 'NO AI' as a selling point",
@@ -1357,7 +1465,7 @@
   "confidence": 35,
   "max_risk": 40,
   "eligible": false,
-  "rank": 16
+  "rank": 17
  },
  {
   "topic": "Colorado's rewritten AI law starts 1 Jan: rules for automated decisions about jobs, loans, housing, health care and school",
@@ -1429,11 +1537,11 @@
   "competitor_performance": "-",
   "status": "scored",
   "missing": [],
-  "opportunity": 47.5,
+  "opportunity": 47.4,
   "confidence": 64,
   "max_risk": 40,
   "eligible": false,
-  "rank": 17
+  "rank": 18
  },
  {
   "topic": "Anthropic's privacy policy: training opt-out doesn't apply to conversations flagged for safety review",
@@ -1501,7 +1609,7 @@
   "confidence": 32,
   "max_risk": 60,
   "eligible": false,
-  "rank": 18
+  "rank": 19
  },
  {
   "topic": "'Slop Sans' font flags AI-style cliches as you type",
@@ -1569,7 +1677,7 @@
   "confidence": 32,
   "max_risk": 60,
   "eligible": false,
-  "rank": 19
+  "rank": 20
  },
  {
   "topic": "Gemini Live 1 / Live Duplex 1 (16 Dec): more natural voice chats, tasks continue after you hang up; English-correction use",
@@ -1633,11 +1741,11 @@
   "competitor_performance": "saturated",
   "status": "scored",
   "missing": [],
-  "opportunity": 50.7,
+  "opportunity": 50.8,
   "confidence": 47,
   "max_risk": 60,
   "eligible": false,
-  "rank": 20
+  "rank": 21
  },
  {
   "topic": "AI-generated videos spread misinformation after the US strike on Cuba",
@@ -1693,11 +1801,11 @@
   "competitor_performance": "-",
   "status": "scored",
   "missing": [],
-  "opportunity": 56.4,
+  "opportunity": 56.5,
   "confidence": 20,
   "max_risk": 65,
   "eligible": false,
-  "rank": 21
+  "rank": 22
  },
  {
   "topic": "North Korean hackers used AI to impersonate people on video calls; >$400M crypto stolen (DOJ)",
@@ -1761,11 +1869,11 @@
   "competitor_performance": "-",
   "status": "scored",
   "missing": [],
-  "opportunity": 48.5,
+  "opportunity": 48.4,
   "confidence": 49,
   "max_risk": 60,
   "eligible": false,
-  "rank": 22
+  "rank": 23
  },
  {
   "topic": "ChatGPT merges Chat and Work into one view; auto-switches to reasoning; shared ChatGPT/Codex allowance (Pro first, Plus soon)",
@@ -1841,7 +1949,7 @@
   "confidence": 62,
   "max_risk": 50,
   "eligible": false,
-  "rank": 23
+  "rank": 24
  },
  {
   "topic": "Gemini Helium becomes the free default model behind the Gemini agent (18 Dec)",
@@ -1913,11 +2021,11 @@
   "competitor_performance": "saturated",
   "status": "scored",
   "missing": [],
-  "opportunity": 42.6,
+  "opportunity": 42.7,
   "confidence": 59,
   "max_risk": 65,
   "eligible": false,
-  "rank": 24
+  "rank": 25
  },
  {
   "topic": "TikTok AI-content slider ('see less AI') + AI labels/watermarks",
@@ -1985,7 +2093,7 @@
   "confidence": 30,
   "max_risk": 50,
   "eligible": false,
-  "rank": 25
+  "rank": 26
  },
  {
   "topic": "KakaoTalk 'Hearts' AI agent closed beta: send messages, manage schedules and transfer money by voice/text inside the chat app",
@@ -2045,7 +2153,7 @@
   "confidence": 17,
   "max_risk": 50,
   "eligible": false,
-  "rank": 26
+  "rank": 27
  },
  {
   "topic": "Xbox Gaming Copilot AI helper on consoles",
@@ -2113,66 +2221,6 @@
   "confidence": 50,
   "max_risk": 60,
   "eligible": false,
-  "rank": 27
- },
- {
-  "topic": "Young US adults use chatbots for mental-health help: 34% ever, 27% past month (Harvard/Rutgers, n=1,500)",
-  "audience": "18-23",
-  "bucket": "validated",
-  "trend_direction": "30 Nov",
-  "scores": {
-   "audienceDemand": 50,
-   "contentGap": 60,
-   "trendMomentum": 25,
-   "retentionPotential": 55,
-   "commentPotential": 55,
-   "sharePotential": 50,
-   "visualPotential": 40,
-   "timingAdvantage": 25
-  },
-  "score_reasons": "[carried from 2026-12-29 cycle; momentum/timing -5] Sensitive mental-health topic, a month old; overlaps 26 Dec safety study.",
-  "sources": [
-   {
-    "url": "https://www.yahoo.com/news/us/articles/surprising-number-young-us-adults-174015955.html",
-    "outlet": "Yahoo/HealthDay",
-    "type": "news",
-    "reliability": "medium",
-    "age_days": 30,
-    "note": ""
-   }
-  ],
-  "risks": {
-   "saturation": 30,
-   "declining_interest": 40,
-   "factual_uncertainty": 20,
-   "production_complexity": 40,
-   "asset_availability": 40,
-   "copyright": 10,
-   "misleading": 40,
-   "short_lifespan": 40,
-   "celebrity_dependence": 0
-  },
-  "psychology": {
-   "stop": "-",
-   "watch": "-",
-   "comment": "-",
-   "save": "-",
-   "share": "-"
-  },
-  "visual_concept": "-",
-  "publishing_window": "today-3 days",
-  "production_complexity": 40,
-  "facts_verified_2plus": false,
-  "used_before": false,
-  "content_gap": "-",
-  "unmet_demand_evidence": "-",
-  "competitor_performance": "-",
-  "status": "scored",
-  "missing": [],
-  "opportunity": 47.3,
-  "confidence": 12,
-  "max_risk": 40,
-  "eligible": false,
   "rank": 28
  },
  {
@@ -2234,5 +2282,65 @@
   "max_risk": 50,
   "eligible": false,
   "rank": 29
+ },
+ {
+  "topic": "Young US adults use chatbots for mental-health help: 34% ever, 27% past month (Harvard/Rutgers, n=1,500)",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "30 Nov",
+  "scores": {
+   "audienceDemand": 50,
+   "contentGap": 60,
+   "trendMomentum": 25,
+   "retentionPotential": 55,
+   "commentPotential": 55,
+   "sharePotential": 50,
+   "visualPotential": 40,
+   "timingAdvantage": 25
+  },
+  "score_reasons": "[carried from 2026-12-29 cycle; momentum/timing -5] Sensitive mental-health topic, a month old; overlaps 26 Dec safety study.",
+  "sources": [
+   {
+    "url": "https://www.yahoo.com/news/us/articles/surprising-number-young-us-adults-174015955.html",
+    "outlet": "Yahoo/HealthDay",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 30,
+    "note": ""
+   }
+  ],
+  "risks": {
+   "saturation": 30,
+   "declining_interest": 40,
+   "factual_uncertainty": 20,
+   "production_complexity": 40,
+   "asset_availability": 40,
+   "copyright": 10,
+   "misleading": 40,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "-",
+  "unmet_demand_evidence": "-",
+  "competitor_performance": "-",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 47.2,
+  "confidence": 12,
+  "max_risk": 40,
+  "eligible": false,
+  "rank": 30
  }
 ]

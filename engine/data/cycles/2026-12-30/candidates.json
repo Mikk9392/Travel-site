@@ -123,11 +123,11 @@
    "save": "what you can actually do (UK/EU form)",
    "share": "send to the friend who plays every night"
   },
-  "visual_concept": "a white/black game console standing on the walnut desk, a controller in front; the controller's voice-chat and text bubbles turn into small paper 'data slips' that float into the console's vent; a printed privacy policy unrolls from the console ('Version 10 · in effect 29 Sep'); a toggle plate on the desk with no AI switch; twist: a small kids' controller gets the same slips",
+  "visual_concept": "a white/black game console standing on the walnut desk, a controller in front; the controller's voice-chat and text bubbles turn into small paper 'data slips' that float into the console's vent; a printed privacy policy unrolls from the console ('Version 10 \u00b7 in effect 29 Sep'); a toggle plate on the desk with no AI switch; twist: a small kids' controller gets the same slips",
   "publishing_window": "today-3 days",
   "production_complexity": 45,
   "facts_verified_2plus": false,
-  "used_before": false,
+  "used_before": true,
   "content_gap": "angry long-form only; no calm Short; opt-out how-tos 17-40 views",
   "unmet_demand_evidence": "Rossmann 400k/2d, Clownfish 51k/20h, RGT 38k/1d",
   "competitor_performance": "9 videos <14 d, median 1.2k"
@@ -2186,7 +2186,7 @@
   "screened": true
  },
  {
-  "topic": "OpenAI Birch–Swinnerton-Dyer proof claim",
+  "topic": "OpenAI Birch\u2013Swinnerton-Dyer proof claim",
   "audience": "18-23",
   "bucket": "-",
   "status_note": "screened out at discovery: maths research, unverified",
@@ -2328,5 +2328,106 @@
   "scores": {},
   "sources": [],
   "screened": true
+ },
+ {
+  "topic": "AI music filter: bbno$ (Alex Gumuchian) Change.org petition (29 Dec) asks Spotify, Apple Music and YouTube Music for a setting to keep AI songs out of recommendations, playlists, radio, autoplay and search (9,000 signatures in <2 h, 16k+ by 30 Dec); Deezer switched on its own filter on 21 Dec (hides fully AI tracks/albums/artists from search); Deezer says ~90,000 fully AI tracks arrive per day, >50% of deliveries on peak days; twist: only 1-3% of streams; Spotify has AI Persona labels but no switch",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "petition 29 Dec (Billboard Canada same day), Deezer filter live 21 Dec; signatures rising (3.4k 'today' on 30 Dec)",
+  "scores": {
+   "audienceDemand": 68,
+   "contentGap": 84,
+   "trendMomentum": 74,
+   "retentionPotential": 74,
+   "commentPotential": 82,
+   "sharePotential": 72,
+   "visualPotential": 82,
+   "timingAdvantage": 80
+  },
+  "score_reasons": "Demand: comp 'block ai music spotify' median 15.2k (mattyballz 326k 1y, Busy Works Beats 87.8k in 2 w, Wieduwilt 27.7k in 1 mo); 'ai music filter spotify' 87.8k in 2 w; 'bbno ai petition' older bbno$ AI videos 216k/103k; petition 16k+ signatures in ~1 day (Change.org). Gap: 'deezer ai filter' 4 videos <14 d max 96 views; 'bbno ai petition' no video on the petition (newest 3.2k is unrelated) - nobody explains the switch. Momentum: petition 1 day old, signatures still rising. Retention: 3 numbered facts + 1-3% twist. Comments: 'would you turn it on?' splits people. Share: Spotify users send to friends. Visual: vinyl records with amber AI labels pouring into a phone, a real toggle switch on the desk. Timing: today.",
+  "sources": [
+   {
+    "url": "https://ca.billboard.com/music/music-news/bbno-ai-petition-streaming",
+    "outlet": "Billboard Canada",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 1,
+    "note": "petition, demands (recs/playlists/radio/autoplay/search), 9,000 in <2 h, platforms Apple Music/Spotify/YouTube Music, Deezer already filters"
+   },
+   {
+    "url": "https://www.change.org/p/demand-ai-music-filter-on-streaming-platforms",
+    "outlet": "Change.org (primary)",
+    "type": "primary",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "starter Alex Gumuchian; 16,103 signatures 30 Dec 00:10 UTC; demands"
+   },
+   {
+    "url": "https://mubert.com/blog/deezer-ai-music-filter-toggle-live",
+    "outlet": "Mubert blog",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 8,
+    "note": "filter on 21 Dec, search only; ~90,000 fully AI tracks/day, >50% of deliveries on peak days, 1-3% of streams; Spotify labels not removes (TechCrunch)"
+   },
+   {
+    "url": "https://themusic.tech/news/deezer-ai-music-filter-exclude-ai-generated-tracks",
+    "outlet": "themusic.tech",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 8,
+    "note": "21 Dec; search; 90,000/day; >50% peak; 1-3% of streams; menu path (1 source - dropped)"
+   },
+   {
+    "url": "https://kompozy.io/news/deezer-ai-music-filter-toggle",
+    "outlet": "Kompozy",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 77,
+    "note": "announced 13 Oct; search only; 90,000/day >50% peak; Spotify/YouTube Music tag but no switch"
+   },
+   {
+    "url": "https://madrobot.blog/2026/12/06/how-to-block-ai-music-spotify-youtube/",
+    "outlet": "MadRobot",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 24,
+    "note": "Spotify no filter, AI Persona badge; YouTube Music label since 14 Oct, no filter; Apple Music no labels/filter"
+   },
+   {
+    "url": "https://www.jamwise.org/p/spotify-ai-music/",
+    "outlet": "Jamwise",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 24,
+    "note": "Spotify: no single switch; AI Persona label; AI credits beta"
+   }
+  ],
+  "risks": {
+   "saturation": 25,
+   "declining_interest": 30,
+   "factual_uncertainty": 30,
+   "production_complexity": 45,
+   "asset_availability": 25,
+   "copyright": 15,
+   "misleading": 25,
+   "short_lifespan": 40,
+   "celebrity_dependence": 35
+  },
+  "psychology": {
+   "stop": "one switch to hide AI songs - Spotify doesn't have it",
+   "watch": "3 facts: petition / Deezer filter / 90k a day",
+   "comment": "would you turn it on? 1/2/3",
+   "save": "which apps have a filter",
+   "share": "send to the friend whose Discover Weekly is full of AI"
+  },
+  "visual_concept": "phone with a music app on a walnut stand; 7-inch vinyl singles with amber 'AI' labels pour out of a record crate into the phone's queue; a cream toggle switch on a walnut block flips and the AI records slide away; a tall stack of records (half amber) for 90k/day; twist: turntable plays - only a thin sliver amber",
+  "publishing_window": "today-3 days",
+  "production_complexity": 45,
+  "facts_verified_2plus": true,
+  "used_before": false,
+  "content_gap": "no Short on the petition or Deezer's switch (deezer ai filter max 96 views in 14 d)",
+  "unmet_demand_evidence": "block ai music spotify median 15.2k; 87.8k in 2 w; 16k signatures in a day",
+  "competitor_performance": "recent14d: 1 relevant video max 87.8k (different angle)"
  }
 ]
