@@ -243,5 +243,75 @@
    "timingAdvantage": 0.0522
   },
   "applied": true
+ },
+ {
+  "at": "2026-12-30T03:02:20",
+  "n": 17,
+  "correlations": {
+   "audienceDemand": 0.353,
+   "contentGap": 0.031,
+   "trendMomentum": 0.305,
+   "retentionPotential": 0.376,
+   "commentPotential": 0.161,
+   "sharePotential": 0.14,
+   "visualPotential": 0.325,
+   "timingAdvantage": 0.234
+  },
+  "old": {
+   "audienceDemand": 0.2045,
+   "contentGap": 0.1865,
+   "trendMomentum": 0.161,
+   "retentionPotential": 0.1554,
+   "commentPotential": 0.0946,
+   "sharePotential": 0.0942,
+   "visualPotential": 0.0517,
+   "timingAdvantage": 0.0522
+  },
+  "new": {
+   "audienceDemand": 0.207,
+   "contentGap": 0.1821,
+   "trendMomentum": 0.1621,
+   "retentionPotential": 0.1577,
+   "commentPotential": 0.0937,
+   "sharePotential": 0.0931,
+   "visualPotential": 0.0522,
+   "timingAdvantage": 0.0521
+  },
+  "applied": false
+ },
+ {
+  "at": "2026-12-30T03:02:25",
+  "n": 17,
+  "correlations": {
+   "audienceDemand": 0.353,
+   "contentGap": 0.031,
+   "trendMomentum": 0.305,
+   "retentionPotential": 0.376,
+   "commentPotential": 0.161,
+   "sharePotential": 0.14,
+   "visualPotential": 0.325,
+   "timingAdvantage": 0.234
+  },
+  "old": {
+   "audienceDemand": 0.2045,
+   "contentGap": 0.1865,
+   "trendMomentum": 0.161,
+   "retentionPotential": 0.1554,
+   "commentPotential": 0.0946,
+   "sharePotential": 0.0942,
+   "visualPotential": 0.0517,
+   "timingAdvantage": 0.0522
+  },
+  "new": {
+   "audienceDemand": 0.207,
+   "contentGap": 0.1821,
+   "trendMomentum": 0.1621,
+   "retentionPotential": 0.1577,
+   "commentPotential": 0.0937,
+   "sharePotential": 0.0931,
+   "visualPotential": 0.0522,
+   "timingAdvantage": 0.0521
+  },
+  "applied": true
  }
 ]

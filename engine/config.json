@@ -1,15 +1,15 @@
 {
- "version": 4,
+ "version": 5,
  "niche": "AI news that changes something 18-23 year olds use (apps, study, jobs, money, creators, gaming, rules)",
  "weights": {
-  "audienceDemand": 0.2045,
-  "contentGap": 0.1865,
-  "trendMomentum": 0.161,
-  "retentionPotential": 0.1554,
-  "commentPotential": 0.0946,
-  "sharePotential": 0.0942,
-  "visualPotential": 0.0517,
-  "timingAdvantage": 0.0522
+  "audienceDemand": 0.207,
+  "contentGap": 0.1821,
+  "trendMomentum": 0.1621,
+  "retentionPotential": 0.1577,
+  "commentPotential": 0.0937,
+  "sharePotential": 0.0931,
+  "visualPotential": 0.0522,
+  "timingAdvantage": 0.0521
  },
  "weight_bounds": {
   "min": 0.03,
