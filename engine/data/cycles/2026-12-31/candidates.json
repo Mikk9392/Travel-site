@@ -135,7 +135,7 @@
   "publishing_window": "today-3 days",
   "production_complexity": 45,
   "facts_verified_2plus": true,
-  "used_before": false,
+  "used_before": true,
   "content_gap": "No video explains the new rights for job seekers; only a 53-view local news clip",
   "unmet_demand_evidence": "2.4M-view AI-hiring rants + new-year-laws videos 8x >100k",
   "competitor_performance": "CNN/local TV clips only for laws; rants without solutions for AI hiring"
@@ -155,7 +155,7 @@
    "visualPotential": 70,
    "timingAdvantage": 92
   },
-  "score_reasons": "Demand: 'ai girlfriend law' recent max 310 but evergreen AI-companion videos median 160.6k (60 Minutes 2.5M); 'character ai new law' 5 <14 d, max 25.4k. Gap: 'ai companion chatbot law' 2 <14 d, max 199. Momentum: starts tomorrow. Retention ok. Comment high (companion debate). Risk: sensitive (self-harm), minors angle; Oregon details only from Moring summary (1 source) -> facts only WA verified in 2+.",
+  "score_reasons": "Demand: 'ai girlfriend law' recent max 310 but evergreen AI-companion videos median 160.6k (60 Minutes 2.5M); 'character ai new law' 5 <14 d, max 25.4k. Gap: 'ai companion chatbot law' 2 <14 d, max 199. Momentum: starts tomorrow. Retention ok. Comment high (companion debate). Risk: sensitive (self-harm), minors angle; Oregon details only from Moring summary (1 source) -> facts only WA verified in 2+. | Slot-2 refresh 31 Dec: WA facts (effective 1 Jan 2027, disclose at start + every 3 h, hourly minors, crisis referral, private right of action) confirmed by Fisher Phillips + BakerHostetler; productivity/education bots excluded (Fisher/Baker). OR/CT left out (1 source).",
   "sources": [
    {
     "url": "https://www.fisherphillips.com/en/insights/insights/controlling-companion-chatbots-washingtons-new-law",
@@ -196,6 +196,14 @@
     "reliability": "high",
     "age_days": 0,
     "note": "5 <14d, max 25.4k"
+   },
+   {
+    "url": "https://www.bakerlaw.com/insights/washingtons-new-ai-companion-chatbot-law-childrens-safety-private-right-of-action/",
+    "outlet": "BakerHostetler",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 200,
+    "note": "slot 2 refresh: start + every 3 h, hourly minors, can't claim human, crisis resources, private right of action (treble damages cap $25k)"
    }
   ],
   "risks": {
@@ -219,7 +227,7 @@
   "visual_concept": "Phone with a companion chat; an hourglass that flips every 3 hours and a banner 'I'm an AI'",
   "publishing_window": "today-3 days",
   "production_complexity": 45,
-  "facts_verified_2plus": false,
+  "facts_verified_2plus": true,
   "used_before": false,
   "content_gap": "",
   "unmet_demand_evidence": "",
@@ -1864,7 +1872,7 @@
    "save": "what you can actually do (UK/EU form)",
    "share": "send to the friend who plays every night"
   },
-  "visual_concept": "a white/black game console standing on the walnut desk, a controller in front; the controller's voice-chat and text bubbles turn into small paper 'data slips' that float into the console's vent; a printed privacy policy unrolls from the console ('Version 10 · in effect 29 Sep'); a toggle plate on the desk with no AI switch; twist: a small kids' controller gets the same slips",
+  "visual_concept": "a white/black game console standing on the walnut desk, a controller in front; the controller's voice-chat and text bubbles turn into small paper 'data slips' that float into the console's vent; a printed privacy policy unrolls from the console ('Version 10 \u00b7 in effect 29 Sep'); a toggle plate on the desk with no AI switch; twist: a small kids' controller gets the same slips",
   "publishing_window": "today-3 days",
   "production_complexity": 45,
   "facts_verified_2plus": false,

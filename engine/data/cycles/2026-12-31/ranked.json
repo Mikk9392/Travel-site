@@ -1,5 +1,813 @@
 [
  {
+  "topic": "AI companion laws start 1 Jan 2027: Washington HB 2225 - companion bots must say they are AI at the start and every 3 hours (hourly for under-18s), self-harm protocol, no manipulative engagement for minors; Oregon SB 1546 and Connecticut SB 5 similar; twist: lawsuits possible (WA consumer protection, OR $1,000 per violation)",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "starts tomorrow; local TV 1 d ago",
+  "scores": {
+   "audienceDemand": 62,
+   "contentGap": 82,
+   "trendMomentum": 72,
+   "retentionPotential": 70,
+   "commentPotential": 78,
+   "sharePotential": 70,
+   "visualPotential": 70,
+   "timingAdvantage": 92
+  },
+  "score_reasons": "Demand: 'ai girlfriend law' recent max 310 but evergreen AI-companion videos median 160.6k (60 Minutes 2.5M); 'character ai new law' 5 <14 d, max 25.4k. Gap: 'ai companion chatbot law' 2 <14 d, max 199. Momentum: starts tomorrow. Retention ok. Comment high (companion debate). Risk: sensitive (self-harm), minors angle; Oregon details only from Moring summary (1 source) -> facts only WA verified in 2+. | Slot-2 refresh 31 Dec: WA facts (effective 1 Jan 2027, disclose at start + every 3 h, hourly minors, crisis referral, private right of action) confirmed by Fisher Phillips + BakerHostetler; productivity/education bots excluded (Fisher/Baker). OR/CT left out (1 source).",
+  "sources": [
+   {
+    "url": "https://www.fisherphillips.com/en/insights/insights/controlling-companion-chatbots-washingtons-new-law",
+    "outlet": "Fisher Phillips",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 200,
+    "note": "effective 1 Jan 2027; disclose at start and every 3 h (1 h minors); self-harm; no manipulative techniques for minors"
+   },
+   {
+    "url": "https://www.hunton.com/privacy-and-cybersecurity-law-blog/washington-state-enacts-law-regulating-ai-companion-chatbots-with-private-right-of-action",
+    "outlet": "Hunton",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 200,
+    "note": "private right of action"
+   },
+   {
+    "url": "https://www.moring.ai/learn/ai-laws-january-2027/",
+    "outlet": "Moring",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 2,
+    "note": "OR SB 1546 $1,000 per violation; CT SB 5"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=ai+companion+chatbot+law",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "2 <14d, max 199"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=character+ai+new+law",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "5 <14d, max 25.4k"
+   },
+   {
+    "url": "https://www.bakerlaw.com/insights/washingtons-new-ai-companion-chatbot-law-childrens-safety-private-right-of-action/",
+    "outlet": "BakerHostetler",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 200,
+    "note": "slot 2 refresh: start + every 3 h, hourly minors, can't claim human, crisis resources, private right of action (treble damages cap $25k)"
+   }
+  ],
+  "risks": {
+   "saturation": 25,
+   "declining_interest": 15,
+   "factual_uncertainty": 30,
+   "production_complexity": 45,
+   "asset_availability": 50,
+   "copyright": 5,
+   "misleading": 25,
+   "short_lifespan": 30,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": 78,
+   "watch": 70,
+   "comment": 80,
+   "save": 55,
+   "share": 72
+  },
+  "visual_concept": "Phone with a companion chat; an hourglass that flips every 3 hours and a banner 'I'm an AI'",
+  "publishing_window": "today-3 days",
+  "production_complexity": 45,
+  "facts_verified_2plus": true,
+  "used_before": false,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": "",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 72.6,
+  "confidence": 90,
+  "max_risk": 50,
+  "eligible": true,
+  "rank": 1
+ },
+ {
+  "topic": "UKG/Workplace Intelligence survey (7,400 frontline workers, 10 countries): 58% of Gen Z frontline workers at companies using AI plan to quit because AI made their job worse; 91% of execs think AI makes frontline jobs easier; 59% never asked",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "published 7 Dec; re-covered 29-30 Dec (The Hill)",
+  "scores": {
+   "audienceDemand": 70,
+   "contentGap": 62,
+   "trendMomentum": 55,
+   "retentionPotential": 70,
+   "commentPotential": 78,
+   "sharePotential": 72,
+   "visualPotential": 62,
+   "timingAdvantage": 50
+  },
+  "score_reasons": "Demand: 'gen z quit job ai' median 71k (Casey Simpson 273k/4 d). Gap: 2 recent, none on the survey. Momentum: 24 days old. Caveat: vendor survey (UKG sells workforce AI), intention not quitting.",
+  "sources": [
+   {
+    "url": "https://www.ukg.com/company/newsroom/ais-productivity-paradox-58-gen-z-frontline-workers-plan-quit-ukg-finds",
+    "outlet": "UKG newsroom",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 24,
+    "note": "figures, fieldwork Aug-Oct"
+   },
+   {
+    "url": "https://newsweek.com/gen-z-workers-are-ready-to-quit-over-ai-12758168",
+    "outlet": "Newsweek",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 24,
+    "note": "figures"
+   },
+   {
+    "url": "https://www.hcamag.com/ca/specialization/employee-engagement/ai-is-pushing-gen-z-frontline-workers-to-quit-report/600300",
+    "outlet": "HCAMag",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 20,
+    "note": "figures"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=gen+z+quit+job+ai",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "2 <14d, 1 >100k"
+   }
+  ],
+  "risks": {
+   "saturation": 40,
+   "declining_interest": 35,
+   "factual_uncertainty": 15,
+   "production_complexity": 40,
+   "asset_availability": 50,
+   "copyright": 5,
+   "misleading": 35,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": 72,
+   "watch": 65,
+   "comment": 80,
+   "save": 40,
+   "share": 70
+  },
+  "visual_concept": "Work apron + name badge + phone",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": true,
+  "used_before": false,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": "",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 65.6,
+  "confidence": 79,
+  "max_risk": 50,
+  "eligible": true,
+  "rank": 2
+ },
+ {
+  "topic": "Every new AI law on 1 Jan 2027 (list: CO, CA ADMT, CA SB 951 layoffs, AB 1609 talk to a human, WA/OR/CT companions, NY RAISE)",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "tomorrow",
+  "scores": {
+   "audienceDemand": 78,
+   "contentGap": 70,
+   "trendMomentum": 78,
+   "retentionPotential": 55,
+   "commentPotential": 60,
+   "sharePotential": 62,
+   "visualPotential": 55,
+   "timingAdvantage": 92
+  },
+  "score_reasons": "Same story as #1 but as a list - too many items for 30 s; merged into #1 (kept separate for ranking).",
+  "sources": [
+   {
+    "url": "https://www.moring.ai/learn/ai-laws-january-2027/",
+    "outlet": "Moring",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 2,
+    "note": ""
+   },
+   {
+    "url": "https://www.aiaffairs.com/government/four-us-states-ai-laws-january-2027/",
+    "outlet": "AI Affairs",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 3,
+    "note": "4 states"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=new+laws+january+1+2027",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "19 <14d, 8 >100k"
+   }
+  ],
+  "risks": {
+   "saturation": 35,
+   "declining_interest": 10,
+   "factual_uncertainty": 35,
+   "production_complexity": 45,
+   "asset_availability": 50,
+   "copyright": 5,
+   "misleading": 30,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": 70,
+   "watch": 55,
+   "comment": 60,
+   "save": 60,
+   "share": 60
+  },
+  "visual_concept": "",
+  "publishing_window": "today-3 days",
+  "production_complexity": 45,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": "",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 69.3,
+  "confidence": 64,
+  "max_risk": 50,
+  "eligible": true,
+  "rank": 3
+ },
+ {
+  "topic": "Your next iPhone may cost more because of AI: Samsung reportedly asked Apple to pay 30% more for memory (Seoul Economic Daily), mobile DRAM forecast +13-21% in Q1 2027 (Sigmaintell) as AI data centres eat memory",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "report 30 Dec",
+  "scores": {
+   "audienceDemand": 82,
+   "contentGap": 45,
+   "trendMomentum": 70,
+   "retentionPotential": 72,
+   "commentPotential": 74,
+   "sharePotential": 76,
+   "visualPotential": 70,
+   "timingAdvantage": 60
+  },
+  "score_reasons": "Demand: 'iphone price increase 2027' median 60k, Beebom 344k/11 d, TAC 123k/7 d. Gap: covered a lot by Apple channels. Facts: reported/forecast only (Digital Trends cites one Korean report + one research firm) -> factual risk high, can't state a price rise.",
+  "sources": [
+   {
+    "url": "https://www.digitaltrends.com/computing/iphone-and-macbook-prices-could-rise-as-apple-faces-30-higher-ram-costs/",
+    "outlet": "Digital Trends",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 1,
+    "note": "reportedly 30%; forecasts"
+   },
+   {
+    "url": "https://appleinsider.com/articles/26/09/16/dram-pricing-will-mean-more-iphone-price-hikes-in-2027-no-relief-through-2028",
+    "outlet": "AppleInsider",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 106,
+    "note": "older forecast"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=iphone+price+increase+2027",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "8 <14d, 3 >100k"
+   }
+  ],
+  "risks": {
+   "saturation": 55,
+   "declining_interest": 20,
+   "factual_uncertainty": 65,
+   "production_complexity": 40,
+   "asset_availability": 50,
+   "copyright": 5,
+   "misleading": 55,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": 80,
+   "watch": 70,
+   "comment": 75,
+   "save": 40,
+   "share": 70
+  },
+  "visual_concept": "Phone + memory chips",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": "",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 68.9,
+  "confidence": 65,
+  "max_risk": 65,
+  "eligible": true,
+  "rank": 4
+ },
+ {
+  "topic": "UK graduate job ads fall to ~40,000 (Reed), entry-level work hit first by AI; juniors use AI to do more but lose ground on pay",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "29 Dec (Reed/Guardian/TNW)",
+  "scores": {
+   "audienceDemand": 70,
+   "contentGap": 58,
+   "trendMomentum": 47,
+   "retentionPotential": 66,
+   "commentPotential": 72,
+   "sharePotential": 64,
+   "visualPotential": 55,
+   "timingAdvantage": 47
+  },
+  "score_reasons": "[carried from 2026-12-30 cycle; momentum/timing -8, no newer coverage found] Demand: 'entry level jobs ai 2026' median 98.9k (Breaking Points 490.6k, 2 w). Gap: 'graduate jobs ai uk' 1 recent video, 448 views. But: job angle used 28 Dec (AI CVs) - overlap risk; Reed number only via TNW/Guardian digest snippets, not verified yet; UK-only.",
+  "sources": [
+   {
+    "url": "https://aienews.org/digest/2026-12-29/",
+    "outlet": "AI eNews digest (TNW, Guardian)",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 2,
+    "note": "Reed: graduate job ads 40,000"
+   },
+   {
+    "url": "https://www.cityam.com/reed-ceo-graduate-jobs-crisis-is-getting-worse/",
+    "outlet": "City AM",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 31,
+    "note": "older Reed CEO quote"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=graduate+jobs+ai+uk",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 1,
+    "note": "1 <14d 448"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=entry+level+jobs+ai+2026",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 1,
+    "note": "median 98.9k"
+   }
+  ],
+  "risks": {
+   "saturation": 40,
+   "declining_interest": 30,
+   "factual_uncertainty": 55,
+   "production_complexity": 45,
+   "asset_availability": 30,
+   "copyright": 5,
+   "misleading": 35,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "a stack of job ads shrinking",
+  "publishing_window": "today-3 days",
+  "production_complexity": 45,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "UK angle uncovered",
+  "unmet_demand_evidence": "entry-level AI jobs videos ~100k",
+  "competitor_performance": "1 recent",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 61.1,
+  "confidence": 79,
+  "max_risk": 55,
+  "eligible": true,
+  "rank": 5
+ },
+ {
+  "topic": "Codex can now build and preview iPhone/iPad apps in the browser without Xcode (Plus, Pro, Business); installing on a phone still needs a Mac with Xcode",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "29 Dec",
+  "scores": {
+   "audienceDemand": 62,
+   "contentGap": 60,
+   "trendMomentum": 42,
+   "retentionPotential": 64,
+   "commentPotential": 58,
+   "sharePotential": 62,
+   "visualPotential": 72,
+   "timingAdvantage": 47
+  },
+  "score_reasons": "[carried from 2026-12-30 cycle; momentum/timing -8, no newer coverage found] Demand: 'codex ios app' median 81.9k but tutorials 1-2 mo old; 'vibe code iphone app' Mikey No Code 64.9k (11 d). Gap: 3 videos <14 d max 130 views. Facts: The Decoder + Digital Trends via digest only; developer docs page; needs Mac to install = catch. Audience: side-hustle builders, but niche.",
+  "sources": [
+   {
+    "url": "https://aienews.org/digest/2026-12-29/",
+    "outlet": "AI eNews digest (The Decoder, Digital Trends)",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 2,
+    "note": ""
+   },
+   {
+    "url": "https://developers.openai.com/codex/use-cases/native-ios-apps",
+    "outlet": "OpenAI developer docs",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 31,
+    "note": "use-case page, date unclear"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=codex+ios+app",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 1,
+    "note": "3 <14d max 130"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=vibe+code+iphone+app",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 1,
+    "note": "Mikey 64.9k 11 d"
+   }
+  ],
+  "risks": {
+   "saturation": 40,
+   "declining_interest": 30,
+   "factual_uncertainty": 55,
+   "production_complexity": 55,
+   "asset_availability": 40,
+   "copyright": 5,
+   "misleading": 40,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "build an iPhone app in your browser",
+   "watch": "3 steps",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "a phone on a stand assembling an app screen block by block",
+  "publishing_window": "today-3 days",
+  "production_complexity": 55,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "no recent Short",
+  "unmet_demand_evidence": "tutorials 80k+",
+  "competitor_performance": "max 130 recent",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 58.1,
+  "confidence": 82,
+  "max_risk": 55,
+  "eligible": true,
+  "rank": 6
+ },
+ {
+  "topic": "Paradox Interactive tells staff generative AI use is mandatory; devs speak out",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "18-27 Dec",
+  "scores": {
+   "audienceDemand": 58,
+   "contentGap": 66,
+   "trendMomentum": 49,
+   "retentionPotential": 58,
+   "commentPotential": 78,
+   "sharePotential": 58,
+   "visualPotential": 50,
+   "timingAdvantage": 49
+  },
+  "score_reasons": "[carried from 2026-12-30 cycle; momentum/timing -8, no newer coverage found] [carried from 2026-12-29 cycle; momentum/timing -5] Carried over from 28 Dec; gaming-AI angle used yesterday (Steam).",
+  "sources": [
+   {
+    "url": "https://techpowerup.com/355932/paradox-interactive-leans-into-generative-ai-and-refusing-has-consequences",
+    "outlet": "TechPowerUp",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 13,
+    "note": ""
+   },
+   {
+    "url": "https://notebookcheck.net/Paradox-wanted-to-save-jobs-with-AI-now-employees-are-speaking-out.1482610.0.html",
+    "outlet": "Notebookcheck",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 5,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=steam+ai+games",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 2,
+    "note": "28 Dec data"
+   }
+  ],
+  "risks": {
+   "saturation": 30,
+   "declining_interest": 35,
+   "factual_uncertainty": 40,
+   "production_complexity": 50,
+   "asset_availability": 40,
+   "copyright": 10,
+   "misleading": 30,
+   "short_lifespan": 50,
+   "celebrity_dependence": 10
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 50,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "medium",
+  "unmet_demand_evidence": "67.8k/17h",
+  "competitor_performance": "few",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 58.9,
+  "confidence": 70,
+  "max_risk": 50,
+  "eligible": true,
+  "rank": 7
+ },
+ {
+  "topic": "Spotify's 18 biggest AI artists lost ~66-68% of monthly listeners June-Dec as Spotify curbs AI spam",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "30 Dec",
+  "scores": {
+   "audienceDemand": 72,
+   "contentGap": 50,
+   "trendMomentum": 60,
+   "retentionPotential": 60,
+   "commentPotential": 66,
+   "sharePotential": 60,
+   "visualPotential": 62,
+   "timingAdvantage": 50
+  },
+  "score_reasons": "Overlaps 30 Dec slot 2 (AI music filter) - same audience angle the day after; figures 66% vs 68% disagree between sources.",
+  "sources": [
+   {
+    "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+    "outlet": "Soulless Music",
+    "type": "news",
+    "reliability": "low",
+    "age_days": 2,
+    "note": "68%"
+   },
+   {
+    "url": "https://aienews.org/digest/2026-12-30/",
+    "outlet": "AIE News (Analytics India Magazine)",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 1,
+    "note": "66%"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=spotify+ai+artists",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "1 <14d, 1 >100k"
+   }
+  ],
+  "risks": {
+   "saturation": 50,
+   "declining_interest": 30,
+   "factual_uncertainty": 70,
+   "production_complexity": 40,
+   "asset_availability": 40,
+   "copyright": 10,
+   "misleading": 40,
+   "short_lifespan": 50,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": 60,
+   "watch": 55,
+   "comment": 60,
+   "save": 30,
+   "share": 50
+  },
+  "visual_concept": "",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": "",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 60.9,
+  "confidence": 61,
+  "max_risk": 70,
+  "eligible": true,
+  "rank": 8
+ },
+ {
+  "topic": "Claude builds custom phone home-screen widgets from a prompt (beta 14 Dec), paid only",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "launched 14 Dec, Wired 27 Dec",
+  "scores": {
+   "audienceDemand": 80,
+   "contentGap": 40,
+   "trendMomentum": 35,
+   "retentionPotential": 70,
+   "commentPotential": 62,
+   "sharePotential": 60,
+   "visualPotential": 88,
+   "timingAdvantage": 27
+  },
+  "score_reasons": "[carried from 2026-12-30 cycle; momentum/timing -8, no newer coverage found] [carried from 2026-12-29 cycle; momentum/timing -5] Carried over from 28 Dec cycle: Claude's own video 2.23M; 20 videos <14 d; saturated. Would be a 2nd Claude topic today.",
+  "sources": [
+   {
+    "url": "https://www.testingcatalog.com/claude-builds-custom-home-screen-widgets-on-ios-and-android/",
+    "outlet": "TestingCatalog",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 17,
+    "note": ""
+   },
+   {
+    "url": "https://www.androidheadlines.com/2026/12/claude-custom-home-screen-widgets-ios-android.html",
+    "outlet": "Android Headlines",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 16,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=claude+widgets",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 2,
+    "note": "28 Dec: 20 <14d, 3 >100k"
+   }
+  ],
+  "risks": {
+   "saturation": 70,
+   "declining_interest": 25,
+   "factual_uncertainty": 15,
+   "production_complexity": 40,
+   "asset_availability": 30,
+   "copyright": 10,
+   "misleading": 20,
+   "short_lifespan": 45,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "-",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "low",
+  "unmet_demand_evidence": "2.23M official",
+  "competitor_performance": "saturated",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 58.1,
+  "confidence": 62,
+  "max_risk": 70,
+  "eligible": true,
+  "rank": 9
+ },
+ {
+  "topic": "Stanford HAI survey of 1,853 US chatbot users (17 Dec): 79% save time, 44% save money, ~3 in 4 had a bad experience, 1 in 10 regret a decision, ~1 in 5 feel emotionally dependent",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "17 Dec, covered 21 Dec",
+  "scores": {
+   "audienceDemand": 55,
+   "contentGap": 72,
+   "trendMomentum": 29,
+   "retentionPotential": 66,
+   "commentPotential": 70,
+   "sharePotential": 60,
+   "visualPotential": 55,
+   "timingAdvantage": 32
+  },
+  "score_reasons": "[carried from 2026-12-30 cycle; momentum/timing -8, no newer coverage found] [carried from 2026-12-29 cycle; momentum/timing -5] Demand weak in search ('stanford ai chatbot survey' only lectures; 'ai emotional dependence chatbot' max 13 views <14 d). Mental-health dependence part is sensitive; overlaps 26 Dec chatbot-safety study.",
+  "sources": [
+   {
+    "url": "https://hai.stanford.edu/news/most-americans-who-use-ai-chatbots-say-theyre-benefiting",
+    "outlet": "Stanford HAI",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 14,
+    "note": ""
+   },
+   {
+    "url": "https://www.digitalinformationworld.com/2026/12/can-ai-chatbots-save-money-while-creating-new-personal-risks.html",
+    "outlet": "Digital Information World",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 10,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=stanford+ai+chatbot+survey",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 2,
+    "note": "2 <14d"
+   }
+  ],
+  "risks": {
+   "saturation": 30,
+   "declining_interest": 30,
+   "factual_uncertainty": 25,
+   "production_complexity": 30,
+   "asset_availability": 30,
+   "copyright": 5,
+   "misleading": 30,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": "-",
+   "watch": "-",
+   "comment": "-",
+   "save": "-",
+   "share": "-"
+  },
+  "visual_concept": "a ledger of pros/cons",
+  "publishing_window": "today-3 days",
+  "production_complexity": 30,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "high",
+  "unmet_demand_evidence": "weak",
+  "competitor_performance": "-",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 56.1,
+  "confidence": 62,
+  "max_risk": 40,
+  "eligible": true,
+  "rank": 10
+ },
+ {
   "topic": "AI decision rights start 1 Jan 2027: Colorado SB 26-189 - before AI helps decide on your job application (also college, apartment, loan, insurance, health care) you must be told; rejected -> plain-language explanation of the AI's role within 30 days + you can correct wrong data + ask for human review (where commercially reasonable); California CCPA ADMT rules same day - pre-use notice, opt out or appeal to a human who can change the decision, ask how the tool affected you; twist: only those states, no right to sue (attorney general only)",
   "audience": "18-23",
   "bucket": "validated",
@@ -135,816 +943,16 @@
   "publishing_window": "today-3 days",
   "production_complexity": 45,
   "facts_verified_2plus": true,
-  "used_before": false,
+  "used_before": true,
   "content_gap": "No video explains the new rights for job seekers; only a 53-view local news clip",
   "unmet_demand_evidence": "2.4M-view AI-hiring rants + new-year-laws videos 8x >100k",
   "competitor_performance": "CNN/local TV clips only for laws; rants without solutions for AI hiring",
   "status": "scored",
   "missing": [],
-  "opportunity": 82.9,
+  "opportunity": 82.8,
   "confidence": 100,
   "max_risk": 50,
-  "eligible": true,
-  "rank": 1
- },
- {
-  "topic": "AI companion laws start 1 Jan 2027: Washington HB 2225 - companion bots must say they are AI at the start and every 3 hours (hourly for under-18s), self-harm protocol, no manipulative engagement for minors; Oregon SB 1546 and Connecticut SB 5 similar; twist: lawsuits possible (WA consumer protection, OR $1,000 per violation)",
-  "audience": "18-23",
-  "bucket": "validated",
-  "trend_direction": "starts tomorrow; local TV 1 d ago",
-  "scores": {
-   "audienceDemand": 62,
-   "contentGap": 82,
-   "trendMomentum": 72,
-   "retentionPotential": 70,
-   "commentPotential": 78,
-   "sharePotential": 70,
-   "visualPotential": 70,
-   "timingAdvantage": 92
-  },
-  "score_reasons": "Demand: 'ai girlfriend law' recent max 310 but evergreen AI-companion videos median 160.6k (60 Minutes 2.5M); 'character ai new law' 5 <14 d, max 25.4k. Gap: 'ai companion chatbot law' 2 <14 d, max 199. Momentum: starts tomorrow. Retention ok. Comment high (companion debate). Risk: sensitive (self-harm), minors angle; Oregon details only from Moring summary (1 source) -> facts only WA verified in 2+.",
-  "sources": [
-   {
-    "url": "https://www.fisherphillips.com/en/insights/insights/controlling-companion-chatbots-washingtons-new-law",
-    "outlet": "Fisher Phillips",
-    "type": "news",
-    "reliability": "high",
-    "age_days": 200,
-    "note": "effective 1 Jan 2027; disclose at start and every 3 h (1 h minors); self-harm; no manipulative techniques for minors"
-   },
-   {
-    "url": "https://www.hunton.com/privacy-and-cybersecurity-law-blog/washington-state-enacts-law-regulating-ai-companion-chatbots-with-private-right-of-action",
-    "outlet": "Hunton",
-    "type": "news",
-    "reliability": "high",
-    "age_days": 200,
-    "note": "private right of action"
-   },
-   {
-    "url": "https://www.moring.ai/learn/ai-laws-january-2027/",
-    "outlet": "Moring",
-    "type": "news",
-    "reliability": "medium",
-    "age_days": 2,
-    "note": "OR SB 1546 $1,000 per violation; CT SB 5"
-   },
-   {
-    "url": "https://www.youtube.com/results?search_query=ai+companion+chatbot+law",
-    "outlet": "YouTube search (comp.py)",
-    "type": "youtube_search",
-    "reliability": "high",
-    "age_days": 0,
-    "note": "2 <14d, max 199"
-   },
-   {
-    "url": "https://www.youtube.com/results?search_query=character+ai+new+law",
-    "outlet": "YouTube search (comp.py)",
-    "type": "youtube_search",
-    "reliability": "high",
-    "age_days": 0,
-    "note": "5 <14d, max 25.4k"
-   }
-  ],
-  "risks": {
-   "saturation": 25,
-   "declining_interest": 15,
-   "factual_uncertainty": 30,
-   "production_complexity": 45,
-   "asset_availability": 50,
-   "copyright": 5,
-   "misleading": 25,
-   "short_lifespan": 30,
-   "celebrity_dependence": 0
-  },
-  "psychology": {
-   "stop": 78,
-   "watch": 70,
-   "comment": 80,
-   "save": 55,
-   "share": 72
-  },
-  "visual_concept": "Phone with a companion chat; an hourglass that flips every 3 hours and a banner 'I'm an AI'",
-  "publishing_window": "today-3 days",
-  "production_complexity": 45,
-  "facts_verified_2plus": false,
-  "used_before": false,
-  "content_gap": "",
-  "unmet_demand_evidence": "",
-  "competitor_performance": "",
-  "status": "scored",
-  "missing": [],
-  "opportunity": 72.7,
-  "confidence": 80,
-  "max_risk": 50,
-  "eligible": true,
-  "rank": 2
- },
- {
-  "topic": "UKG/Workplace Intelligence survey (7,400 frontline workers, 10 countries): 58% of Gen Z frontline workers at companies using AI plan to quit because AI made their job worse; 91% of execs think AI makes frontline jobs easier; 59% never asked",
-  "audience": "18-23",
-  "bucket": "validated",
-  "trend_direction": "published 7 Dec; re-covered 29-30 Dec (The Hill)",
-  "scores": {
-   "audienceDemand": 70,
-   "contentGap": 62,
-   "trendMomentum": 55,
-   "retentionPotential": 70,
-   "commentPotential": 78,
-   "sharePotential": 72,
-   "visualPotential": 62,
-   "timingAdvantage": 50
-  },
-  "score_reasons": "Demand: 'gen z quit job ai' median 71k (Casey Simpson 273k/4 d). Gap: 2 recent, none on the survey. Momentum: 24 days old. Caveat: vendor survey (UKG sells workforce AI), intention not quitting.",
-  "sources": [
-   {
-    "url": "https://www.ukg.com/company/newsroom/ais-productivity-paradox-58-gen-z-frontline-workers-plan-quit-ukg-finds",
-    "outlet": "UKG newsroom",
-    "type": "news",
-    "reliability": "medium",
-    "age_days": 24,
-    "note": "figures, fieldwork Aug-Oct"
-   },
-   {
-    "url": "https://newsweek.com/gen-z-workers-are-ready-to-quit-over-ai-12758168",
-    "outlet": "Newsweek",
-    "type": "news",
-    "reliability": "high",
-    "age_days": 24,
-    "note": "figures"
-   },
-   {
-    "url": "https://www.hcamag.com/ca/specialization/employee-engagement/ai-is-pushing-gen-z-frontline-workers-to-quit-report/600300",
-    "outlet": "HCAMag",
-    "type": "news",
-    "reliability": "medium",
-    "age_days": 20,
-    "note": "figures"
-   },
-   {
-    "url": "https://www.youtube.com/results?search_query=gen+z+quit+job+ai",
-    "outlet": "YouTube search (comp.py)",
-    "type": "youtube_search",
-    "reliability": "high",
-    "age_days": 0,
-    "note": "2 <14d, 1 >100k"
-   }
-  ],
-  "risks": {
-   "saturation": 40,
-   "declining_interest": 35,
-   "factual_uncertainty": 15,
-   "production_complexity": 40,
-   "asset_availability": 50,
-   "copyright": 5,
-   "misleading": 35,
-   "short_lifespan": 40,
-   "celebrity_dependence": 0
-  },
-  "psychology": {
-   "stop": 72,
-   "watch": 65,
-   "comment": 80,
-   "save": 40,
-   "share": 70
-  },
-  "visual_concept": "Work apron + name badge + phone",
-  "publishing_window": "today-3 days",
-  "production_complexity": 40,
-  "facts_verified_2plus": true,
-  "used_before": false,
-  "content_gap": "",
-  "unmet_demand_evidence": "",
-  "competitor_performance": "",
-  "status": "scored",
-  "missing": [],
-  "opportunity": 65.6,
-  "confidence": 79,
-  "max_risk": 50,
-  "eligible": true,
-  "rank": 3
- },
- {
-  "topic": "Every new AI law on 1 Jan 2027 (list: CO, CA ADMT, CA SB 951 layoffs, AB 1609 talk to a human, WA/OR/CT companions, NY RAISE)",
-  "audience": "18-23",
-  "bucket": "validated",
-  "trend_direction": "tomorrow",
-  "scores": {
-   "audienceDemand": 78,
-   "contentGap": 70,
-   "trendMomentum": 78,
-   "retentionPotential": 55,
-   "commentPotential": 60,
-   "sharePotential": 62,
-   "visualPotential": 55,
-   "timingAdvantage": 92
-  },
-  "score_reasons": "Same story as #1 but as a list - too many items for 30 s; merged into #1 (kept separate for ranking).",
-  "sources": [
-   {
-    "url": "https://www.moring.ai/learn/ai-laws-january-2027/",
-    "outlet": "Moring",
-    "type": "news",
-    "reliability": "medium",
-    "age_days": 2,
-    "note": ""
-   },
-   {
-    "url": "https://www.aiaffairs.com/government/four-us-states-ai-laws-january-2027/",
-    "outlet": "AI Affairs",
-    "type": "news",
-    "reliability": "medium",
-    "age_days": 3,
-    "note": "4 states"
-   },
-   {
-    "url": "https://www.youtube.com/results?search_query=new+laws+january+1+2027",
-    "outlet": "YouTube search (comp.py)",
-    "type": "youtube_search",
-    "reliability": "high",
-    "age_days": 0,
-    "note": "19 <14d, 8 >100k"
-   }
-  ],
-  "risks": {
-   "saturation": 35,
-   "declining_interest": 10,
-   "factual_uncertainty": 35,
-   "production_complexity": 45,
-   "asset_availability": 50,
-   "copyright": 5,
-   "misleading": 30,
-   "short_lifespan": 40,
-   "celebrity_dependence": 0
-  },
-  "psychology": {
-   "stop": 70,
-   "watch": 55,
-   "comment": 60,
-   "save": 60,
-   "share": 60
-  },
-  "visual_concept": "",
-  "publishing_window": "today-3 days",
-  "production_complexity": 45,
-  "facts_verified_2plus": false,
-  "used_before": false,
-  "content_gap": "",
-  "unmet_demand_evidence": "",
-  "competitor_performance": "",
-  "status": "scored",
-  "missing": [],
-  "opportunity": 69.3,
-  "confidence": 64,
-  "max_risk": 50,
-  "eligible": true,
-  "rank": 4
- },
- {
-  "topic": "Your next iPhone may cost more because of AI: Samsung reportedly asked Apple to pay 30% more for memory (Seoul Economic Daily), mobile DRAM forecast +13-21% in Q1 2027 (Sigmaintell) as AI data centres eat memory",
-  "audience": "18-23",
-  "bucket": "emerging",
-  "trend_direction": "report 30 Dec",
-  "scores": {
-   "audienceDemand": 82,
-   "contentGap": 45,
-   "trendMomentum": 70,
-   "retentionPotential": 72,
-   "commentPotential": 74,
-   "sharePotential": 76,
-   "visualPotential": 70,
-   "timingAdvantage": 60
-  },
-  "score_reasons": "Demand: 'iphone price increase 2027' median 60k, Beebom 344k/11 d, TAC 123k/7 d. Gap: covered a lot by Apple channels. Facts: reported/forecast only (Digital Trends cites one Korean report + one research firm) -> factual risk high, can't state a price rise.",
-  "sources": [
-   {
-    "url": "https://www.digitaltrends.com/computing/iphone-and-macbook-prices-could-rise-as-apple-faces-30-higher-ram-costs/",
-    "outlet": "Digital Trends",
-    "type": "news",
-    "reliability": "high",
-    "age_days": 1,
-    "note": "reportedly 30%; forecasts"
-   },
-   {
-    "url": "https://appleinsider.com/articles/26/09/16/dram-pricing-will-mean-more-iphone-price-hikes-in-2027-no-relief-through-2028",
-    "outlet": "AppleInsider",
-    "type": "news",
-    "reliability": "high",
-    "age_days": 106,
-    "note": "older forecast"
-   },
-   {
-    "url": "https://www.youtube.com/results?search_query=iphone+price+increase+2027",
-    "outlet": "YouTube search (comp.py)",
-    "type": "youtube_search",
-    "reliability": "high",
-    "age_days": 0,
-    "note": "8 <14d, 3 >100k"
-   }
-  ],
-  "risks": {
-   "saturation": 55,
-   "declining_interest": 20,
-   "factual_uncertainty": 65,
-   "production_complexity": 40,
-   "asset_availability": 50,
-   "copyright": 5,
-   "misleading": 55,
-   "short_lifespan": 40,
-   "celebrity_dependence": 0
-  },
-  "psychology": {
-   "stop": 80,
-   "watch": 70,
-   "comment": 75,
-   "save": 40,
-   "share": 70
-  },
-  "visual_concept": "Phone + memory chips",
-  "publishing_window": "today-3 days",
-  "production_complexity": 40,
-  "facts_verified_2plus": false,
-  "used_before": false,
-  "content_gap": "",
-  "unmet_demand_evidence": "",
-  "competitor_performance": "",
-  "status": "scored",
-  "missing": [],
-  "opportunity": 68.7,
-  "confidence": 65,
-  "max_risk": 65,
-  "eligible": true,
-  "rank": 5
- },
- {
-  "topic": "UK graduate job ads fall to ~40,000 (Reed), entry-level work hit first by AI; juniors use AI to do more but lose ground on pay",
-  "audience": "18-23",
-  "bucket": "validated",
-  "trend_direction": "29 Dec (Reed/Guardian/TNW)",
-  "scores": {
-   "audienceDemand": 70,
-   "contentGap": 58,
-   "trendMomentum": 47,
-   "retentionPotential": 66,
-   "commentPotential": 72,
-   "sharePotential": 64,
-   "visualPotential": 55,
-   "timingAdvantage": 47
-  },
-  "score_reasons": "[carried from 2026-12-30 cycle; momentum/timing -8, no newer coverage found] Demand: 'entry level jobs ai 2026' median 98.9k (Breaking Points 490.6k, 2 w). Gap: 'graduate jobs ai uk' 1 recent video, 448 views. But: job angle used 28 Dec (AI CVs) - overlap risk; Reed number only via TNW/Guardian digest snippets, not verified yet; UK-only.",
-  "sources": [
-   {
-    "url": "https://aienews.org/digest/2026-12-29/",
-    "outlet": "AI eNews digest (TNW, Guardian)",
-    "type": "news",
-    "reliability": "medium",
-    "age_days": 2,
-    "note": "Reed: graduate job ads 40,000"
-   },
-   {
-    "url": "https://www.cityam.com/reed-ceo-graduate-jobs-crisis-is-getting-worse/",
-    "outlet": "City AM",
-    "type": "news",
-    "reliability": "medium",
-    "age_days": 31,
-    "note": "older Reed CEO quote"
-   },
-   {
-    "url": "https://www.youtube.com/results?search_query=graduate+jobs+ai+uk",
-    "outlet": "YouTube search (comp.py)",
-    "type": "youtube_search",
-    "reliability": "high",
-    "age_days": 1,
-    "note": "1 <14d 448"
-   },
-   {
-    "url": "https://www.youtube.com/results?search_query=entry+level+jobs+ai+2026",
-    "outlet": "YouTube search (comp.py)",
-    "type": "youtube_search",
-    "reliability": "high",
-    "age_days": 1,
-    "note": "median 98.9k"
-   }
-  ],
-  "risks": {
-   "saturation": 40,
-   "declining_interest": 30,
-   "factual_uncertainty": 55,
-   "production_complexity": 45,
-   "asset_availability": 30,
-   "copyright": 5,
-   "misleading": 35,
-   "short_lifespan": 40,
-   "celebrity_dependence": 0
-  },
-  "psychology": {
-   "stop": "-",
-   "watch": "-",
-   "comment": "-",
-   "save": "-",
-   "share": "-"
-  },
-  "visual_concept": "a stack of job ads shrinking",
-  "publishing_window": "today-3 days",
-  "production_complexity": 45,
-  "facts_verified_2plus": false,
-  "used_before": false,
-  "content_gap": "UK angle uncovered",
-  "unmet_demand_evidence": "entry-level AI jobs videos ~100k",
-  "competitor_performance": "1 recent",
-  "status": "scored",
-  "missing": [],
-  "opportunity": 61.1,
-  "confidence": 79,
-  "max_risk": 55,
-  "eligible": true,
-  "rank": 6
- },
- {
-  "topic": "Codex can now build and preview iPhone/iPad apps in the browser without Xcode (Plus, Pro, Business); installing on a phone still needs a Mac with Xcode",
-  "audience": "18-23",
-  "bucket": "emerging",
-  "trend_direction": "29 Dec",
-  "scores": {
-   "audienceDemand": 62,
-   "contentGap": 60,
-   "trendMomentum": 42,
-   "retentionPotential": 64,
-   "commentPotential": 58,
-   "sharePotential": 62,
-   "visualPotential": 72,
-   "timingAdvantage": 47
-  },
-  "score_reasons": "[carried from 2026-12-30 cycle; momentum/timing -8, no newer coverage found] Demand: 'codex ios app' median 81.9k but tutorials 1-2 mo old; 'vibe code iphone app' Mikey No Code 64.9k (11 d). Gap: 3 videos <14 d max 130 views. Facts: The Decoder + Digital Trends via digest only; developer docs page; needs Mac to install = catch. Audience: side-hustle builders, but niche.",
-  "sources": [
-   {
-    "url": "https://aienews.org/digest/2026-12-29/",
-    "outlet": "AI eNews digest (The Decoder, Digital Trends)",
-    "type": "news",
-    "reliability": "medium",
-    "age_days": 2,
-    "note": ""
-   },
-   {
-    "url": "https://developers.openai.com/codex/use-cases/native-ios-apps",
-    "outlet": "OpenAI developer docs",
-    "type": "news",
-    "reliability": "high",
-    "age_days": 31,
-    "note": "use-case page, date unclear"
-   },
-   {
-    "url": "https://www.youtube.com/results?search_query=codex+ios+app",
-    "outlet": "YouTube search (comp.py)",
-    "type": "youtube_search",
-    "reliability": "high",
-    "age_days": 1,
-    "note": "3 <14d max 130"
-   },
-   {
-    "url": "https://www.youtube.com/results?search_query=vibe+code+iphone+app",
-    "outlet": "YouTube search (comp.py)",
-    "type": "youtube_search",
-    "reliability": "high",
-    "age_days": 1,
-    "note": "Mikey 64.9k 11 d"
-   }
-  ],
-  "risks": {
-   "saturation": 40,
-   "declining_interest": 30,
-   "factual_uncertainty": 55,
-   "production_complexity": 55,
-   "asset_availability": 40,
-   "copyright": 5,
-   "misleading": 40,
-   "short_lifespan": 40,
-   "celebrity_dependence": 0
-  },
-  "psychology": {
-   "stop": "build an iPhone app in your browser",
-   "watch": "3 steps",
-   "comment": "-",
-   "save": "-",
-   "share": "-"
-  },
-  "visual_concept": "a phone on a stand assembling an app screen block by block",
-  "publishing_window": "today-3 days",
-  "production_complexity": 55,
-  "facts_verified_2plus": false,
-  "used_before": false,
-  "content_gap": "no recent Short",
-  "unmet_demand_evidence": "tutorials 80k+",
-  "competitor_performance": "max 130 recent",
-  "status": "scored",
-  "missing": [],
-  "opportunity": 58.1,
-  "confidence": 82,
-  "max_risk": 55,
-  "eligible": true,
-  "rank": 7
- },
- {
-  "topic": "Paradox Interactive tells staff generative AI use is mandatory; devs speak out",
-  "audience": "18-23",
-  "bucket": "emerging",
-  "trend_direction": "18-27 Dec",
-  "scores": {
-   "audienceDemand": 58,
-   "contentGap": 66,
-   "trendMomentum": 49,
-   "retentionPotential": 58,
-   "commentPotential": 78,
-   "sharePotential": 58,
-   "visualPotential": 50,
-   "timingAdvantage": 49
-  },
-  "score_reasons": "[carried from 2026-12-30 cycle; momentum/timing -8, no newer coverage found] [carried from 2026-12-29 cycle; momentum/timing -5] Carried over from 28 Dec; gaming-AI angle used yesterday (Steam).",
-  "sources": [
-   {
-    "url": "https://techpowerup.com/355932/paradox-interactive-leans-into-generative-ai-and-refusing-has-consequences",
-    "outlet": "TechPowerUp",
-    "type": "news",
-    "reliability": "high",
-    "age_days": 13,
-    "note": ""
-   },
-   {
-    "url": "https://notebookcheck.net/Paradox-wanted-to-save-jobs-with-AI-now-employees-are-speaking-out.1482610.0.html",
-    "outlet": "Notebookcheck",
-    "type": "news",
-    "reliability": "high",
-    "age_days": 5,
-    "note": ""
-   },
-   {
-    "url": "https://www.youtube.com/results?search_query=steam+ai+games",
-    "outlet": "YouTube search (comp.py)",
-    "type": "youtube_search",
-    "reliability": "high",
-    "age_days": 2,
-    "note": "28 Dec data"
-   }
-  ],
-  "risks": {
-   "saturation": 30,
-   "declining_interest": 35,
-   "factual_uncertainty": 40,
-   "production_complexity": 50,
-   "asset_availability": 40,
-   "copyright": 10,
-   "misleading": 30,
-   "short_lifespan": 50,
-   "celebrity_dependence": 10
-  },
-  "psychology": {
-   "stop": "-",
-   "watch": "-",
-   "comment": "-",
-   "save": "-",
-   "share": "-"
-  },
-  "visual_concept": "-",
-  "publishing_window": "today-3 days",
-  "production_complexity": 50,
-  "facts_verified_2plus": false,
-  "used_before": false,
-  "content_gap": "medium",
-  "unmet_demand_evidence": "67.8k/17h",
-  "competitor_performance": "few",
-  "status": "scored",
-  "missing": [],
-  "opportunity": 59.0,
-  "confidence": 70,
-  "max_risk": 50,
-  "eligible": true,
-  "rank": 8
- },
- {
-  "topic": "Spotify's 18 biggest AI artists lost ~66-68% of monthly listeners June-Dec as Spotify curbs AI spam",
-  "audience": "18-23",
-  "bucket": "emerging",
-  "trend_direction": "30 Dec",
-  "scores": {
-   "audienceDemand": 72,
-   "contentGap": 50,
-   "trendMomentum": 60,
-   "retentionPotential": 60,
-   "commentPotential": 66,
-   "sharePotential": 60,
-   "visualPotential": 62,
-   "timingAdvantage": 50
-  },
-  "score_reasons": "Overlaps 30 Dec slot 2 (AI music filter) - same audience angle the day after; figures 66% vs 68% disagree between sources.",
-  "sources": [
-   {
-    "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
-    "outlet": "Soulless Music",
-    "type": "news",
-    "reliability": "low",
-    "age_days": 2,
-    "note": "68%"
-   },
-   {
-    "url": "https://aienews.org/digest/2026-12-30/",
-    "outlet": "AIE News (Analytics India Magazine)",
-    "type": "news",
-    "reliability": "medium",
-    "age_days": 1,
-    "note": "66%"
-   },
-   {
-    "url": "https://www.youtube.com/results?search_query=spotify+ai+artists",
-    "outlet": "YouTube search (comp.py)",
-    "type": "youtube_search",
-    "reliability": "high",
-    "age_days": 0,
-    "note": "1 <14d, 1 >100k"
-   }
-  ],
-  "risks": {
-   "saturation": 50,
-   "declining_interest": 30,
-   "factual_uncertainty": 70,
-   "production_complexity": 40,
-   "asset_availability": 40,
-   "copyright": 10,
-   "misleading": 40,
-   "short_lifespan": 50,
-   "celebrity_dependence": 0
-  },
-  "psychology": {
-   "stop": 60,
-   "watch": 55,
-   "comment": 60,
-   "save": 30,
-   "share": 50
-  },
-  "visual_concept": "",
-  "publishing_window": "today-3 days",
-  "production_complexity": 40,
-  "facts_verified_2plus": false,
-  "used_before": false,
-  "content_gap": "",
-  "unmet_demand_evidence": "",
-  "competitor_performance": "",
-  "status": "scored",
-  "missing": [],
-  "opportunity": 60.8,
-  "confidence": 61,
-  "max_risk": 70,
-  "eligible": true,
-  "rank": 9
- },
- {
-  "topic": "Claude builds custom phone home-screen widgets from a prompt (beta 14 Dec), paid only",
-  "audience": "18-23",
-  "bucket": "validated",
-  "trend_direction": "launched 14 Dec, Wired 27 Dec",
-  "scores": {
-   "audienceDemand": 80,
-   "contentGap": 40,
-   "trendMomentum": 35,
-   "retentionPotential": 70,
-   "commentPotential": 62,
-   "sharePotential": 60,
-   "visualPotential": 88,
-   "timingAdvantage": 27
-  },
-  "score_reasons": "[carried from 2026-12-30 cycle; momentum/timing -8, no newer coverage found] [carried from 2026-12-29 cycle; momentum/timing -5] Carried over from 28 Dec cycle: Claude's own video 2.23M; 20 videos <14 d; saturated. Would be a 2nd Claude topic today.",
-  "sources": [
-   {
-    "url": "https://www.testingcatalog.com/claude-builds-custom-home-screen-widgets-on-ios-and-android/",
-    "outlet": "TestingCatalog",
-    "type": "news",
-    "reliability": "medium",
-    "age_days": 17,
-    "note": ""
-   },
-   {
-    "url": "https://www.androidheadlines.com/2026/12/claude-custom-home-screen-widgets-ios-android.html",
-    "outlet": "Android Headlines",
-    "type": "news",
-    "reliability": "high",
-    "age_days": 16,
-    "note": ""
-   },
-   {
-    "url": "https://www.youtube.com/results?search_query=claude+widgets",
-    "outlet": "YouTube search (comp.py)",
-    "type": "youtube_search",
-    "reliability": "high",
-    "age_days": 2,
-    "note": "28 Dec: 20 <14d, 3 >100k"
-   }
-  ],
-  "risks": {
-   "saturation": 70,
-   "declining_interest": 25,
-   "factual_uncertainty": 15,
-   "production_complexity": 40,
-   "asset_availability": 30,
-   "copyright": 10,
-   "misleading": 20,
-   "short_lifespan": 45,
-   "celebrity_dependence": 0
-  },
-  "psychology": {
-   "stop": "-",
-   "watch": "-",
-   "comment": "-",
-   "save": "-",
-   "share": "-"
-  },
-  "visual_concept": "-",
-  "publishing_window": "today-3 days",
-  "production_complexity": 40,
-  "facts_verified_2plus": false,
-  "used_before": false,
-  "content_gap": "low",
-  "unmet_demand_evidence": "2.23M official",
-  "competitor_performance": "saturated",
-  "status": "scored",
-  "missing": [],
-  "opportunity": 58.0,
-  "confidence": 62,
-  "max_risk": 70,
-  "eligible": true,
-  "rank": 10
- },
- {
-  "topic": "Stanford HAI survey of 1,853 US chatbot users (17 Dec): 79% save time, 44% save money, ~3 in 4 had a bad experience, 1 in 10 regret a decision, ~1 in 5 feel emotionally dependent",
-  "audience": "18-23",
-  "bucket": "validated",
-  "trend_direction": "17 Dec, covered 21 Dec",
-  "scores": {
-   "audienceDemand": 55,
-   "contentGap": 72,
-   "trendMomentum": 29,
-   "retentionPotential": 66,
-   "commentPotential": 70,
-   "sharePotential": 60,
-   "visualPotential": 55,
-   "timingAdvantage": 32
-  },
-  "score_reasons": "[carried from 2026-12-30 cycle; momentum/timing -8, no newer coverage found] [carried from 2026-12-29 cycle; momentum/timing -5] Demand weak in search ('stanford ai chatbot survey' only lectures; 'ai emotional dependence chatbot' max 13 views <14 d). Mental-health dependence part is sensitive; overlaps 26 Dec chatbot-safety study.",
-  "sources": [
-   {
-    "url": "https://hai.stanford.edu/news/most-americans-who-use-ai-chatbots-say-theyre-benefiting",
-    "outlet": "Stanford HAI",
-    "type": "news",
-    "reliability": "high",
-    "age_days": 14,
-    "note": ""
-   },
-   {
-    "url": "https://www.digitalinformationworld.com/2026/12/can-ai-chatbots-save-money-while-creating-new-personal-risks.html",
-    "outlet": "Digital Information World",
-    "type": "news",
-    "reliability": "medium",
-    "age_days": 10,
-    "note": ""
-   },
-   {
-    "url": "https://www.youtube.com/results?search_query=stanford+ai+chatbot+survey",
-    "outlet": "YouTube search (comp.py)",
-    "type": "youtube_search",
-    "reliability": "high",
-    "age_days": 2,
-    "note": "2 <14d"
-   }
-  ],
-  "risks": {
-   "saturation": 30,
-   "declining_interest": 30,
-   "factual_uncertainty": 25,
-   "production_complexity": 30,
-   "asset_availability": 30,
-   "copyright": 5,
-   "misleading": 30,
-   "short_lifespan": 40,
-   "celebrity_dependence": 0
-  },
-  "psychology": {
-   "stop": "-",
-   "watch": "-",
-   "comment": "-",
-   "save": "-",
-   "share": "-"
-  },
-  "visual_concept": "a ledger of pros/cons",
-  "publishing_window": "today-3 days",
-  "production_complexity": 30,
-  "facts_verified_2plus": false,
-  "used_before": false,
-  "content_gap": "high",
-  "unmet_demand_evidence": "weak",
-  "competitor_performance": "-",
-  "status": "scored",
-  "missing": [],
-  "opportunity": 56.3,
-  "confidence": 62,
-  "max_risk": 40,
-  "eligible": true,
+  "eligible": false,
   "rank": 11
  },
  {
@@ -1081,7 +1089,7 @@
   "competitor_performance": "9 videos <14 d, median 1.2k",
   "status": "scored",
   "missing": [],
-  "opportunity": 78.5,
+  "opportunity": 78.6,
   "confidence": 90,
   "max_risk": 45,
   "eligible": false,
@@ -1165,7 +1173,7 @@
   "competitor_performance": "",
   "status": "scored",
   "missing": [],
-  "opportunity": 73.1,
+  "opportunity": 73.3,
   "confidence": 100,
   "max_risk": 90,
   "eligible": false,
@@ -1273,7 +1281,7 @@
   "competitor_performance": "recent14d: 1 relevant video max 87.8k (different angle)",
   "status": "scored",
   "missing": [],
-  "opportunity": 75.9,
+  "opportunity": 75.8,
   "confidence": 75,
   "max_risk": 45,
   "eligible": false,
@@ -1349,7 +1357,7 @@
   "competitor_performance": "",
   "status": "scored",
   "missing": [],
-  "opportunity": 64.4,
+  "opportunity": 64.6,
   "confidence": 74,
   "max_risk": 75,
   "eligible": false,
@@ -1417,7 +1425,7 @@
   "competitor_performance": "",
   "status": "scored",
   "missing": [],
-  "opportunity": 68.5,
+  "opportunity": 68.7,
   "confidence": 47,
   "max_risk": 75,
   "eligible": false,
@@ -1485,7 +1493,7 @@
   "competitor_performance": "",
   "status": "scored",
   "missing": [],
-  "opportunity": 64.1,
+  "opportunity": 64.0,
   "confidence": 44,
   "max_risk": 75,
   "eligible": false,
@@ -1561,7 +1569,7 @@
   "competitor_performance": "-",
   "status": "scored",
   "missing": [],
-  "opportunity": 54.3,
+  "opportunity": 54.2,
   "confidence": 69,
   "max_risk": 40,
   "eligible": false,
@@ -1629,7 +1637,7 @@
   "competitor_performance": "",
   "status": "scored",
   "missing": [],
-  "opportunity": 59.4,
+  "opportunity": 59.5,
   "confidence": 47,
   "max_risk": 60,
   "eligible": false,
@@ -1697,7 +1705,7 @@
   "competitor_performance": "",
   "status": "scored",
   "missing": [],
-  "opportunity": 57.9,
+  "opportunity": 57.8,
   "confidence": 47,
   "max_risk": 70,
   "eligible": false,
@@ -1757,7 +1765,7 @@
   "competitor_performance": "",
   "status": "scored",
   "missing": [],
-  "opportunity": 65.3,
+  "opportunity": 65.2,
   "confidence": 17,
   "max_risk": 60,
   "eligible": false,
@@ -1825,7 +1833,7 @@
   "competitor_performance": "",
   "status": "scored",
   "missing": [],
-  "opportunity": 51.5,
+  "opportunity": 51.6,
   "confidence": 47,
   "max_risk": 70,
   "eligible": false,
@@ -1893,7 +1901,7 @@
   "competitor_performance": "",
   "status": "scored",
   "missing": [],
-  "opportunity": 50.8,
+  "opportunity": 50.7,
   "confidence": 47,
   "max_risk": 50,
   "eligible": false,
@@ -1961,7 +1969,7 @@
   "competitor_performance": "",
   "status": "scored",
   "missing": [],
-  "opportunity": 49.4,
+  "opportunity": 49.3,
   "confidence": 44,
   "max_risk": 75,
   "eligible": false,
@@ -2029,7 +2037,7 @@
   "competitor_performance": "",
   "status": "scored",
   "missing": [],
-  "opportunity": 44.0,
+  "opportunity": 43.9,
   "confidence": 47,
   "max_risk": 50,
   "eligible": false,
@@ -2089,7 +2097,7 @@
   "competitor_performance": "",
   "status": "scored",
   "missing": [],
-  "opportunity": 53.3,
+  "opportunity": 53.2,
   "confidence": 9,
   "max_risk": 50,
   "eligible": false,
