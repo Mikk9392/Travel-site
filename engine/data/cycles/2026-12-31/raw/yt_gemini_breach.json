@@ -1,0 +1,209 @@
+{
+ "source": "youtube_search",
+ "query": "gemini breach",
+ "url": "https://www.youtube.com/results?search_query=gemini%20breach",
+ "fetched_at": "2026-12-31T01:28:14+00:00",
+ "reliability": "high (platform data, public counts)",
+ "results": [
+  {
+   "title": "Bloomberg News Now: Google Says Hacker Stole Gemini AI Code",
+   "channel": "Bloomberg Podcasts",
+   "views": 5958,
+   "published": "13h ago",
+   "age_days": 0.54,
+   "length": "5:34",
+   "id": "IMSsUjHF7cE",
+   "views_per_day": 11033
+  },
+  {
+   "title": "Hacker Steals Google Gemini AI Code",
+   "channel": "Bloomberg Television",
+   "views": 288614,
+   "published": "1d ago",
+   "age_days": 1,
+   "length": "4:31",
+   "id": "MysksTXEXAs",
+   "views_per_day": 288614
+  },
+  {
+   "title": "Bloomberg Money Minute: Alphabet Hit by Gemini Breach as Tech Chiefs Face Hill Hearing",
+   "channel": "Bloomberg Podcasts",
+   "views": 4630,
+   "published": "1d ago",
+   "age_days": 1,
+   "length": "1:00",
+   "id": "aV3dqCmSjyE",
+   "views_per_day": 4630
+  },
+  {
+   "title": "Google's Most Powerful AI Model Was Hacked",
+   "channel": "The Information",
+   "views": 26225,
+   "published": "1d ago",
+   "age_days": 1,
+   "length": "7:21",
+   "id": "mLtBdS8856I",
+   "views_per_day": 26225
+  },
+  {
+   "title": "If It Can Happen at Google, Every AI Lab Is at Risk | Deirdre Bosa Live",
+   "channel": "Yahoo Finance",
+   "views": 41073,
+   "published": "Streamed 1d ago",
+   "age_days": 1,
+   "length": "59:55",
+   "id": "BvGHZybZZr8",
+   "views_per_day": 41073
+  },
+  {
+   "title": "Google Gemini hacked: What was stolen and how dangerous could it be? | Cybersecurity",
+   "channel": "Business Standard",
+   "views": 18620,
+   "published": "12h ago",
+   "age_days": 0.5,
+   "length": "2:21",
+   "id": "GqGccTOIXUk",
+   "views_per_day": 37240
+  },
+  {
+   "title": "Google Says Attacker Breached Gemini Cloud Testing Environment | Bloomberg Businessweek",
+   "channel": "Bloomberg Podcasts",
+   "views": 2942,
+   "published": "1d ago",
+   "age_days": 1,
+   "length": "25:10",
+   "id": "8APcjHW1_5E",
+   "views_per_day": 2942
+  },
+  {
+   "title": "Google Gemini Breached & Anthropic Apologizes: AI Security Update",
+   "channel": "Fixing Tiny Tedious Things!",
+   "views": 54,
+   "published": "10h ago",
+   "age_days": 0.42,
+   "length": "1:51",
+   "id": "UnXE9IGhmXM",
+   "views_per_day": 108
+  },
+  {
+   "title": "Google says a hacker stole the Gemini 4 AI code in Christmas intrusion",
+   "channel": "Associated Press",
+   "views": 21251,
+   "published": "10h ago",
+   "age_days": 0.42,
+   "length": "2:06",
+   "id": "FuklJl8ErAI",
+   "views_per_day": 42502
+  },
+  {
+   "title": "Google says hacker stole Gemini AI code, alarming security experts",
+   "channel": "Bloomberg News",
+   "views": 2028,
+   "published": "8h ago",
+   "age_days": 0.33,
+   "length": "0:24",
+   "id": "iHmE4CsY1ZI",
+   "views_per_day": 4056
+  },
+  {
+   "title": "Google confirms a hacker breached its systems & stole source code for its Gemini 4 AI models.",
+   "channel": "Aaron Parnas",
+   "views": 195479,
+   "published": "1d ago",
+   "age_days": 1,
+   "length": "1:02",
+   "id": "FE5CXB_P19I",
+   "views_per_day": 195479
+  },
+  {
+   "title": "Hacker Steals Code of Two Google Gemini AI Models",
+   "channel": "NTD News",
+   "views": 784,
+   "published": "1d ago",
+   "age_days": 1,
+   "length": "0:48",
+   "id": "oNc7xaDsBuU",
+   "views_per_day": 784
+  },
+  {
+   "title": "Tuesday's Final Takeaways: Google Gemini Code Theft, U.S. Dollar Soars",
+   "channel": "Schwab Network",
+   "views": 5303,
+   "published": "1d ago",
+   "age_days": 1,
+   "length": "5:54",
+   "id": "g-6dagIB25c",
+   "views_per_day": 5303
+  },
+  {
+   "title": "Google's Gemini AI Code Stolen! Hackers Breach Two Advanced Models",
+   "channel": "The Financial Express",
+   "views": 677,
+   "published": "6h ago",
+   "age_days": 0.25,
+   "length": "8:21",
+   "id": "QCe1s5WSNv4",
+   "views_per_day": 1354
+  },
+  {
+   "title": "Wall Street Slides! Google Gemini Data Breach Sparks AI Fears As US Stocks Turn Lower| RB119",
+   "channel": "DRM News",
+   "views": 470,
+   "published": "18h ago",
+   "age_days": 0.75,
+   "length": "2:06",
+   "id": "Fg0ihlmi9EM",
+   "views_per_day": 627
+  },
+  {
+   "title": "Google was hacked and code relating to its AI models was stolen. #AINews #hacking #cybersecurity\ufffc\ufffc\ufffc",
+   "channel": "Peter",
+   "views": 10001,
+   "published": "1d ago",
+   "age_days": 1,
+   "length": "0:49",
+   "id": "uSk_C1Y7egE",
+   "views_per_day": 10001
+  },
+  {
+   "title": "Google Gemini 4 Breach: What Did the Attacker Copy Over Christmas? #Shorts",
+   "channel": "Dig Deep Tech",
+   "views": 12,
+   "published": "21h ago",
+   "age_days": 0.88,
+   "length": "1:03",
+   "id": "RzXfrfN5bAU",
+   "views_per_day": 14
+  },
+  {
+   "title": "Google Gemini Breach: What Stolen Model Code Means #shorts",
+   "channel": "GlitchWire News",
+   "views": 44,
+   "published": "1d ago",
+   "age_days": 1,
+   "length": "0:33",
+   "id": "B787jNlOcwE",
+   "views_per_day": 44
+  },
+  {
+   "title": "Google Hacked: Gemini 4 AI Model Code Stolen in Christmas Cyberattack",
+   "channel": "The Intel Desk",
+   "views": 545,
+   "published": "1d ago",
+   "age_days": 1,
+   "length": "0:56",
+   "id": "yKmTezRzAG8",
+   "views_per_day": 545
+  },
+  {
+   "title": "Google Hacked? Gemini AI Code Stolen | Major Cybersecurity Breach Explained",
+   "channel": "Hey Tech",
+   "views": 156,
+   "published": "20h ago",
+   "age_days": 0.83,
+   "length": "4:54",
+   "id": "XUYf3O_OEkY",
+   "views_per_day": 188
+  }
+ ]
+}

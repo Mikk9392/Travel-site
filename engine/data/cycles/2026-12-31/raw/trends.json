@@ -1,0 +1,58 @@
+{
+ "source": "google_trends_rss",
+ "geo": "US",
+ "fetched_at": "2026-12-31T01:24:10+00:00",
+ "reliability": "high for relative daily interest; general audience, not niche",
+ "items": [
+  {
+   "query": "co state vs wisconsin",
+   "traffic": "1000+",
+   "date": "Wed, 30 Dec 2026 17:10:00 -0800"
+  },
+  {
+   "query": "bitcoin",
+   "traffic": "1000+",
+   "date": "Wed, 30 Dec 2026 17:10:00 -0800"
+  },
+  {
+   "query": "idris elba",
+   "traffic": "1000+",
+   "date": "Wed, 30 Dec 2026 17:10:00 -0800"
+  },
+  {
+   "query": "louisville vs virginia tech",
+   "traffic": "1000+",
+   "date": "Wed, 30 Dec 2026 17:10:00 -0800"
+  },
+  {
+   "query": "widows bay",
+   "traffic": "500+",
+   "date": "Wed, 30 Dec 2026 17:10:00 -0800"
+  },
+  {
+   "query": "new movies to stream",
+   "traffic": "500+",
+   "date": "Wed, 30 Dec 2026 17:10:00 -0800"
+  },
+  {
+   "query": "aew",
+   "traffic": "500+",
+   "date": "Wed, 30 Dec 2026 17:10:00 -0800"
+  },
+  {
+   "query": "knicks vs jazz",
+   "traffic": "10000+",
+   "date": "Wed, 30 Dec 2026 17:00:00 -0800"
+  },
+  {
+   "query": "76ers vs suns",
+   "traffic": "10000+",
+   "date": "Wed, 30 Dec 2026 17:00:00 -0800"
+  },
+  {
+   "query": "darian mensah",
+   "traffic": "2000+",
+   "date": "Wed, 30 Dec 2026 17:00:00 -0800"
+  }
+ ]
+}
