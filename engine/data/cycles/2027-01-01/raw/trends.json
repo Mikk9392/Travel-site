@@ -1,0 +1,58 @@
+{
+ "source": "google_trends_rss",
+ "geo": "US",
+ "fetched_at": "2027-01-01T01:28:59+00:00",
+ "reliability": "high for relative daily interest; general audience, not niche",
+ "items": [
+  {
+   "query": "john mayer",
+   "traffic": "2000+",
+   "date": "Thu, 31 Dec 2026 17:10:00 -0800"
+  },
+  {
+   "query": "derrick henry",
+   "traffic": "2000+",
+   "date": "Thu, 31 Dec 2026 17:10:00 -0800"
+  },
+  {
+   "query": "rangers vs stars",
+   "traffic": "1000+",
+   "date": "Thu, 31 Dec 2026 17:10:00 -0800"
+  },
+  {
+   "query": "dexter lawrence",
+   "traffic": "1000+",
+   "date": "Thu, 31 Dec 2026 17:10:00 -0800"
+  },
+  {
+   "query": "bud dupree",
+   "traffic": "500+",
+   "date": "Thu, 31 Dec 2026 17:10:00 -0800"
+  },
+  {
+   "query": "betty white",
+   "traffic": "500+",
+   "date": "Thu, 31 Dec 2026 17:10:00 -0800"
+  },
+  {
+   "query": "nashville weather",
+   "traffic": "200+",
+   "date": "Thu, 31 Dec 2026 17:10:00 -0800"
+  },
+  {
+   "query": "mark andrews",
+   "traffic": "200+",
+   "date": "Thu, 31 Dec 2026 17:10:00 -0800"
+  },
+  {
+   "query": "hulu live tv",
+   "traffic": "200+",
+   "date": "Thu, 31 Dec 2026 17:10:00 -0800"
+  },
+  {
+   "query": "halle berry",
+   "traffic": "500+",
+   "date": "Thu, 31 Dec 2026 17:10:00 -0800"
+  }
+ ]
+}

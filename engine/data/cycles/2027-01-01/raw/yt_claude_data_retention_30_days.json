@@ -1,0 +1,209 @@
+{
+ "source": "youtube_search",
+ "query": "claude data retention 30 days",
+ "url": "https://www.youtube.com/results?search_query=claude%20data%20retention%2030%20days",
+ "fetched_at": "2027-01-01T01:31:29+00:00",
+ "reliability": "high (platform data, public counts)",
+ "results": [
+  {
+   "title": "Claude Opus 5.6 requires 30-day data retention without approval",
+   "channel": "Silicon Machines Radio",
+   "views": 13,
+   "published": "1d ago",
+   "age_days": 1,
+   "length": "5:28",
+   "id": "bsMZ2Zy1i8Q",
+   "views_per_day": 13
+  },
+  {
+   "title": "Anthropic AI Retains API Data for 30 Days - Zero Day Retention is Limited for Enterprise Customers",
+   "channel": "Eli the Computer Guy",
+   "views": 35054,
+   "published": "1d ago",
+   "age_days": 1,
+   "length": "27:53",
+   "id": "uc8LAXAjbQA",
+   "views_per_day": 35054
+  },
+  {
+   "title": "Claude Opus 5.6 Data Retention: What Businesses Must Check",
+   "channel": "KeyVed",
+   "views": 21,
+   "published": "8d ago",
+   "age_days": 8,
+   "length": "3:26",
+   "id": "YrKO66FFcY8",
+   "views_per_day": 3
+  },
+  {
+   "title": "Claude Opus 5.6 Keeps Your Data for 30 Days. What to Check",
+   "channel": "IndicStack AI",
+   "views": 113,
+   "published": "9d ago",
+   "age_days": 9,
+   "length": "2:41",
+   "id": "4nFpLcKl0SE",
+   "views_per_day": 13
+  },
+  {
+   "title": "Claude Opus 5.6 Defaults to 30-Day Data Retention",
+   "channel": "CloudAICode",
+   "views": 2,
+   "published": "4d ago",
+   "age_days": 4,
+   "length": "18:07",
+   "id": "YxrK4OvpeIo",
+   "views_per_day": 0
+  },
+  {
+   "title": "Claude Keeps Your Data Now: Who Is Forced In",
+   "channel": "\u0274\u1d07\u0262\u028f",
+   "views": 10,
+   "published": "8d ago",
+   "age_days": 8,
+   "length": "9:07",
+   "id": "mBbo1283AB8",
+   "views_per_day": 1
+  },
+  {
+   "title": "Anthropic Kills Zero Data Retention for Claude Opus 5.6",
+   "channel": "Daily Token(AI) Updates",
+   "views": 6,
+   "published": "1d ago",
+   "age_days": 1,
+   "length": "7:36",
+   "id": "kJlRezOuZNc",
+   "views_per_day": 6
+  },
+  {
+   "title": "Meet Claude Ep 11: Is Claude Safe? 30 Days Or 5 Years, And What Delete Really Does",
+   "channel": "Real Life with Lou - Elevate your everyday ",
+   "views": 9,
+   "published": "4mo ago",
+   "age_days": 121.6,
+   "length": "8:31",
+   "id": "podxSs099OI",
+   "views_per_day": 0
+  },
+  {
+   "title": "Claude Fable 5\u2019s 30-Day Data Retention Default",
+   "channel": "Mitchell Moses",
+   "views": 252,
+   "published": "5mo ago",
+   "age_days": 152.0,
+   "length": "9:06",
+   "id": "DbvSxaY9sTY",
+   "views_per_day": 2
+  },
+  {
+   "title": "How data retention works when using Claude",
+   "channel": "Claude",
+   "views": 34512,
+   "published": "3mo ago",
+   "age_days": 91.2,
+   "length": "2:19",
+   "id": "PQGxYvkMobQ",
+   "views_per_day": 378
+  },
+  {
+   "title": "Anthropic sets 30-day retention for Opus 5.6 self-serve users",
+   "channel": "Silicon Machines Radio",
+   "views": 14,
+   "published": "9d ago",
+   "age_days": 9,
+   "length": "5:28",
+   "id": "mRtfNr1rsh0",
+   "views_per_day": 2
+  },
+  {
+   "title": "Claude Opus 5.6 Ends Automatic Zero Data Retention for Businesses",
+   "channel": null,
+   "views": 11,
+   "published": null,
+   "age_days": null,
+   "length": "short",
+   "id": "GDu4lS6cxyk",
+   "views_per_day": null
+  },
+  {
+   "title": "Claude Saves Your Data for 30 Days",
+   "channel": null,
+   "views": 139,
+   "published": null,
+   "age_days": null,
+   "length": "short",
+   "id": "Zr0dr6LWFvM",
+   "views_per_day": null
+  },
+  {
+   "title": "Claude Keeps 30 Days of Work Chats",
+   "channel": null,
+   "views": 3,
+   "published": null,
+   "age_days": null,
+   "length": "short",
+   "id": "JT617xtaARc",
+   "views_per_day": null
+  },
+  {
+   "title": "Use the Strongest Claude, Keep Data 30 Days",
+   "channel": null,
+   "views": 100,
+   "published": null,
+   "age_days": null,
+   "length": "short",
+   "id": "UXU_HS-kCc4",
+   "views_per_day": null
+  },
+  {
+   "title": "Claude's zero data deal now has a 30-day catch",
+   "channel": null,
+   "views": 7,
+   "published": null,
+   "age_days": null,
+   "length": "short",
+   "id": "NCoEGGQuc0I",
+   "views_per_day": null
+  },
+  {
+   "title": "Claude Opus 5.6 requires 30-day data retention for most ZDR users",
+   "channel": null,
+   "views": 1,
+   "published": null,
+   "age_days": null,
+   "length": "short",
+   "id": "h2gAcJivPE4",
+   "views_per_day": null
+  },
+  {
+   "title": "Anthropic Keeps Claude Opus 5.6 Logs 30 Days Even on ZDR",
+   "channel": null,
+   "views": 7,
+   "published": null,
+   "age_days": null,
+   "length": "short",
+   "id": "sMiuaxGh0bE",
+   "views_per_day": null
+  },
+  {
+   "title": "AI business data: Claude now KEEPS it 30 days",
+   "channel": null,
+   "views": null,
+   "published": null,
+   "age_days": null,
+   "length": "short",
+   "id": "c121JS1JukA",
+   "views_per_day": null
+  },
+  {
+   "title": "Claude Now Keeps Your Company's Data for 30 Days",
+   "channel": null,
+   "views": 7,
+   "published": null,
+   "age_days": null,
+   "length": "short",
+   "id": "H8vI4gwoJd4",
+   "views_per_day": null
+  }
+ ]
+}
