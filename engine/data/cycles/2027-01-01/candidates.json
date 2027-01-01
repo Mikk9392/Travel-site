@@ -119,7 +119,7 @@
   "publishing_window": "today-3 days",
   "production_complexity": 45,
   "facts_verified_2plus": true,
-  "used_before": false,
+  "used_before": true,
   "content_gap": "Comedy pranks have millions of views but no short explains what is real for job seekers",
   "unmet_demand_evidence": "ai interviewer median 496k; prank videos 1.6-7.9M",
   "competitor_performance": "comedy skits only; news clips none in 14 d"
@@ -139,7 +139,7 @@
    "visualPotential": 70,
    "timingAdvantage": 55
   },
-  "score_reasons": "Demand: 'chatgpt ads' median 25.9k but top results are advertiser how-tos; 'chatgpt ads opt out' median 536; autocomplete 'chatgpt a' -> 'chatgpt ads'. Gap: no consumer explainer <14 d (3 videos, max 8.8k, all marketers). Momentum: data 17 d old. Facts: 40% and 181k only from Similarweb (reported by PPC Land, FourWeekMBA, MediaPost) = one primary source.",
+  "score_reasons": "Demand: 'chatgpt ads' median 25.9k but top results are advertiser how-tos; 'chatgpt ads opt out' median 536; autocomplete 'chatgpt a' -> 'chatgpt ads'. Gap: no consumer explainer <14 d (3 videos, max 8.8k, all marketers). Momentum: data 17 d old. Facts: 40% and 181k only from Similarweb (reported by PPC Land, FourWeekMBA, MediaPost) = one primary source. Refresh slot 2 (1 Jan): 40% (Similarweb) reported by PPC Land + FourWeekMBA + MediaPost/TechWyse; free ad-off option with fewer messages confirmed by TechRadar + PCWorld + Gulf News + Windows Report; chats pick ads: Gulf News + Help Net Security + Axios.",
   "sources": [
    {
     "url": "https://ppc.land/chatgpts-advertisers-keep-arriving-half-of-them-dont-stay/",
@@ -180,6 +180,46 @@
     "reliability": "high",
     "age_days": 0,
     "note": "2 <14d"
+   },
+   {
+    "url": "https://www.pcworld.com/article/3056646/chatgpt-ads-debut-but-you-can-turn-them-off-for-a-price.html",
+    "outlet": "PCWorld",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 325,
+    "note": "ads only Free+Go; Plus $20 ad-free; opt out with reduced messages; conversations not disclosed to advertisers"
+   },
+   {
+    "url": "https://techradar.com/ai-platforms-assistants/i-chose-chatgpts-ad-free-option-so-you-dont-have-to-heres-what-you-actually-give-up",
+    "outlet": "TechRadar",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 140,
+    "note": "ad-free option on Free 'with reduced usage': fewer messages per day"
+   },
+   {
+    "url": "https://gulfnews.com/technology/chatgpt-now-shows-ads-to-free-usersheres-how-to-opt-out-1.500438107",
+    "outlet": "Gulf News",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 325,
+    "note": "opt out on Free = fewer daily messages; ads matched to current conversation + past chats; advertisers get no chat access; no ads for under-18; no ads near health/mental health/politics"
+   },
+   {
+    "url": "https://www.helpnetsecurity.com/2026/08/31/chatgpt-ads-privacy-policy/",
+    "outlet": "Help Net Security",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 123,
+    "note": "free users get ads picked from what they just asked about"
+   },
+   {
+    "url": "https://www.mediapost.com/publications/article/420303/chatgpt-has-an-ad-retention-challenge.html",
+    "outlet": "MediaPost",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 17,
+    "note": "Similarweb ad data"
    }
   ],
   "risks": {

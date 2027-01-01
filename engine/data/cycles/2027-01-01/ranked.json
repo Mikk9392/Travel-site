@@ -1,5 +1,525 @@
 [
  {
+  "topic": "California AB 1609 from 1 Jan 2027: big companies (>$500M revenue) must say when you're chatting with a bot, give an easy way to reach a human, try to connect within 15 minutes",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "in force today",
+  "scores": {
+   "audienceDemand": 55,
+   "contentGap": 85,
+   "trendMomentum": 70,
+   "retentionPotential": 70,
+   "commentPotential": 72,
+   "sharePotential": 74,
+   "visualPotential": 65,
+   "timingAdvantage": 92
+  },
+  "score_reasons": "Demand: 'right to talk to a human ai california' median 6, ABC7 5.5k; evergreen frustration with support bots. Gap: 3 videos <14 d, max 5.5k. Overlap: third 'new AI law on 1 Jan' in 2 days (yesterday slot 1 and 2 were law angles) -> angle repeat.",
+  "sources": [
+   {
+    "url": "https://ktla.com/news/california/new-california-law-targets-ai-chatbots-in-customer-service-requires-access-to-humans/amp/",
+    "outlet": "KTLA",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 27,
+    "note": "disclose, reach a human, >$500M revenue"
+   },
+   {
+    "url": "https://www.moring.ai/learn/ai-laws-january-2027/",
+    "outlet": "Moring",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 3,
+    "note": "15 minutes"
+   },
+   {
+    "url": "https://www.ibtimes.co.uk/california-law-human-customer-service-ai-bots-1837870",
+    "outlet": "IBTimes",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 20,
+    "note": "15-minute rule, fines"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=right+to+talk+to+a+human+ai+california",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "3 <14d, max 5.5k"
+   }
+  ],
+  "risks": {
+   "saturation": 20,
+   "declining_interest": 20,
+   "factual_uncertainty": 20,
+   "production_complexity": 40,
+   "asset_availability": 50,
+   "copyright": 5,
+   "misleading": 20,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": 70,
+   "watch": 65,
+   "comment": 72,
+   "save": 60,
+   "share": 70
+  },
+  "visual_concept": "Phone support chat -> 'talk to a human' button",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": true,
+  "used_before": false,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": "",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 70.8,
+  "confidence": 84,
+  "max_risk": 50,
+  "eligible": true,
+  "rank": 1
+ },
+ {
+  "topic": "4 in 10 free ChatGPT users now see ads: Similarweb - 40% of eligible Free/Go users worldwide saw at least one ad in November (3% in March), 181,040 advertisers by 30 Nov; OpenAI: chats private from advertisers, ad personalisation can be turned off and ad data cleared, no ads for under-18s or next to health/mental health/politics; Plus and up ad-free",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "Similarweb data 14-15 Dec",
+  "scores": {
+   "audienceDemand": 60,
+   "contentGap": 78,
+   "trendMomentum": 55,
+   "retentionPotential": 72,
+   "commentPotential": 74,
+   "sharePotential": 72,
+   "visualPotential": 70,
+   "timingAdvantage": 55
+  },
+  "score_reasons": "Demand: 'chatgpt ads' median 25.9k but top results are advertiser how-tos; 'chatgpt ads opt out' median 536; autocomplete 'chatgpt a' -> 'chatgpt ads'. Gap: no consumer explainer <14 d (3 videos, max 8.8k, all marketers). Momentum: data 17 d old. Facts: 40% and 181k only from Similarweb (reported by PPC Land, FourWeekMBA, MediaPost) = one primary source. Refresh slot 2 (1 Jan): 40% (Similarweb) reported by PPC Land + FourWeekMBA + MediaPost/TechWyse; free ad-off option with fewer messages confirmed by TechRadar + PCWorld + Gulf News + Windows Report; chats pick ads: Gulf News + Help Net Security + Axios.",
+  "sources": [
+   {
+    "url": "https://ppc.land/chatgpts-advertisers-keep-arriving-half-of-them-dont-stay/",
+    "outlet": "PPC Land",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 17,
+    "note": "Similarweb 40% worldwide Nov, US 42%, 181,040 advertisers, 51% retention"
+   },
+   {
+    "url": "https://fourweekmba.com/ai-chatgpt-ads-reach-4-in-10-free-and-go-users-how-to-opt-out/",
+    "outlet": "FourWeekMBA",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 9,
+    "note": "40% Free/Go saw an ad"
+   },
+   {
+    "url": "https://openai.com/index/our-approach-to-advertising-and-expanding-access/",
+    "outlet": "OpenAI",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 350,
+    "note": "ads Free/Go; personalization off; no under-18; no sensitive topics"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=chatgpt+ads+opt+out",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "3 <14d, max 8.8k"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=chatgpt+ads",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "2 <14d"
+   },
+   {
+    "url": "https://www.pcworld.com/article/3056646/chatgpt-ads-debut-but-you-can-turn-them-off-for-a-price.html",
+    "outlet": "PCWorld",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 325,
+    "note": "ads only Free+Go; Plus $20 ad-free; opt out with reduced messages; conversations not disclosed to advertisers"
+   },
+   {
+    "url": "https://techradar.com/ai-platforms-assistants/i-chose-chatgpts-ad-free-option-so-you-dont-have-to-heres-what-you-actually-give-up",
+    "outlet": "TechRadar",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 140,
+    "note": "ad-free option on Free 'with reduced usage': fewer messages per day"
+   },
+   {
+    "url": "https://gulfnews.com/technology/chatgpt-now-shows-ads-to-free-usersheres-how-to-opt-out-1.500438107",
+    "outlet": "Gulf News",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 325,
+    "note": "opt out on Free = fewer daily messages; ads matched to current conversation + past chats; advertisers get no chat access; no ads for under-18; no ads near health/mental health/politics"
+   },
+   {
+    "url": "https://www.helpnetsecurity.com/2026/08/31/chatgpt-ads-privacy-policy/",
+    "outlet": "Help Net Security",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 123,
+    "note": "free users get ads picked from what they just asked about"
+   },
+   {
+    "url": "https://www.mediapost.com/publications/article/420303/chatgpt-has-an-ad-retention-challenge.html",
+    "outlet": "MediaPost",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 17,
+    "note": "Similarweb ad data"
+   }
+  ],
+  "risks": {
+   "saturation": 30,
+   "declining_interest": 25,
+   "factual_uncertainty": 30,
+   "production_complexity": 40,
+   "asset_availability": 45,
+   "copyright": 5,
+   "misleading": 25,
+   "short_lifespan": 35,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": 74,
+   "watch": 66,
+   "comment": 70,
+   "save": 60,
+   "share": 62
+  },
+  "visual_concept": "Phone with a chat where a sponsored card slides in; a paper coupon",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": true,
+  "used_before": false,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": "",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 66.8,
+  "confidence": 85,
+  "max_risk": 45,
+  "eligible": true,
+  "rank": 2
+ },
+ {
+  "topic": "California Digital Age Assurance Act from 1 Jan 2027: Apple asks new California accounts for age; parents confirm teens' ages; apps get age signals",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "in force today",
+  "scores": {
+   "audienceDemand": 50,
+   "contentGap": 70,
+   "trendMomentum": 60,
+   "retentionPotential": 55,
+   "commentPotential": 60,
+   "sharePotential": 60,
+   "visualPotential": 55,
+   "timingAdvantage": 85
+  },
+  "score_reasons": "Demand: 'apple age verification california' 5 <14 d, max 69; older videos 145k. Not an AI story (age signals), teen-focused (our audience 18+ only as account holders); law angle again.",
+  "sources": [
+   {
+    "url": "https://www.macrumors.com/2026/12/23/apple-account-rules-california/",
+    "outlet": "MacRumors",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 9,
+    "note": ""
+   },
+   {
+    "url": "https://9to5mac.com/2026/12/23/apple-details-age-assurance-requirements-for-california-alabama-rollout-paused/",
+    "outlet": "9to5Mac",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 9,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=apple+age+verification+california",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "5 <14d, max 69"
+   }
+  ],
+  "risks": {
+   "saturation": 20,
+   "declining_interest": 30,
+   "factual_uncertainty": 15,
+   "production_complexity": 40,
+   "asset_availability": 50,
+   "copyright": 5,
+   "misleading": 25,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": 55,
+   "watch": 50,
+   "comment": 55,
+   "save": 40,
+   "share": 55
+  },
+  "visual_concept": "Phone age prompt",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": true,
+  "used_before": false,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": "",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 59.8,
+  "confidence": 70,
+  "max_risk": 50,
+  "eligible": true,
+  "rank": 3
+ },
+ {
+  "topic": "Gemini Live keeps working after you hang up (free, Android/iOS, 70+ languages): builds Sheets/Docs from camera or screen, asks before sending email",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "launched 14-15 Dec",
+  "scores": {
+   "audienceDemand": 72,
+   "contentGap": 40,
+   "trendMomentum": 55,
+   "retentionPotential": 65,
+   "commentPotential": 55,
+   "sharePotential": 62,
+   "visualPotential": 72,
+   "timingAdvantage": 45
+  },
+  "score_reasons": "Demand: 'gemini live background tasks' 14 <14 d, 1 >100k, top 7.4M (1 mo). Gap: many tutorials already. Overlap: Gemini Agent tab 15 Dec. 17 d old.",
+  "sources": [
+   {
+    "url": "https://www.androidheadlines.com/2026/12/gemini-live-background-tasks-free-android-ios-update.html",
+    "outlet": "Android Headlines",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 17,
+    "note": ""
+   },
+   {
+    "url": "https://ppc.land/gemini-live-keeps-working-after-users-hang-up-free-in-70-languages/",
+    "outlet": "PPC Land",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 17,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=gemini+live+background+tasks",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "14 <14d"
+   }
+  ],
+  "risks": {
+   "saturation": 60,
+   "declining_interest": 40,
+   "factual_uncertainty": 15,
+   "production_complexity": 45,
+   "asset_availability": 50,
+   "copyright": 5,
+   "misleading": 20,
+   "short_lifespan": 50,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": 65,
+   "watch": 60,
+   "comment": 50,
+   "save": 60,
+   "share": 55
+  },
+  "visual_concept": "Phone + closet camera -> spreadsheet",
+  "publishing_window": "today-3 days",
+  "production_complexity": 45,
+  "facts_verified_2plus": true,
+  "used_before": false,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": "",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 58.7,
+  "confidence": 67,
+  "max_risk": 60,
+  "eligible": true,
+  "rank": 4
+ },
+ {
+  "topic": "Codex Cloud previews iPhone/iPad apps in the browser/on iPhone (Plus, Pro, Business); installing still needs a Mac with Xcode",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "29-31 Dec",
+  "scores": {
+   "audienceDemand": 55,
+   "contentGap": 45,
+   "trendMomentum": 70,
+   "retentionPotential": 58,
+   "commentPotential": 55,
+   "sharePotential": 50,
+   "visualPotential": 65,
+   "timingAdvantage": 65
+  },
+  "score_reasons": "Demand: 'codex iphone app' 9 <14 d, OpenAI 108k. Dev-leaning; Plus $20 required.",
+  "sources": [
+   {
+    "url": "https://www.positioniseverything.net/ai/news/",
+    "outlet": "Position Is Everything",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 3,
+    "note": ""
+   },
+   {
+    "url": "https://headlinesbriefing.substack.com/p/technology-thursday-december-31-2026",
+    "outlet": "Headlines Briefing",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 1,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=codex+iphone+app",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "9 <14d"
+   }
+  ],
+  "risks": {
+   "saturation": 50,
+   "declining_interest": 35,
+   "factual_uncertainty": 20,
+   "production_complexity": 45,
+   "asset_availability": 50,
+   "copyright": 5,
+   "misleading": 25,
+   "short_lifespan": 50,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": 55,
+   "watch": 55,
+   "comment": 45,
+   "save": 55,
+   "share": 45
+  },
+  "visual_concept": "Phone + laptop",
+  "publishing_window": "today-3 days",
+  "production_complexity": 45,
+  "facts_verified_2plus": true,
+  "used_before": false,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": "",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 56.9,
+  "confidence": 74,
+  "max_risk": 50,
+  "eligible": true,
+  "rank": 5
+ },
+ {
+  "topic": "NYT: SpaceX/xAI engineers used Anthropic's Claude to train Grok for over a year; Anthropic cut access",
+  "audience": "18-23",
+  "bucket": "experimental",
+  "trend_direction": "30-31 Dec",
+  "scores": {
+   "audienceDemand": 55,
+   "contentGap": 45,
+   "trendMomentum": 75,
+   "retentionPotential": 55,
+   "commentPotential": 72,
+   "sharePotential": 55,
+   "visualPotential": 45,
+   "timingAdvantage": 70
+  },
+  "score_reasons": "Demand: 'grok trained on claude' 20 <14 d, max 32k. Single primary source (NYT), companies no comment. Drama, no change for users; celebrity dependent.",
+  "sources": [
+   {
+    "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+    "outlet": "The Decoder",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 2,
+    "note": "NYT report"
+   },
+   {
+    "url": "https://dailyai.report/archive/2026-12-30",
+    "outlet": "Daily AI Report",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 2,
+    "note": "same"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=grok+trained+on+claude",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "20 <14d, max 32k"
+   }
+  ],
+  "risks": {
+   "saturation": 60,
+   "declining_interest": 40,
+   "factual_uncertainty": 55,
+   "production_complexity": 40,
+   "asset_availability": 50,
+   "copyright": 5,
+   "misleading": 45,
+   "short_lifespan": 70,
+   "celebrity_dependence": 70
+  },
+  "psychology": {
+   "stop": 65,
+   "watch": 55,
+   "comment": 70,
+   "save": 25,
+   "share": 45
+  },
+  "visual_concept": "Two chat bubbles",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": "",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 58.5,
+  "confidence": 64,
+  "max_risk": 70,
+  "eligible": true,
+  "rank": 6
+ },
+ {
   "topic": "Your next job interview might be with an AI: 63% of US job seekers have already had an AI interview (Greenhouse 2026, n=1,200 US); the viral 'Burger King AI interviewer Karen' clip (~8M views) is a comedy skit - Burger King says it uses no such tool (Snopes: Miscaptioned); Chicago Booth field study: AI-interviewed applicants 12% more likely to get an offer; twist: 70% were never clearly told upfront an AI would evaluate them / 38% walked out of a hiring process because of an AI interview",
   "audience": "18-23",
   "bucket": "validated",
@@ -119,496 +639,16 @@
   "publishing_window": "today-3 days",
   "production_complexity": 45,
   "facts_verified_2plus": true,
-  "used_before": false,
+  "used_before": true,
   "content_gap": "Comedy pranks have millions of views but no short explains what is real for job seekers",
   "unmet_demand_evidence": "ai interviewer median 496k; prank videos 1.6-7.9M",
   "competitor_performance": "comedy skits only; news clips none in 14 d",
   "status": "scored",
   "missing": [],
-  "opportunity": 79.5,
+  "opportunity": 79.4,
   "confidence": 85,
   "max_risk": 45,
-  "eligible": true,
-  "rank": 1
- },
- {
-  "topic": "California AB 1609 from 1 Jan 2027: big companies (>$500M revenue) must say when you're chatting with a bot, give an easy way to reach a human, try to connect within 15 minutes",
-  "audience": "18-23",
-  "bucket": "validated",
-  "trend_direction": "in force today",
-  "scores": {
-   "audienceDemand": 55,
-   "contentGap": 85,
-   "trendMomentum": 70,
-   "retentionPotential": 70,
-   "commentPotential": 72,
-   "sharePotential": 74,
-   "visualPotential": 65,
-   "timingAdvantage": 92
-  },
-  "score_reasons": "Demand: 'right to talk to a human ai california' median 6, ABC7 5.5k; evergreen frustration with support bots. Gap: 3 videos <14 d, max 5.5k. Overlap: third 'new AI law on 1 Jan' in 2 days (yesterday slot 1 and 2 were law angles) -> angle repeat.",
-  "sources": [
-   {
-    "url": "https://ktla.com/news/california/new-california-law-targets-ai-chatbots-in-customer-service-requires-access-to-humans/amp/",
-    "outlet": "KTLA",
-    "type": "news",
-    "reliability": "high",
-    "age_days": 27,
-    "note": "disclose, reach a human, >$500M revenue"
-   },
-   {
-    "url": "https://www.moring.ai/learn/ai-laws-january-2027/",
-    "outlet": "Moring",
-    "type": "news",
-    "reliability": "medium",
-    "age_days": 3,
-    "note": "15 minutes"
-   },
-   {
-    "url": "https://www.ibtimes.co.uk/california-law-human-customer-service-ai-bots-1837870",
-    "outlet": "IBTimes",
-    "type": "news",
-    "reliability": "medium",
-    "age_days": 20,
-    "note": "15-minute rule, fines"
-   },
-   {
-    "url": "https://www.youtube.com/results?search_query=right+to+talk+to+a+human+ai+california",
-    "outlet": "YouTube search (comp.py)",
-    "type": "youtube_search",
-    "reliability": "high",
-    "age_days": 0,
-    "note": "3 <14d, max 5.5k"
-   }
-  ],
-  "risks": {
-   "saturation": 20,
-   "declining_interest": 20,
-   "factual_uncertainty": 20,
-   "production_complexity": 40,
-   "asset_availability": 50,
-   "copyright": 5,
-   "misleading": 20,
-   "short_lifespan": 40,
-   "celebrity_dependence": 0
-  },
-  "psychology": {
-   "stop": 70,
-   "watch": 65,
-   "comment": 72,
-   "save": 60,
-   "share": 70
-  },
-  "visual_concept": "Phone support chat -> 'talk to a human' button",
-  "publishing_window": "today-3 days",
-  "production_complexity": 40,
-  "facts_verified_2plus": true,
-  "used_before": false,
-  "content_gap": "",
-  "unmet_demand_evidence": "",
-  "competitor_performance": "",
-  "status": "scored",
-  "missing": [],
-  "opportunity": 70.9,
-  "confidence": 84,
-  "max_risk": 50,
-  "eligible": true,
-  "rank": 2
- },
- {
-  "topic": "4 in 10 free ChatGPT users now see ads: Similarweb - 40% of eligible Free/Go users worldwide saw at least one ad in November (3% in March), 181,040 advertisers by 30 Nov; OpenAI: chats private from advertisers, ad personalisation can be turned off and ad data cleared, no ads for under-18s or next to health/mental health/politics; Plus and up ad-free",
-  "audience": "18-23",
-  "bucket": "validated",
-  "trend_direction": "Similarweb data 14-15 Dec",
-  "scores": {
-   "audienceDemand": 60,
-   "contentGap": 78,
-   "trendMomentum": 55,
-   "retentionPotential": 72,
-   "commentPotential": 74,
-   "sharePotential": 72,
-   "visualPotential": 70,
-   "timingAdvantage": 55
-  },
-  "score_reasons": "Demand: 'chatgpt ads' median 25.9k but top results are advertiser how-tos; 'chatgpt ads opt out' median 536; autocomplete 'chatgpt a' -> 'chatgpt ads'. Gap: no consumer explainer <14 d (3 videos, max 8.8k, all marketers). Momentum: data 17 d old. Facts: 40% and 181k only from Similarweb (reported by PPC Land, FourWeekMBA, MediaPost) = one primary source.",
-  "sources": [
-   {
-    "url": "https://ppc.land/chatgpts-advertisers-keep-arriving-half-of-them-dont-stay/",
-    "outlet": "PPC Land",
-    "type": "news",
-    "reliability": "medium",
-    "age_days": 17,
-    "note": "Similarweb 40% worldwide Nov, US 42%, 181,040 advertisers, 51% retention"
-   },
-   {
-    "url": "https://fourweekmba.com/ai-chatgpt-ads-reach-4-in-10-free-and-go-users-how-to-opt-out/",
-    "outlet": "FourWeekMBA",
-    "type": "news",
-    "reliability": "medium",
-    "age_days": 9,
-    "note": "40% Free/Go saw an ad"
-   },
-   {
-    "url": "https://openai.com/index/our-approach-to-advertising-and-expanding-access/",
-    "outlet": "OpenAI",
-    "type": "news",
-    "reliability": "high",
-    "age_days": 350,
-    "note": "ads Free/Go; personalization off; no under-18; no sensitive topics"
-   },
-   {
-    "url": "https://www.youtube.com/results?search_query=chatgpt+ads+opt+out",
-    "outlet": "YouTube search (comp.py)",
-    "type": "youtube_search",
-    "reliability": "high",
-    "age_days": 0,
-    "note": "3 <14d, max 8.8k"
-   },
-   {
-    "url": "https://www.youtube.com/results?search_query=chatgpt+ads",
-    "outlet": "YouTube search (comp.py)",
-    "type": "youtube_search",
-    "reliability": "high",
-    "age_days": 0,
-    "note": "2 <14d"
-   }
-  ],
-  "risks": {
-   "saturation": 30,
-   "declining_interest": 25,
-   "factual_uncertainty": 30,
-   "production_complexity": 40,
-   "asset_availability": 45,
-   "copyright": 5,
-   "misleading": 25,
-   "short_lifespan": 35,
-   "celebrity_dependence": 0
-  },
-  "psychology": {
-   "stop": 74,
-   "watch": 66,
-   "comment": 70,
-   "save": 60,
-   "share": 62
-  },
-  "visual_concept": "Phone with a chat where a sponsored card slides in; a paper coupon",
-  "publishing_window": "today-3 days",
-  "production_complexity": 40,
-  "facts_verified_2plus": true,
-  "used_before": false,
-  "content_gap": "",
-  "unmet_demand_evidence": "",
-  "competitor_performance": "",
-  "status": "scored",
-  "missing": [],
-  "opportunity": 66.9,
-  "confidence": 85,
-  "max_risk": 45,
-  "eligible": true,
-  "rank": 3
- },
- {
-  "topic": "California Digital Age Assurance Act from 1 Jan 2027: Apple asks new California accounts for age; parents confirm teens' ages; apps get age signals",
-  "audience": "18-23",
-  "bucket": "validated",
-  "trend_direction": "in force today",
-  "scores": {
-   "audienceDemand": 50,
-   "contentGap": 70,
-   "trendMomentum": 60,
-   "retentionPotential": 55,
-   "commentPotential": 60,
-   "sharePotential": 60,
-   "visualPotential": 55,
-   "timingAdvantage": 85
-  },
-  "score_reasons": "Demand: 'apple age verification california' 5 <14 d, max 69; older videos 145k. Not an AI story (age signals), teen-focused (our audience 18+ only as account holders); law angle again.",
-  "sources": [
-   {
-    "url": "https://www.macrumors.com/2026/12/23/apple-account-rules-california/",
-    "outlet": "MacRumors",
-    "type": "news",
-    "reliability": "high",
-    "age_days": 9,
-    "note": ""
-   },
-   {
-    "url": "https://9to5mac.com/2026/12/23/apple-details-age-assurance-requirements-for-california-alabama-rollout-paused/",
-    "outlet": "9to5Mac",
-    "type": "news",
-    "reliability": "high",
-    "age_days": 9,
-    "note": ""
-   },
-   {
-    "url": "https://www.youtube.com/results?search_query=apple+age+verification+california",
-    "outlet": "YouTube search (comp.py)",
-    "type": "youtube_search",
-    "reliability": "high",
-    "age_days": 0,
-    "note": "5 <14d, max 69"
-   }
-  ],
-  "risks": {
-   "saturation": 20,
-   "declining_interest": 30,
-   "factual_uncertainty": 15,
-   "production_complexity": 40,
-   "asset_availability": 50,
-   "copyright": 5,
-   "misleading": 25,
-   "short_lifespan": 40,
-   "celebrity_dependence": 0
-  },
-  "psychology": {
-   "stop": 55,
-   "watch": 50,
-   "comment": 55,
-   "save": 40,
-   "share": 55
-  },
-  "visual_concept": "Phone age prompt",
-  "publishing_window": "today-3 days",
-  "production_complexity": 40,
-  "facts_verified_2plus": true,
-  "used_before": false,
-  "content_gap": "",
-  "unmet_demand_evidence": "",
-  "competitor_performance": "",
-  "status": "scored",
-  "missing": [],
-  "opportunity": 59.9,
-  "confidence": 70,
-  "max_risk": 50,
-  "eligible": true,
-  "rank": 4
- },
- {
-  "topic": "Gemini Live keeps working after you hang up (free, Android/iOS, 70+ languages): builds Sheets/Docs from camera or screen, asks before sending email",
-  "audience": "18-23",
-  "bucket": "validated",
-  "trend_direction": "launched 14-15 Dec",
-  "scores": {
-   "audienceDemand": 72,
-   "contentGap": 40,
-   "trendMomentum": 55,
-   "retentionPotential": 65,
-   "commentPotential": 55,
-   "sharePotential": 62,
-   "visualPotential": 72,
-   "timingAdvantage": 45
-  },
-  "score_reasons": "Demand: 'gemini live background tasks' 14 <14 d, 1 >100k, top 7.4M (1 mo). Gap: many tutorials already. Overlap: Gemini Agent tab 15 Dec. 17 d old.",
-  "sources": [
-   {
-    "url": "https://www.androidheadlines.com/2026/12/gemini-live-background-tasks-free-android-ios-update.html",
-    "outlet": "Android Headlines",
-    "type": "news",
-    "reliability": "high",
-    "age_days": 17,
-    "note": ""
-   },
-   {
-    "url": "https://ppc.land/gemini-live-keeps-working-after-users-hang-up-free-in-70-languages/",
-    "outlet": "PPC Land",
-    "type": "news",
-    "reliability": "medium",
-    "age_days": 17,
-    "note": ""
-   },
-   {
-    "url": "https://www.youtube.com/results?search_query=gemini+live+background+tasks",
-    "outlet": "YouTube search (comp.py)",
-    "type": "youtube_search",
-    "reliability": "high",
-    "age_days": 0,
-    "note": "14 <14d"
-   }
-  ],
-  "risks": {
-   "saturation": 60,
-   "declining_interest": 40,
-   "factual_uncertainty": 15,
-   "production_complexity": 45,
-   "asset_availability": 50,
-   "copyright": 5,
-   "misleading": 20,
-   "short_lifespan": 50,
-   "celebrity_dependence": 0
-  },
-  "psychology": {
-   "stop": 65,
-   "watch": 60,
-   "comment": 50,
-   "save": 60,
-   "share": 55
-  },
-  "visual_concept": "Phone + closet camera -> spreadsheet",
-  "publishing_window": "today-3 days",
-  "production_complexity": 45,
-  "facts_verified_2plus": true,
-  "used_before": false,
-  "content_gap": "",
-  "unmet_demand_evidence": "",
-  "competitor_performance": "",
-  "status": "scored",
-  "missing": [],
-  "opportunity": 58.6,
-  "confidence": 67,
-  "max_risk": 60,
-  "eligible": true,
-  "rank": 5
- },
- {
-  "topic": "Codex Cloud previews iPhone/iPad apps in the browser/on iPhone (Plus, Pro, Business); installing still needs a Mac with Xcode",
-  "audience": "18-23",
-  "bucket": "emerging",
-  "trend_direction": "29-31 Dec",
-  "scores": {
-   "audienceDemand": 55,
-   "contentGap": 45,
-   "trendMomentum": 70,
-   "retentionPotential": 58,
-   "commentPotential": 55,
-   "sharePotential": 50,
-   "visualPotential": 65,
-   "timingAdvantage": 65
-  },
-  "score_reasons": "Demand: 'codex iphone app' 9 <14 d, OpenAI 108k. Dev-leaning; Plus $20 required.",
-  "sources": [
-   {
-    "url": "https://www.positioniseverything.net/ai/news/",
-    "outlet": "Position Is Everything",
-    "type": "news",
-    "reliability": "medium",
-    "age_days": 3,
-    "note": ""
-   },
-   {
-    "url": "https://headlinesbriefing.substack.com/p/technology-thursday-december-31-2026",
-    "outlet": "Headlines Briefing",
-    "type": "news",
-    "reliability": "medium",
-    "age_days": 1,
-    "note": ""
-   },
-   {
-    "url": "https://www.youtube.com/results?search_query=codex+iphone+app",
-    "outlet": "YouTube search (comp.py)",
-    "type": "youtube_search",
-    "reliability": "high",
-    "age_days": 0,
-    "note": "9 <14d"
-   }
-  ],
-  "risks": {
-   "saturation": 50,
-   "declining_interest": 35,
-   "factual_uncertainty": 20,
-   "production_complexity": 45,
-   "asset_availability": 50,
-   "copyright": 5,
-   "misleading": 25,
-   "short_lifespan": 50,
-   "celebrity_dependence": 0
-  },
-  "psychology": {
-   "stop": 55,
-   "watch": 55,
-   "comment": 45,
-   "save": 55,
-   "share": 45
-  },
-  "visual_concept": "Phone + laptop",
-  "publishing_window": "today-3 days",
-  "production_complexity": 45,
-  "facts_verified_2plus": true,
-  "used_before": false,
-  "content_gap": "",
-  "unmet_demand_evidence": "",
-  "competitor_performance": "",
-  "status": "scored",
-  "missing": [],
-  "opportunity": 56.8,
-  "confidence": 74,
-  "max_risk": 50,
-  "eligible": true,
-  "rank": 6
- },
- {
-  "topic": "NYT: SpaceX/xAI engineers used Anthropic's Claude to train Grok for over a year; Anthropic cut access",
-  "audience": "18-23",
-  "bucket": "experimental",
-  "trend_direction": "30-31 Dec",
-  "scores": {
-   "audienceDemand": 55,
-   "contentGap": 45,
-   "trendMomentum": 75,
-   "retentionPotential": 55,
-   "commentPotential": 72,
-   "sharePotential": 55,
-   "visualPotential": 45,
-   "timingAdvantage": 70
-  },
-  "score_reasons": "Demand: 'grok trained on claude' 20 <14 d, max 32k. Single primary source (NYT), companies no comment. Drama, no change for users; celebrity dependent.",
-  "sources": [
-   {
-    "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
-    "outlet": "The Decoder",
-    "type": "news",
-    "reliability": "medium",
-    "age_days": 2,
-    "note": "NYT report"
-   },
-   {
-    "url": "https://dailyai.report/archive/2026-12-30",
-    "outlet": "Daily AI Report",
-    "type": "news",
-    "reliability": "medium",
-    "age_days": 2,
-    "note": "same"
-   },
-   {
-    "url": "https://www.youtube.com/results?search_query=grok+trained+on+claude",
-    "outlet": "YouTube search (comp.py)",
-    "type": "youtube_search",
-    "reliability": "high",
-    "age_days": 0,
-    "note": "20 <14d, max 32k"
-   }
-  ],
-  "risks": {
-   "saturation": 60,
-   "declining_interest": 40,
-   "factual_uncertainty": 55,
-   "production_complexity": 40,
-   "asset_availability": 50,
-   "copyright": 5,
-   "misleading": 45,
-   "short_lifespan": 70,
-   "celebrity_dependence": 70
-  },
-  "psychology": {
-   "stop": 65,
-   "watch": 55,
-   "comment": 70,
-   "save": 25,
-   "share": 45
-  },
-  "visual_concept": "Two chat bubbles",
-  "publishing_window": "today-3 days",
-  "production_complexity": 40,
-  "facts_verified_2plus": false,
-  "used_before": false,
-  "content_gap": "",
-  "unmet_demand_evidence": "",
-  "competitor_performance": "",
-  "status": "scored",
-  "missing": [],
-  "opportunity": 58.4,
-  "confidence": 64,
-  "max_risk": 70,
-  "eligible": true,
+  "eligible": false,
   "rank": 7
  },
  {
@@ -681,7 +721,7 @@
   "competitor_performance": "",
   "status": "scored",
   "missing": [],
-  "opportunity": 64.7,
+  "opportunity": 64.9,
   "confidence": 80,
   "max_risk": 90,
   "eligible": false,
@@ -757,7 +797,7 @@
   "competitor_performance": "",
   "status": "scored",
   "missing": [],
-  "opportunity": 63.5,
+  "opportunity": 63.9,
   "confidence": 77,
   "max_risk": 85,
   "eligible": false,
@@ -825,7 +865,7 @@
   "competitor_performance": "",
   "status": "scored",
   "missing": [],
-  "opportunity": 68.9,
+  "opportunity": 69.2,
   "confidence": 42,
   "max_risk": 75,
   "eligible": false,
@@ -908,6 +948,74 @@
   "rank": 11
  },
  {
+  "topic": "Spotify's 18 biggest AI artists lost ~66% of monthly listeners June-Dec (14.3M -> 4.9M)",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "30 Dec",
+  "scores": {
+   "audienceDemand": 60,
+   "contentGap": 55,
+   "trendMomentum": 55,
+   "retentionPotential": 62,
+   "commentPotential": 65,
+   "sharePotential": 60,
+   "visualPotential": 60,
+   "timingAdvantage": 55
+  },
+  "score_reasons": "Demand: 'spotify ai artists' median 100k but 0 <14 d. Overlaps AI-music-filter video 30 Dec (slot 2). 1 source found (Daily AI Report).",
+  "sources": [
+   {
+    "url": "https://dailyai.report/archive/2026-12-30",
+    "outlet": "Daily AI Report",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 2,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=spotify+ai+artists",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "0 <14d"
+   }
+  ],
+  "risks": {
+   "saturation": 30,
+   "declining_interest": 35,
+   "factual_uncertainty": 50,
+   "production_complexity": 40,
+   "asset_availability": 50,
+   "copyright": 10,
+   "misleading": 35,
+   "short_lifespan": 50,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": 60,
+   "watch": 55,
+   "comment": 60,
+   "save": 40,
+   "share": 55
+  },
+  "visual_concept": "Vinyl + phone",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": true,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": "",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 58.9,
+  "confidence": 47,
+  "max_risk": 50,
+  "eligible": false,
+  "rank": 12
+ },
+ {
   "topic": "Google removes Pixel Camera Coach (Pixel 10/11) on 31 Jan 2027 - second AI feature pulled after Daily Hub",
   "audience": "18-23",
   "bucket": "emerging",
@@ -977,76 +1085,8 @@
   "competitor_performance": "",
   "status": "scored",
   "missing": [],
-  "opportunity": 50.6,
+  "opportunity": 50.4,
   "confidence": 80,
-  "max_risk": 50,
-  "eligible": false,
-  "rank": 12
- },
- {
-  "topic": "Spotify's 18 biggest AI artists lost ~66% of monthly listeners June-Dec (14.3M -> 4.9M)",
-  "audience": "18-23",
-  "bucket": "emerging",
-  "trend_direction": "30 Dec",
-  "scores": {
-   "audienceDemand": 60,
-   "contentGap": 55,
-   "trendMomentum": 55,
-   "retentionPotential": 62,
-   "commentPotential": 65,
-   "sharePotential": 60,
-   "visualPotential": 60,
-   "timingAdvantage": 55
-  },
-  "score_reasons": "Demand: 'spotify ai artists' median 100k but 0 <14 d. Overlaps AI-music-filter video 30 Dec (slot 2). 1 source found (Daily AI Report).",
-  "sources": [
-   {
-    "url": "https://dailyai.report/archive/2026-12-30",
-    "outlet": "Daily AI Report",
-    "type": "news",
-    "reliability": "medium",
-    "age_days": 2,
-    "note": ""
-   },
-   {
-    "url": "https://www.youtube.com/results?search_query=spotify+ai+artists",
-    "outlet": "YouTube search (comp.py)",
-    "type": "youtube_search",
-    "reliability": "high",
-    "age_days": 0,
-    "note": "0 <14d"
-   }
-  ],
-  "risks": {
-   "saturation": 30,
-   "declining_interest": 35,
-   "factual_uncertainty": 50,
-   "production_complexity": 40,
-   "asset_availability": 50,
-   "copyright": 10,
-   "misleading": 35,
-   "short_lifespan": 50,
-   "celebrity_dependence": 0
-  },
-  "psychology": {
-   "stop": 60,
-   "watch": 55,
-   "comment": 60,
-   "save": 40,
-   "share": 55
-  },
-  "visual_concept": "Vinyl + phone",
-  "publishing_window": "today-3 days",
-  "production_complexity": 40,
-  "facts_verified_2plus": false,
-  "used_before": true,
-  "content_gap": "",
-  "unmet_demand_evidence": "",
-  "competitor_performance": "",
-  "status": "scored",
-  "missing": [],
-  "opportunity": 58.8,
-  "confidence": 47,
   "max_risk": 50,
   "eligible": false,
   "rank": 13
@@ -1113,7 +1153,7 @@
   "competitor_performance": "",
   "status": "scored",
   "missing": [],
-  "opportunity": 56.7,
+  "opportunity": 56.9,
   "confidence": 42,
   "max_risk": 80,
   "eligible": false,
@@ -1181,7 +1221,7 @@
   "competitor_performance": "",
   "status": "scored",
   "missing": [],
-  "opportunity": 55.2,
+  "opportunity": 55.4,
   "confidence": 47,
   "max_risk": 90,
   "eligible": false,
@@ -1333,7 +1373,7 @@
   "competitor_performance": "",
   "status": "scored",
   "missing": [],
-  "opportunity": 51.0,
+  "opportunity": 50.9,
   "confidence": 57,
   "max_risk": 80,
   "eligible": false,
@@ -1409,7 +1449,7 @@
   "competitor_performance": "",
   "status": "scored",
   "missing": [],
-  "opportunity": 47.4,
+  "opportunity": 47.3,
   "confidence": 70,
   "max_risk": 50,
   "eligible": false,
@@ -1477,7 +1517,7 @@
   "competitor_performance": "",
   "status": "scored",
   "missing": [],
-  "opportunity": 51.1,
+  "opportunity": 51.0,
   "confidence": 42,
   "max_risk": 55,
   "eligible": false,
