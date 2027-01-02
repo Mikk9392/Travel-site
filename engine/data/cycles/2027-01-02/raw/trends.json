@@ -1,0 +1,58 @@
+{
+ "source": "google_trends_rss",
+ "geo": "US",
+ "fetched_at": "2027-01-02T01:26:05+00:00",
+ "reliability": "high for relative daily interest; general audience, not niche",
+ "items": [
+  {
+   "query": "the rookie season 9",
+   "traffic": "2000+",
+   "date": "Fri, 1 Jan 2027 17:10:00 -0800"
+  },
+  {
+   "query": "prisoners",
+   "traffic": "5000+",
+   "date": "Fri, 1 Jan 2027 17:10:00 -0800"
+  },
+  {
+   "query": "digger streaming",
+   "traffic": "200+",
+   "date": "Fri, 1 Jan 2027 17:10:00 -0800"
+  },
+  {
+   "query": "denzel washington movies",
+   "traffic": "1000+",
+   "date": "Fri, 1 Jan 2027 17:10:00 -0800"
+  },
+  {
+   "query": "amber alert",
+   "traffic": "500+",
+   "date": "Fri, 1 Jan 2027 17:00:00 -0800"
+  },
+  {
+   "query": "rj barrett",
+   "traffic": "2000+",
+   "date": "Fri, 1 Jan 2027 17:00:00 -0800"
+  },
+  {
+   "query": "brentson buckner",
+   "traffic": "500+",
+   "date": "Fri, 1 Jan 2027 17:00:00 -0800"
+  },
+  {
+   "query": "ro khanna",
+   "traffic": "500+",
+   "date": "Fri, 1 Jan 2027 17:00:00 -0800"
+  },
+  {
+   "query": "jalen duren",
+   "traffic": "500+",
+   "date": "Fri, 1 Jan 2027 17:00:00 -0800"
+  },
+  {
+   "query": "stick",
+   "traffic": "2000+",
+   "date": "Fri, 1 Jan 2027 16:50:00 -0800"
+  }
+ ]
+}

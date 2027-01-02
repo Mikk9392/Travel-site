@@ -1,0 +1,209 @@
+{
+ "source": "youtube_search",
+ "query": "new york age verification social media",
+ "url": "https://www.youtube.com/results?search_query=new%20york%20age%20verification%20social%20media",
+ "fetched_at": "2027-01-02T01:26:55+00:00",
+ "reliability": "high (platform data, public counts)",
+ "results": [
+  {
+   "title": "New York law limits teens' personalized social media feeds",
+   "channel": "Eyewitness News ABC7NY",
+   "views": 2035,
+   "published": "3d ago",
+   "age_days": 3,
+   "length": "0:30",
+   "id": "HOvAzKCBtX8",
+   "views_per_day": 678
+  },
+  {
+   "title": "Midday News: AG James Proposes Age Verification for Social Media, MTA Expands Bus Lane Camera Enf...",
+   "channel": "WNYC",
+   "views": 59,
+   "published": "1y ago",
+   "age_days": 365,
+   "length": "7:53",
+   "id": "5q4x__C86MM",
+   "views_per_day": 0
+  },
+  {
+   "title": "Expert: Utah's social media ID verification bill could lead to nationwide privacy issues",
+   "channel": "ABC7 News Bay Area",
+   "views": 1389,
+   "published": "3y ago",
+   "age_days": 1095,
+   "length": "2:06",
+   "id": "yDrwYN2tTfc",
+   "views_per_day": 1
+  },
+  {
+   "title": "Why The Internet REALLY Wants Your ID... (and why now?)",
+   "channel": "Micro",
+   "views": 317597,
+   "published": "1y ago",
+   "age_days": 365,
+   "length": "9:28",
+   "id": "tAd-OOrdyMw",
+   "views_per_day": 870
+  },
+  {
+   "title": "New York Just Changed the Rules for Social Media",
+   "channel": "New York NOW",
+   "views": 87,
+   "published": "5mo ago",
+   "age_days": 152.0,
+   "length": "26:47",
+   "id": "Xkw1CrGWF7s",
+   "views_per_day": 1
+  },
+  {
+   "title": "EU Launches Social Media Age Verification App",
+   "channel": "NTD",
+   "views": 620,
+   "published": "8mo ago",
+   "age_days": 243.2,
+   "length": "0:59",
+   "id": "kX0UMdpCUDg",
+   "views_per_day": 3
+  },
+  {
+   "title": "Age Verification Just Won.",
+   "channel": "Deep Humor",
+   "views": 114033,
+   "published": "1y ago",
+   "age_days": 365,
+   "length": "8:55",
+   "id": "NLy_0g3X1vk",
+   "views_per_day": 312
+  },
+  {
+   "title": "Judge Strikes Down Social Media Age Verification Law",
+   "channel": "WFMJ",
+   "views": 355,
+   "published": "1y ago",
+   "age_days": 365,
+   "length": "4:07",
+   "id": "vSVcKW7Ogy8",
+   "views_per_day": 1
+  },
+  {
+   "title": "The Death of the Free Internet | ID Verification & VPN Threats in New York (NYCOSA)",
+   "channel": "GNCA - GamersNexus Consumer Advocacy",
+   "views": 165357,
+   "published": "7mo ago",
+   "age_days": 212.8,
+   "length": "37:04",
+   "id": "7DibdcQTZTk",
+   "views_per_day": 777
+  },
+  {
+   "title": "Social media platforms to step up age check scrutiny",
+   "channel": null,
+   "views": 61,
+   "published": null,
+   "age_days": null,
+   "length": "short",
+   "id": "B3Iad0_buow",
+   "views_per_day": null
+  },
+  {
+   "title": "New York + Utah Just Escalated Age Verification",
+   "channel": null,
+   "views": 591,
+   "published": null,
+   "age_days": null,
+   "length": "short",
+   "id": "jPSdpMCC3_Q",
+   "views_per_day": null
+  },
+  {
+   "title": "New York Now Requires Age Verification for Algorithm Feeds on Instagram & TikTok #Shorts",
+   "channel": null,
+   "views": 112,
+   "published": null,
+   "age_days": null,
+   "length": "short",
+   "id": "8pPlBSAFzUA",
+   "views_per_day": null
+  },
+  {
+   "title": "California Just Froze Under-16 Social Media Feeds (AB 1709 & AB 56)",
+   "channel": null,
+   "views": 13,
+   "published": null,
+   "age_days": null,
+   "length": "short",
+   "id": "895056gJg5c",
+   "views_per_day": null
+  },
+  {
+   "title": "New York introduces Safe For Kids Act for social media",
+   "channel": null,
+   "views": 61,
+   "published": null,
+   "age_days": null,
+   "length": "short",
+   "id": "F2CD4MmXBuE",
+   "views_per_day": null
+  },
+  {
+   "title": "Age Verification vs. Age Assurance for MA Social Media Legislation",
+   "channel": null,
+   "views": 296,
+   "published": null,
+   "age_days": null,
+   "length": "short",
+   "id": "2d0nd9fum4k",
+   "views_per_day": null
+  },
+  {
+   "title": "Should You Need ID to Use Social Media? Derek vs Matt on Age Verification | In My DMs",
+   "channel": null,
+   "views": 10,
+   "published": null,
+   "age_days": null,
+   "length": "short",
+   "id": "f5GpLi0ddOs",
+   "views_per_day": null
+  },
+  {
+   "title": "New York Targets Algorithmic Feeds With Age Checks #Shorts",
+   "channel": null,
+   "views": null,
+   "published": null,
+   "age_days": null,
+   "length": "short",
+   "id": "rkZR2I8Q_2I",
+   "views_per_day": null
+  },
+  {
+   "title": "Avoid $5,000 penalties under New York\u2019s SAFE for Kids Act with OCR Studio",
+   "channel": null,
+   "views": 69,
+   "published": null,
+   "age_days": null,
+   "length": "short",
+   "id": "MRxWcEaUZV0",
+   "views_per_day": null
+  },
+  {
+   "title": "Does Age Verification On Social Media Put Children\u2019s Privacy At Risk?",
+   "channel": null,
+   "views": 837,
+   "published": null,
+   "age_days": null,
+   "length": "short",
+   "id": "-iYBr2QqLs4",
+   "views_per_day": null
+  },
+  {
+   "title": "Fake Age on Instagram? Kids Get Banned #Shorts",
+   "channel": null,
+   "views": 4,
+   "published": null,
+   "age_days": null,
+   "length": "short",
+   "id": "sPMqGoP2pP0",
+   "views_per_day": null
+  }
+ ]
+}

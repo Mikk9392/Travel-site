@@ -1,0 +1,1530 @@
+[
+ {
+  "topic": "Roblox Build: one sentence -> a whole game (AI agents make world, scripts, music; US since 8 Dec, 9+ with age check, global 2027). 1.3M players already published 300k+ games. Build games first reach only age-checked 16+ players. Cashing out (DevEx) needs 13+ and 30,000 earned Robux (~$114 at $0.0038). Twist: everyone got the same tool - 300k games compete",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "'make a roblox game with AI' wave: 3 videos >100k in 14 d, Claude-Roblox streams 404k in 2 d",
+  "scores": {
+   "audienceDemand": 92,
+   "contentGap": 78,
+   "trendMomentum": 80,
+   "retentionPotential": 80,
+   "commentPotential": 84,
+   "sharePotential": 78,
+   "visualPotential": 82,
+   "timingAdvantage": 60
+  },
+  "score_reasons": "Demand: comp 'roblox build' 6 <14 d, 3 >100k (steak 'Making a ROBLOX GAME with CLAUDE' 404k in 2 d, 'I Used Claude AI To Make HACKS' 357k in 2 d), 'I Build Roblox Games With Claude. They Made $15,000' 135k in 8 d, 'AI Built My Roblox Game in 2 Hours - It Made $1,000 in 7 Days' 1.91M in 3 w; 'make roblox game with ai' median 217k; autocomplete 'claude ai' -> 'claude ai roblox', 'claude ai roblox game', 'claude ai roblox studio', 'roblox ai' -> 'roblox ai game maker', 'roblox ai slop'. Gap: all hits are money-claim/hype or tutorials; none says who can use Build, who can play the games or what it takes to get paid (no short on DevEx minimum). Momentum: rising (xQc Claude-Roblox stream coverage, 2-day-old hits). Retention: money question held to point 3. Comments: 'would you try it?' Share: send to the friend who wants a side hustle. Visual: phone Build tab -> a tiny game world assembling on the desk; Robux coins stack to 30,000. Timing: launch 25 d old, not date-bound.",
+  "sources": [
+   {
+    "url": "https://beebom.com/roblox-build-ai-tool-launches-in-the-us/",
+    "outlet": "Beebom",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 24,
+    "note": "US 8 Dec, 9+ age-verified, 1.3M players 300k games, 16+ first, global 2027"
+   },
+   {
+    "url": "https://www.dexerto.com/roblox/roblox-faces-backlash-over-ai-tool-that-lets-players-create-games-with-text-prompts-3435204/",
+    "outlet": "Dexerto",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 24,
+    "note": "US rollout 8 Dec, agents, 1.3M/300k, 16+, 'Roblox Slop' backlash"
+   },
+   {
+    "url": "https://startupfortune.com/roblox-opens-its-build-ai-game-maker-to-us-kids-as-young-as-9/",
+    "outlet": "Startup Fortune",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 24,
+    "note": "9+, 5 alpha markets, 1.3M/300k, 16+ default, free start + Robux top-ups, game passes need approval"
+   },
+   {
+    "url": "https://i10x.ai/news/roblox-build-ai-game-maker-us-rollout-age-rules-robux-cost",
+    "outlet": "i10x",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 25,
+    "note": "free to start, weekly allowance, Robux for more, paid items need approval, 16+"
+   },
+   {
+    "url": "https://en.help.roblox.com/hc/en-us/articles/13061189551124-Developer-Exchange-Help-and-Information-Page",
+    "outlet": "Roblox Help (official)",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 3,
+    "note": "DevEx 13+, $0.0038 per Robux, US 18+ rate $0.0054"
+   },
+   {
+    "url": "https://lootbusters.me/blog/roblox-devex-rate",
+    "outlet": "LootBusters",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 46,
+    "note": "$0.0038, 30,000 minimum = $114, 13+"
+   },
+   {
+    "url": "https://www.robuxy.app/blog/roblox-devex-rates-creator-economy-guide",
+    "outlet": "Robuxy",
+    "type": "news",
+    "reliability": "low",
+    "age_days": 30,
+    "note": "30,000 Robux minimum, $0.0038"
+   },
+   {
+    "url": "https://www.dexerto.com/twitch/xqc-is-building-a-roblox-game-with-claude-and-his-ai-workers-already-took-a-break-to-play-it-3436077/",
+    "outlet": "Dexerto",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 3,
+    "note": "xQc building a Roblox game with Claude"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=roblox+build",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "6 <14d, 3 >100k, median 92k"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=make+roblox+game+with+ai",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "8 <14d, 4 >100k, median 217k"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=roblox+ai+game+maker",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "3 <14d"
+   },
+   {
+    "url": "suggestqueries.google.com (ds=yt) seed=claude ai",
+    "outlet": "YouTube autocomplete",
+    "type": "youtube_autocomplete",
+    "reliability": "medium",
+    "age_days": 0,
+    "note": "claude ai roblox / roblox game / roblox studio"
+   }
+  ],
+  "risks": {
+   "saturation": 40,
+   "declining_interest": 25,
+   "factual_uncertainty": 15,
+   "production_complexity": 50,
+   "asset_availability": 45,
+   "copyright": 5,
+   "misleading": 20,
+   "short_lifespan": 30,
+   "celebrity_dependence": 20
+  },
+  "psychology": {
+   "stop": 88,
+   "watch": 80,
+   "comment": 84,
+   "save": 70,
+   "share": 82
+  },
+  "visual_concept": "Phone on a walnut stand showing a Build-like tab; a small voxel game world builds itself on the desk (blocks fly in); Robux-like gold coins stack toward 30,000; an age gate '16+' plaque",
+  "publishing_window": "today-3 days",
+  "production_complexity": 50,
+  "facts_verified_2plus": true,
+  "used_before": false,
+  "content_gap": "Hype videos claim $1,000-$15,000; no short explains who can use Build, who sees the games, or the 30,000-Robux cash-out minimum",
+  "unmet_demand_evidence": "Claude-Roblox 404k/357k in 2 d; $1,000 video 1.91M; autocomplete claude ai roblox",
+  "competitor_performance": "hype + tutorials, no explainer",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 81.4,
+  "confidence": 95,
+  "max_risk": 50,
+  "eligible": true,
+  "rank": 1
+ },
+ {
+  "topic": "ChatGPT desktop app uploaded uncommitted code + untracked files (even .env) to an OpenAI analytics endpoint after any prompt in a Git folder, with analytics and training off, since a June update; found by Mooth 31 Dec, OpenAI (Sottiaux) confirmed, disabled, deleting data; Free/Plus/Pro affected",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "31 Dec - 1 Jan",
+  "scores": {
+   "audienceDemand": 50,
+   "contentGap": 70,
+   "trendMomentum": 88,
+   "retentionPotential": 70,
+   "commentPotential": 70,
+   "sharePotential": 72,
+   "visualPotential": 60,
+   "timingAdvantage": 85
+  },
+  "score_reasons": "Demand: 'chatgpt sent code to openai' 4 <14 d, max 4.5k (8 h); 'chatgpt desktop privacy' max 2.1k. Gap: only small channels. Audience: mostly coders/CS students - narrower. Pattern overlap: Claude Desktop device check video 29 Dec (same 'desktop app quietly sent data' angle). Facts 2+: SiliconANGLE, iPhone in Canada, IBTimes SG.",
+  "sources": [
+   {
+    "url": "https://siliconangle.com/2026/12/31/chatgpt-desktop-bug-sent-users-code-to-openai-servers/",
+    "outlet": "SiliconANGLE",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 1,
+    "note": ""
+   },
+   {
+    "url": "https://iphoneincanada.ca/2027/01/01/chatgpts-mac-app-sent-users-code-to-openai-with-privacy-settings-off",
+    "outlet": "iPhone in Canada",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 1,
+    "note": ""
+   },
+   {
+    "url": "https://www.ibtimes.sg/just-typed-hi-2-seconds-later-chatgpt-secretly-sent-private-code-passwords-openai-despite-98319",
+    "outlet": "IBTimes SG",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 1,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=chatgpt+sent+code+to+openai",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "4 <14d, max 4.5k"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=chatgpt+desktop+bug+code",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "6 <14d, max 25"
+   }
+  ],
+  "risks": {
+   "saturation": 25,
+   "declining_interest": 25,
+   "factual_uncertainty": 20,
+   "production_complexity": 40,
+   "asset_availability": 40,
+   "copyright": 5,
+   "misleading": 35,
+   "short_lifespan": 55,
+   "celebrity_dependence": 10
+  },
+  "psychology": {
+   "stop": 80,
+   "watch": 70,
+   "comment": 72,
+   "save": 55,
+   "share": 65
+  },
+  "visual_concept": "Laptop with a code folder; paper files slide out into an envelope",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": true,
+  "used_before": false,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": "",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 69.2,
+  "confidence": 100,
+  "max_risk": 55,
+  "eligible": true,
+  "rank": 2
+ },
+ {
+  "topic": "New York SAFE for Kids Act from 25 Jan 2027 (+ California age signals from 1 Jan): to keep an algorithmic feed you must prove you're 18 (selfie/video age estimation, email/phone inference or ID; one non-ID option required); under-18 get following-only chronological feeds + no feed notifications 12-6 am; rules allow up to 15% of 17-year-olds misjudged",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "in force 25 Jan",
+  "scores": {
+   "audienceDemand": 62,
+   "contentGap": 75,
+   "trendMomentum": 65,
+   "retentionPotential": 72,
+   "commentPotential": 78,
+   "sharePotential": 72,
+   "visualPotential": 62,
+   "timingAdvantage": 80
+  },
+  "score_reasons": "Demand: 'age verification selfie social media' 'Age Verification is Making the Internet More Dangerous' 46k in 5 d; 'new york age verification social media' 1 <14 d (ABC7 2k). Gap: no youth-facing explainer. Overlap: law angle 31 Dec x2 + 1 Jan candidate; NY only. EFF claim 18-20 hit hardest: only Proton - dropped.",
+  "sources": [
+   {
+    "url": "https://proton.me/blog/california-new-york-online-age-check",
+    "outlet": "Proton",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 5,
+    "note": ""
+   },
+   {
+    "url": "https://www.zwillgen.com/privacy/new-yorks-final-rules-for-kids-set-a-new-benchmark-for-age-assurance/",
+    "outlet": "ZwillGen",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 150,
+    "note": ""
+   },
+   {
+    "url": "https://www.biometricupdate.com/202607/new-york-puts-accuracy-minimums-for-age-assurance-into-effect-with-safe-for-kids-act",
+    "outlet": "Biometric Update",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 157,
+    "note": ""
+   },
+   {
+    "url": "https://cybernews.com/news/new-york-algorithmic-feeds-age-verification/",
+    "outlet": "Cybernews",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 157,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=new+york+age+verification+social+media",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "1 <14d"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=age+verification+selfie+social+media",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "1 <14d 46k"
+   }
+  ],
+  "risks": {
+   "saturation": 30,
+   "declining_interest": 30,
+   "factual_uncertainty": 25,
+   "production_complexity": 45,
+   "asset_availability": 45,
+   "copyright": 5,
+   "misleading": 25,
+   "short_lifespan": 30,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": 74,
+   "watch": 66,
+   "comment": 78,
+   "save": 55,
+   "share": 70
+  },
+  "visual_concept": "Phone feed flips to chronological; selfie age-scan frame",
+  "publishing_window": "today-3 days",
+  "production_complexity": 45,
+  "facts_verified_2plus": true,
+  "used_before": false,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": "",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 69.7,
+  "confidence": 90,
+  "max_risk": 45,
+  "eligible": true,
+  "rank": 3
+ },
+ {
+  "topic": "AI smart glasses in exams: South Korea's Suneung - glasses checked, shirt buttons sealed with stickers, 111 device violations; HKUST test: AI-glasses answers scored 92.5% (top 5 of 100+); universities move to oral/in-person exams",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "Dec (Suneung mid-Nov)",
+  "scores": {
+   "audienceDemand": 70,
+   "contentGap": 72,
+   "trendMomentum": 45,
+   "retentionPotential": 80,
+   "commentPotential": 80,
+   "sharePotential": 78,
+   "visualPotential": 85,
+   "timingAdvantage": 55
+  },
+  "score_reasons": "Demand: 'smart glasses exam cheating' median 76k (no <14 d), BBC Learning English 134k in 1 mo. Gap: 0 videos in 14 d. Momentum low (Suneung 7 weeks ago). 111 violations only The Conversation; 92.5% only THE -> facts not 2+.",
+  "sources": [
+   {
+    "url": "https://www.educationnewscanada.com/article/education/level/university/1/1234243/ai-cheating-from-smart-glasses-to-wireless-earphones-forces-south-korea-to-redesign-national-exams.html",
+    "outlet": "The Conversation via ENC",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 16,
+    "note": ""
+   },
+   {
+    "url": "https://www.timeshighereducation.com/node/744796",
+    "outlet": "Times Higher Education",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 119,
+    "note": ""
+   },
+   {
+    "url": "https://digitaltrends.com/cool-tech/exam-halls-are-putting-stickers-on-shirt-buttons-because-ai-cheating-has-gone-global",
+    "outlet": "Digital Trends",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 45,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=smart+glasses+exam+cheating",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "0 <14d"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=ai+cheating+exam+glasses",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "0 <14d"
+   }
+  ],
+  "risks": {
+   "saturation": 30,
+   "declining_interest": 35,
+   "factual_uncertainty": 50,
+   "production_complexity": 45,
+   "asset_availability": 45,
+   "copyright": 5,
+   "misleading": 20,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": 86,
+   "watch": 76,
+   "comment": 80,
+   "save": 50,
+   "share": 72
+  },
+  "visual_concept": "Glasses on an exam sheet, sticker on a shirt button",
+  "publishing_window": "today-3 days",
+  "production_complexity": 45,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": "",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 69.5,
+  "confidence": 75,
+  "max_risk": 50,
+  "eligible": true,
+  "rank": 4
+ },
+ {
+  "topic": "Gemini Notebook turns uploaded notes into an interactive study website ('make me a site'), 18+, rolling out globally",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "Dec",
+  "scores": {
+   "audienceDemand": 68,
+   "contentGap": 45,
+   "trendMomentum": 60,
+   "retentionPotential": 62,
+   "commentPotential": 50,
+   "sharePotential": 60,
+   "visualPotential": 70,
+   "timingAdvantage": 55
+  },
+  "score_reasons": "Demand: 'gemini notebook website' median 32.6k, Julian Goldie 102k 2 w. Gap: covered by tutorials (6 <14 d). Facts: Digital Trends + Google blog (Notebook upgrade).",
+  "sources": [
+   {
+    "url": "https://digitaltrends.com/cool-tech/exam-halls-are-putting-stickers-on-shirt-buttons-because-ai-cheating-has-gone-global",
+    "outlet": "Digital Trends",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 45,
+    "note": ""
+   },
+   {
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+    "outlet": "Google blog",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 3,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=gemini+notebook+website",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "6 <14d, 1 >100k"
+   }
+  ],
+  "risks": {
+   "saturation": 55,
+   "declining_interest": 30,
+   "factual_uncertainty": 25,
+   "production_complexity": 40,
+   "asset_availability": 40,
+   "copyright": 5,
+   "misleading": 20,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": 66,
+   "watch": 60,
+   "comment": 50,
+   "save": 72,
+   "share": 55
+  },
+  "visual_concept": "Laptop notes -> site",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": true,
+  "used_before": false,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": "",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 58.8,
+  "confidence": 75,
+  "max_risk": 55,
+  "eligible": true,
+  "rank": 5
+ },
+ {
+  "topic": "California Digital Age Assurance Act live: new device setup asks your age; apps get one of 4 age ranges",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "1 Jan",
+  "scores": {
+   "audienceDemand": 50,
+   "contentGap": 70,
+   "trendMomentum": 60,
+   "retentionPotential": 55,
+   "commentPotential": 55,
+   "sharePotential": 55,
+   "visualPotential": 50,
+   "timingAdvantage": 70
+  },
+  "score_reasons": "Carried from 1 Jan (59.8/70); overlaps #3 age-check angle.",
+  "sources": [
+   {
+    "url": "https://proton.me/blog/california-new-york-online-age-check",
+    "outlet": "Proton",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 5,
+    "note": ""
+   },
+   {
+    "url": "https://securityboulevard.com/2026/12/app-store-age-laws-what-changes-on-january-1-2027/",
+    "outlet": "Security Boulevard",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 10,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=california+age+verification+apple",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "7 <14d max 73"
+   }
+  ],
+  "risks": {
+   "saturation": 30,
+   "declining_interest": 30,
+   "factual_uncertainty": 25,
+   "production_complexity": 40,
+   "asset_availability": 40,
+   "copyright": 5,
+   "misleading": 25,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": 55,
+   "watch": 55,
+   "comment": 55,
+   "save": 50,
+   "share": 50
+  },
+  "visual_concept": "Phone setup age wheel",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": true,
+  "used_before": false,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": "",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 57.8,
+  "confidence": 69,
+  "max_risk": 40,
+  "eligible": true,
+  "rank": 6
+ },
+ {
+  "topic": "What AI changes for you in 2027 (prediction list)",
+  "audience": "18-23",
+  "bucket": "experimental",
+  "trend_direction": "New Year",
+  "scores": {
+   "audienceDemand": 75,
+   "contentGap": 35,
+   "trendMomentum": 65,
+   "retentionPotential": 55,
+   "commentPotential": 65,
+   "sharePotential": 50,
+   "visualPotential": 50,
+   "timingAdvantage": 55
+  },
+  "score_reasons": "Demand: 'ai backlash 2027' 17 <14 d, 5 >100k (Glenn Beck 2.0M). Saturated, speculative, no 2-source facts.",
+  "sources": [
+   {
+    "url": "https://siliconangle.com/2027/01/01/2027-will-be-the-year-of-the-ai-backlash/",
+    "outlet": "SiliconANGLE",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 1,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=ai+backlash+2027",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "17 <14d, 5 >100k"
+   }
+  ],
+  "risks": {
+   "saturation": 80,
+   "declining_interest": 30,
+   "factual_uncertainty": 70,
+   "production_complexity": 45,
+   "asset_availability": 55,
+   "copyright": 5,
+   "misleading": 55,
+   "short_lifespan": 60,
+   "celebrity_dependence": 30
+  },
+  "psychology": {
+   "stop": 66,
+   "watch": 55,
+   "comment": 70,
+   "save": 45,
+   "share": 50
+  },
+  "visual_concept": "Calendar",
+  "publishing_window": "today-3 days",
+  "production_complexity": 45,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": "",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 57.7,
+  "confidence": 50,
+  "max_risk": 80,
+  "eligible": false,
+  "rank": 7
+ },
+ {
+  "topic": "Spotify AI remixes/covers add-on: FT reports Feb/Q1 launch for ~$4-5 extra on Premium; users hostile",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "FT report 2 Nov",
+  "scores": {
+   "audienceDemand": 65,
+   "contentGap": 55,
+   "trendMomentum": 40,
+   "retentionPotential": 62,
+   "commentPotential": 74,
+   "sharePotential": 62,
+   "visualPotential": 60,
+   "timingAdvantage": 45
+  },
+  "score_reasons": "Demand: 'spotify ai remix' LMGClips 63k (1 mo); autocomplete 'spotify ai remix'. Not official, 2 months old, single primary source (FT).",
+  "sources": [
+   {
+    "url": "https://techradar.com/audio/spotify/who-wants-this-spotifys-ai-powered-remix-and-covers-feature-is-tipped-for-a-february-launch-but-it-could-cost-you-usd5-extra-and-users-arent-happy",
+    "outlet": "TechRadar",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 61,
+    "note": "FT via Android Authority"
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=spotify+ai+remix",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "2 <14d"
+   }
+  ],
+  "risks": {
+   "saturation": 30,
+   "declining_interest": 40,
+   "factual_uncertainty": 60,
+   "production_complexity": 40,
+   "asset_availability": 45,
+   "copyright": 25,
+   "misleading": 40,
+   "short_lifespan": 40,
+   "celebrity_dependence": 20
+  },
+  "psychology": {
+   "stop": 72,
+   "watch": 62,
+   "comment": 76,
+   "save": 50,
+   "share": 66
+  },
+  "visual_concept": "Phone Spotify-like, remix dial",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": "",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 57.9,
+  "confidence": 45,
+  "max_risk": 60,
+  "eligible": false,
+  "rank": 8
+ },
+ {
+  "topic": "Claude holiday promo ends 3 Jan 4pm PT: paid usage counted half; free excluded",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "ends tomorrow",
+  "scores": {
+   "audienceDemand": 40,
+   "contentGap": 60,
+   "trendMomentum": 60,
+   "retentionPotential": 45,
+   "commentPotential": 40,
+   "sharePotential": 45,
+   "visualPotential": 45,
+   "timingAdvantage": 80
+  },
+  "score_reasons": "Demand: 'claude double usage' max 326. Paid users only; short-lived; Claude covered 29 Dec.",
+  "sources": [
+   {
+    "url": "https://lapaasvoice.com/anthropic-2x-claude-usage-as-promotion-till-jan-3/",
+    "outlet": "Lapaas Voice",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 10,
+    "note": ""
+   },
+   {
+    "url": "https://lumichats.com/blog/ai-price-changes-january-2027",
+    "outlet": "Lumichats",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 4,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=claude+double+usage",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "8 <14d, max 326"
+   }
+  ],
+  "risks": {
+   "saturation": 30,
+   "declining_interest": 30,
+   "factual_uncertainty": 20,
+   "production_complexity": 30,
+   "asset_availability": 40,
+   "copyright": 5,
+   "misleading": 20,
+   "short_lifespan": 80,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": 45,
+   "watch": 40,
+   "comment": 40,
+   "save": 55,
+   "share": 40
+  },
+  "visual_concept": "Laptop usage bar",
+  "publishing_window": "today-3 days",
+  "production_complexity": 30,
+  "facts_verified_2plus": true,
+  "used_before": false,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": "",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 50.3,
+  "confidence": 69,
+  "max_risk": 80,
+  "eligible": false,
+  "rank": 9
+ },
+ {
+  "topic": "NYT: xAI engineers used Claude to train Grok; Anthropic cut access",
+  "audience": "18-23",
+  "bucket": "experimental",
+  "trend_direction": "30-31 Dec",
+  "scores": {
+   "audienceDemand": 55,
+   "contentGap": 45,
+   "trendMomentum": 60,
+   "retentionPotential": 55,
+   "commentPotential": 70,
+   "sharePotential": 55,
+   "visualPotential": 45,
+   "timingAdvantage": 55
+  },
+  "score_reasons": "Carried from 1 Jan (58.5/64); drama, no change for users.",
+  "sources": [
+   {
+    "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+    "outlet": "The Decoder",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 3,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=grok+trained+on+claude",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "1 Jan raw"
+   }
+  ],
+  "risks": {
+   "saturation": 60,
+   "declining_interest": 45,
+   "factual_uncertainty": 55,
+   "production_complexity": 40,
+   "asset_availability": 50,
+   "copyright": 5,
+   "misleading": 45,
+   "short_lifespan": 70,
+   "celebrity_dependence": 70
+  },
+  "psychology": {
+   "stop": 65,
+   "watch": 55,
+   "comment": 70,
+   "save": 25,
+   "share": 45
+  },
+  "visual_concept": "Two chat bubbles",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": "",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 55.0,
+  "confidence": 47,
+  "max_risk": 70,
+  "eligible": false,
+  "rank": 10
+ },
+ {
+  "topic": "Spotify tests Actions (beta, Premium): edit an existing playlist with instructions, recurring ('add 5 tracks every Monday')",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "27 Dec",
+  "scores": {
+   "audienceDemand": 45,
+   "contentGap": 60,
+   "trendMomentum": 55,
+   "retentionPotential": 55,
+   "commentPotential": 50,
+   "sharePotential": 50,
+   "visualPotential": 60,
+   "timingAdvantage": 55
+  },
+  "score_reasons": "Demand: generic playlist results dominate; single source Foro3D + Reddit.",
+  "sources": [
+   {
+    "url": "https://foro3d.com/en/2026/diciembre/spotify-prueba-actions-para-gestionar-playlists-con-instrucciones-de-i.html",
+    "outlet": "Foro3D",
+    "type": "news",
+    "reliability": "low",
+    "age_days": 6,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=spotify+actions+playlist",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "no relevant"
+   }
+  ],
+  "risks": {
+   "saturation": 40,
+   "declining_interest": 40,
+   "factual_uncertainty": 60,
+   "production_complexity": 40,
+   "asset_availability": 40,
+   "copyright": 10,
+   "misleading": 30,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": 55,
+   "watch": 55,
+   "comment": 50,
+   "save": 65,
+   "share": 50
+  },
+  "visual_concept": "Phone playlist",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": "",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 53.1,
+  "confidence": 44,
+  "max_risk": 60,
+  "eligible": false,
+  "rank": 11
+ },
+ {
+  "topic": "ChatGPT app for Apple Watch: reply to dot messages + voice calls (Plus/Pro/Business)",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "17 Dec",
+  "scores": {
+   "audienceDemand": 60,
+   "contentGap": 30,
+   "trendMomentum": 55,
+   "retentionPotential": 50,
+   "commentPotential": 45,
+   "sharePotential": 45,
+   "visualPotential": 55,
+   "timingAdvantage": 45
+  },
+  "score_reasons": "Demand: 'chatgpt apple watch' 11 <14 d, 2 >100k (OpenAI 759k). Saturated; paid only; dots covered 6 Dec.",
+  "sources": [
+   {
+    "url": "https://releasebot.io/updates/openai/chatgpt",
+    "outlet": "Releasebot (OpenAI notes)",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 16,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=chatgpt+apple+watch",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "11 <14d, 2 >100k"
+   }
+  ],
+  "risks": {
+   "saturation": 75,
+   "declining_interest": 30,
+   "factual_uncertainty": 20,
+   "production_complexity": 40,
+   "asset_availability": 40,
+   "copyright": 5,
+   "misleading": 15,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": 55,
+   "watch": 50,
+   "comment": 40,
+   "save": 45,
+   "share": 45
+  },
+  "visual_concept": "Watch on desk",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": true,
+  "used_before": true,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": "",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 48.7,
+  "confidence": 52,
+  "max_risk": 75,
+  "eligible": false,
+  "rank": 12
+ },
+ {
+  "topic": "Gemini Live keeps working after you hang up (free, 70+ languages), builds Docs/Sheets",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "14-15 Dec",
+  "scores": {
+   "audienceDemand": 55,
+   "contentGap": 50,
+   "trendMomentum": 40,
+   "retentionPotential": 55,
+   "commentPotential": 45,
+   "sharePotential": 50,
+   "visualPotential": 55,
+   "timingAdvantage": 40
+  },
+  "score_reasons": "Carried from 1 Jan cycle (58.7/67); now 18 d old.",
+  "sources": [
+   {
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+    "outlet": "Google blog",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 3,
+    "note": "Gemini Live upgrade free 70+ languages"
+   },
+   {
+    "url": "https://www.androidcentral.com/apps-software/ai/gemini-agent-now-available",
+    "outlet": "Android Central",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 18,
+    "note": ""
+   }
+  ],
+  "risks": {
+   "saturation": 45,
+   "declining_interest": 40,
+   "factual_uncertainty": 25,
+   "production_complexity": 40,
+   "asset_availability": 45,
+   "copyright": 5,
+   "misleading": 25,
+   "short_lifespan": 45,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": 55,
+   "watch": 55,
+   "comment": 45,
+   "save": 55,
+   "share": 50
+  },
+  "visual_concept": "Phone with Live orb",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": true,
+  "used_before": false,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": "",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 49.5,
+  "confidence": 45,
+  "max_risk": 45,
+  "eligible": false,
+  "rank": 13
+ },
+ {
+  "topic": "Spotify's 18 biggest AI artists lost ~66% of monthly listeners June-Dec",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "Dec",
+  "scores": {
+   "audienceDemand": 60,
+   "contentGap": 55,
+   "trendMomentum": 40,
+   "retentionPotential": 55,
+   "commentPotential": 60,
+   "sharePotential": 55,
+   "visualPotential": 55,
+   "timingAdvantage": 40
+  },
+  "score_reasons": "Carried from 1 Jan cycle: single analysis, conf 47.",
+  "sources": [
+   {
+    "url": "https://www.youtube.com/results?search_query=spotify+ai+artists",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "1 <14d"
+   }
+  ],
+  "risks": {
+   "saturation": 40,
+   "declining_interest": 40,
+   "factual_uncertainty": 50,
+   "production_complexity": 40,
+   "asset_availability": 40,
+   "copyright": 20,
+   "misleading": 30,
+   "short_lifespan": 40,
+   "celebrity_dependence": 20
+  },
+  "psychology": {
+   "stop": 62,
+   "watch": 55,
+   "comment": 60,
+   "save": 45,
+   "share": 55
+  },
+  "visual_concept": "Vinyl + chart",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": "",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 53.2,
+  "confidence": 30,
+  "max_risk": 50,
+  "eligible": false,
+  "rank": 14
+ },
+ {
+  "topic": "New Year 2027 AI photo prompts (ChatGPT/Gemini '2026 vs 2027 future self')",
+  "audience": "18-23",
+  "bucket": "experimental",
+  "trend_direction": "New Year",
+  "scores": {
+   "audienceDemand": 60,
+   "contentGap": 40,
+   "trendMomentum": 50,
+   "retentionPotential": 55,
+   "commentPotential": 45,
+   "sharePotential": 60,
+   "visualPotential": 60,
+   "timingAdvantage": 60
+  },
+  "score_reasons": "Carried from 1 Jan (55.4/47): no news source; trend peaks 31 Dec-1 Jan.",
+  "sources": [
+   {
+    "url": "https://www.youtube.com/results?search_query=chatgpt+new+year+photo+editing",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "1 Jan raw"
+   }
+  ],
+  "risks": {
+   "saturation": 60,
+   "declining_interest": 55,
+   "factual_uncertainty": 30,
+   "production_complexity": 40,
+   "asset_availability": 45,
+   "copyright": 20,
+   "misleading": 20,
+   "short_lifespan": 80,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": 60,
+   "watch": 55,
+   "comment": 45,
+   "save": 70,
+   "share": 60
+  },
+  "visual_concept": "Phone photo",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": "",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 52.8,
+  "confidence": 30,
+  "max_risk": 80,
+  "eligible": false,
+  "rank": 15
+ },
+ {
+  "topic": "TikTok AI content slider: see less AI in For You (Settings > Content Preferences > Manage Topics)",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "Nov 2025",
+  "scores": {
+   "audienceDemand": 60,
+   "contentGap": 55,
+   "trendMomentum": 20,
+   "retentionPotential": 55,
+   "commentPotential": 55,
+   "sharePotential": 60,
+   "visualPotential": 55,
+   "timingAdvantage": 25
+  },
+  "score_reasons": "Demand: 'tiktok ai content setting' max 11k <14 d. Old (Nov 2025); single current source.",
+  "sources": [
+   {
+    "url": "https://www.techbuzz.ai/articles/tiktok-introduces-ai-content-control-features-for-users",
+    "outlet": "TechBuzz",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 409,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=tiktok+ai+content+setting",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "2 <14d"
+   }
+  ],
+  "risks": {
+   "saturation": 40,
+   "declining_interest": 50,
+   "factual_uncertainty": 20,
+   "production_complexity": 35,
+   "asset_availability": 40,
+   "copyright": 5,
+   "misleading": 25,
+   "short_lifespan": 30,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": 60,
+   "watch": 55,
+   "comment": 55,
+   "save": 70,
+   "share": 62
+  },
+  "visual_concept": "Phone slider",
+  "publishing_window": "today-3 days",
+  "production_complexity": 35,
+  "facts_verified_2plus": false,
+  "used_before": true,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": "",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 49.1,
+  "confidence": 42,
+  "max_risk": 50,
+  "eligible": false,
+  "rank": 16
+ },
+ {
+  "topic": "YouTube Custom Feeds: describe a 'vibe' and an AI builds a home feed",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "announced Sep",
+  "scores": {
+   "audienceDemand": 55,
+   "contentGap": 55,
+   "trendMomentum": 25,
+   "retentionPotential": 55,
+   "commentPotential": 50,
+   "sharePotential": 55,
+   "visualPotential": 55,
+   "timingAdvantage": 30
+  },
+  "score_reasons": "Demand: 'youtube custom feed ai' max 488 <14 d. Old (Sep), rollout unclear, single source.",
+  "sources": [
+   {
+    "url": "https://gizmodo.com/youtube-will-now-let-you-customize-your-algorithm-using-ai-2000816161",
+    "outlet": "Gizmodo",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 101,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=youtube+custom+feed+ai",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "2 <14d"
+   }
+  ],
+  "risks": {
+   "saturation": 35,
+   "declining_interest": 45,
+   "factual_uncertainty": 50,
+   "production_complexity": 40,
+   "asset_availability": 40,
+   "copyright": 5,
+   "misleading": 25,
+   "short_lifespan": 40,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": 58,
+   "watch": 55,
+   "comment": 50,
+   "save": 55,
+   "share": 55
+  },
+  "visual_concept": "Phone feed",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": "",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 48.2,
+  "confidence": 45,
+  "max_risk": 50,
+  "eligible": false,
+  "rank": 17
+ },
+ {
+  "topic": "Codex Cloud previews iPhone/iPad apps in the browser (Plus/Pro/Business)",
+  "audience": "18-23",
+  "bucket": "emerging",
+  "trend_direction": "29-31 Dec",
+  "scores": {
+   "audienceDemand": 45,
+   "contentGap": 60,
+   "trendMomentum": 55,
+   "retentionPotential": 50,
+   "commentPotential": 40,
+   "sharePotential": 45,
+   "visualPotential": 50,
+   "timingAdvantage": 55
+  },
+  "score_reasons": "Carried from 1 Jan (56.9/74); developer audience.",
+  "sources": [
+   {
+    "url": "https://www.youtube.com/results?search_query=codex+iphone+app",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "from 1 Jan raw"
+   }
+  ],
+  "risks": {
+   "saturation": 30,
+   "declining_interest": 30,
+   "factual_uncertainty": 25,
+   "production_complexity": 40,
+   "asset_availability": 45,
+   "copyright": 5,
+   "misleading": 20,
+   "short_lifespan": 45,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": 50,
+   "watch": 50,
+   "comment": 40,
+   "save": 55,
+   "share": 45
+  },
+  "visual_concept": "Laptop + phone preview",
+  "publishing_window": "today-3 days",
+  "production_complexity": 40,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": "",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 50.3,
+  "confidence": 30,
+  "max_risk": 45,
+  "eligible": false,
+  "rank": 18
+ },
+ {
+  "topic": "ChatGPT Classic desktop app retires 30 Jan 2027: switch to the current app, chats carry over",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "in-app notice Nov",
+  "scores": {
+   "audienceDemand": 35,
+   "contentGap": 55,
+   "trendMomentum": 40,
+   "retentionPotential": 40,
+   "commentPotential": 30,
+   "sharePotential": 35,
+   "visualPotential": 45,
+   "timingAdvantage": 65
+  },
+  "score_reasons": "Demand: 'chatgpt classic app' 3 <14 d, max 54. Utility notice, low curiosity; announced Nov.",
+  "sources": [
+   {
+    "url": "https://www.online-tech-tips.com/openai-retiring-chatgpt-classic-app-chat-work-merge/",
+    "outlet": "Online Tech Tips",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 59,
+    "note": ""
+   },
+   {
+    "url": "https://mezha.ua/en/news/openai-to-retire-chatgpt-classic-316814/",
+    "outlet": "Mezha",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 50,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=chatgpt+classic+app",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "3 <14d"
+   }
+  ],
+  "risks": {
+   "saturation": 30,
+   "declining_interest": 30,
+   "factual_uncertainty": 20,
+   "production_complexity": 30,
+   "asset_availability": 30,
+   "copyright": 5,
+   "misleading": 15,
+   "short_lifespan": 60,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": 40,
+   "watch": 40,
+   "comment": 30,
+   "save": 60,
+   "share": 35
+  },
+  "visual_concept": "Laptop app icon swap",
+  "publishing_window": "today-3 days",
+  "production_complexity": 30,
+  "facts_verified_2plus": true,
+  "used_before": false,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": "",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 41.6,
+  "confidence": 64,
+  "max_risk": 60,
+  "eligible": false,
+  "rank": 19
+ },
+ {
+  "topic": "ChatGPT Read Aloud legacy voices retire 5 Jan 2027; new voices forced",
+  "audience": "18-23",
+  "bucket": "validated",
+  "trend_direction": "15 Dec",
+  "scores": {
+   "audienceDemand": 35,
+   "contentGap": 50,
+   "trendMomentum": 40,
+   "retentionPotential": 40,
+   "commentPotential": 45,
+   "sharePotential": 35,
+   "visualPotential": 35,
+   "timingAdvantage": 60
+  },
+  "score_reasons": "Demand: 'chatgpt read aloud voice' 8 <14 d, max 119. Low stakes; single source.",
+  "sources": [
+   {
+    "url": "https://releasebot.io/updates/openai/chatgpt",
+    "outlet": "Releasebot",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 18,
+    "note": ""
+   },
+   {
+    "url": "https://www.youtube.com/results?search_query=chatgpt+read+aloud+voice",
+    "outlet": "YouTube search (comp.py)",
+    "type": "youtube_search",
+    "reliability": "high",
+    "age_days": 0,
+    "note": "8 <14d max 119"
+   }
+  ],
+  "risks": {
+   "saturation": 40,
+   "declining_interest": 30,
+   "factual_uncertainty": 40,
+   "production_complexity": 30,
+   "asset_availability": 40,
+   "copyright": 5,
+   "misleading": 20,
+   "short_lifespan": 60,
+   "celebrity_dependence": 0
+  },
+  "psychology": {
+   "stop": 40,
+   "watch": 40,
+   "comment": 45,
+   "save": 40,
+   "share": 35
+  },
+  "visual_concept": "Phone speaker",
+  "publishing_window": "today-3 days",
+  "production_complexity": 30,
+  "facts_verified_2plus": false,
+  "used_before": false,
+  "content_gap": "",
+  "unmet_demand_evidence": "",
+  "competitor_performance": "",
+  "status": "scored",
+  "missing": [],
+  "opportunity": 41.4,
+  "confidence": 42,
+  "max_risk": 60,
+  "eligible": false,
+  "rank": 20
+ }
+]
