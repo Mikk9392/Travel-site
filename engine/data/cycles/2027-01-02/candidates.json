@@ -135,7 +135,7 @@
   "publishing_window": "today-3 days",
   "production_complexity": 50,
   "facts_verified_2plus": true,
-  "used_before": false,
+  "used_before": true,
   "content_gap": "Hype videos claim $1,000-$15,000; no short explains who can use Build, who sees the games, or the 30,000-Robux cash-out minimum",
   "unmet_demand_evidence": "Claude-Roblox 404k/357k in 2 d; $1,000 video 1.91M; autocomplete claude ai roblox",
   "competitor_performance": "hype + tutorials, no explainer"
@@ -319,45 +319,69 @@
   "competitor_performance": ""
  },
  {
-  "topic": "AI smart glasses in exams: South Korea's Suneung - glasses checked, shirt buttons sealed with stickers, 111 device violations; HKUST test: AI-glasses answers scored 92.5% (top 5 of 100+); universities move to oral/in-person exams",
+  "topic": "AI smart glasses vs exams: HKUST test - AI glasses + ChatGPT scored 92.5 on a university final in ~30 min (top 5 of 100+); South Korea's Suneung: wearing smart glasses even unused voids the test + bans you from next year's exam, proctors can check any glasses; normal-glasses wearers switched frames/contacts; twist: battery 100->58% in 30 min, team says glasses not ready yet",
   "audience": "18-23",
   "bucket": "emerging",
   "trend_direction": "Dec (Suneung mid-Nov)",
   "scores": {
-   "audienceDemand": 70,
-   "contentGap": 72,
-   "trendMomentum": 45,
+   "audienceDemand": 74,
+   "contentGap": 80,
+   "trendMomentum": 42,
    "retentionPotential": 80,
    "commentPotential": 80,
    "sharePotential": 78,
-   "visualPotential": 85,
-   "timingAdvantage": 55
+   "visualPotential": 88,
+   "timingAdvantage": 60
   },
-  "score_reasons": "Demand: 'smart glasses exam cheating' median 76k (no <14 d), BBC Learning English 134k in 1 mo. Gap: 0 videos in 14 d. Momentum low (Suneung 7 weeks ago). 111 violations only The Conversation; 92.5% only THE -> facts not 2+.",
+  "score_reasons": "Demand: comp.py 2 Jan 'smart glasses exam cheating' median 144,295 (n=20), 'ai glasses exam' median 246,388, 'cheating with ai glasses' median 114,680; top 'I Tested School Cheating Gadgets' 1.08M, 'i tested illegal school products' 979k (4 mo). Gap: 0 videos in last 14 d on all 3 queries. Momentum low (Suneung 19 Nov, HKUST test Jan 2026) - but January finals season = timing 60. Retention: 'it passed the exam' hook + consequence for you. Comment: 'is it cheating?' debate. Visual: glasses on exam paper = strong physical object.",
   "sources": [
    {
-    "url": "https://www.educationnewscanada.com/article/education/level/university/1/1234243/ai-cheating-from-smart-glasses-to-wireless-earphones-forces-south-korea-to-redesign-national-exams.html",
-    "outlet": "The Conversation via ENC",
+    "url": "https://www.techbang.com/posts/127354-hkust-prof-ai-glasses-cheat-exposes-education-flaws",
+    "outlet": "T客邦 (Techbang)",
     "type": "news",
     "reliability": "medium",
-    "age_days": 16,
-    "note": ""
+    "age_days": 351,
+    "note": "HKUST Zhang Jun/Meng Zili, Rokid + ChatGPT-5.2, 92.5, top 5 of 100+, ~30 min, battery 100->58%"
    },
    {
-    "url": "https://www.timeshighereducation.com/node/744796",
-    "outlet": "Times Higher Education",
+    "url": "https://global.hk01.com/",
+    "outlet": "HK01",
     "type": "news",
-    "reliability": "high",
-    "age_days": 119,
-    "note": ""
+    "reliability": "medium",
+    "age_days": 353,
+    "note": "same test: 92.5 in 30 min, beat 95%, battery 58%, not mature"
    },
    {
-    "url": "https://digitaltrends.com/cool-tech/exam-halls-are-putting-stickers-on-shirt-buttons-because-ai-cheating-has-gone-global",
-    "outlet": "Digital Trends",
+    "url": "https://www.koreajoongangdaily.com/korea/should-i-replace-my-glasses-fears-of-ai-cheating-accusations-grip-college-admissions-testtakers/12963591",
+    "outlet": "Korea JoongAng Daily",
     "type": "news",
     "reliability": "high",
-    "age_days": 45,
-    "note": ""
+    "age_days": 53,
+    "note": "wearing = cheating even unused, voided + barred next year, glasses checks, students switching frames/contacts"
+   },
+   {
+    "url": "https://www.ibtimes.com.au/south-korea-ai-smart-glasses-suneung-exam-ban-1876743",
+    "outlet": "IBTimes AU",
+    "type": "news",
+    "reliability": "medium",
+    "age_days": 79,
+    "note": "KICE rules: wearing even without use voids test + 1-year ban; proctors may inspect glasses"
+   },
+   {
+    "url": "https://www.aljazeera.com/news/2026/11/17/south-korea-cheating-scandal-are-ai-smart-glasses-a-threat-to-exams",
+    "outlet": "Al Jazeera",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 46,
+    "note": "'thorough inspection of all glasses', smart glasses banned since July"
+   },
+   {
+    "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3375067/glasses-buttons-south-koreas-anti-cheating-exam-checks-raise-eyebrows",
+    "outlet": "SCMP",
+    "type": "news",
+    "reliability": "high",
+    "age_days": 44,
+    "note": "students worried about thick-rimmed glasses, buttons checked"
    },
    {
     "url": "https://www.youtube.com/results?search_query=smart+glasses+exam+cheating",
@@ -365,21 +389,13 @@
     "type": "youtube_search",
     "reliability": "high",
     "age_days": 0,
-    "note": "0 <14d"
-   },
-   {
-    "url": "https://www.youtube.com/results?search_query=ai+cheating+exam+glasses",
-    "outlet": "YouTube search (comp.py)",
-    "type": "youtube_search",
-    "reliability": "high",
-    "age_days": 0,
-    "note": "0 <14d"
+    "note": "0 <14d, median 144k"
    }
   ],
   "risks": {
    "saturation": 30,
    "declining_interest": 35,
-   "factual_uncertainty": 50,
+   "factual_uncertainty": 25,
    "production_complexity": 45,
    "asset_availability": 45,
    "copyright": 5,
@@ -397,10 +413,10 @@
   "visual_concept": "Glasses on an exam sheet, sticker on a shirt button",
   "publishing_window": "today-3 days",
   "production_complexity": 45,
-  "facts_verified_2plus": false,
+  "facts_verified_2plus": true,
   "used_before": false,
-  "content_gap": "",
-  "unmet_demand_evidence": "",
+  "content_gap": "0 YouTube videos in 14 days on 'smart glasses exam cheating' / 'ai glasses exam' / 'cheating with ai glasses'; existing hits are gadget tests, none explains the HKUST result + the new exam rules.",
+  "unmet_demand_evidence": "comp.py medians 114k-246k; cheating-gadget tests 979k-1.08M.",
   "competitor_performance": ""
  },
  {
